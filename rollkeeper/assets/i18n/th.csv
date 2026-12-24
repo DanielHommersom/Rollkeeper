@@ -1,0 +1,142 @@
+keys,th
+TAB_TABLE,โต๊ะ
+TAB_LIBRARY,คลัง
+TAB_HISTORY,ประวัติ
+TAB_SETTINGS,ตั้งค่า
+DIE_LETTER,d
+DIE_COIN,เหรียญ
+COIN_HEADS,หัว
+COIN_TAILS,ก้อย
+COINS_RESULT,{heads}× หัว · {tails}× ก้อย
+ROLL,ทอย
+ROLL_AGAIN,ทอยอีกครั้ง
+ROLL_REST,ทอยที่เหลือ
+NEXT_TURN,ตาถัดไป
+NEXT_PLAYER,ตาของ {name}
+END_TURN,จบตา
+END_GAME,จบเกม
+END_GAME_TITLE,จบเกมไหม
+END_GAME_BODY,ตัวนับของเกมนี้จะเริ่มจากศูนย์ ผลการทอยยังอยู่ในประวัติ
+CANCEL,ยกเลิก
+CLOSE,ปิด
+DONE,เสร็จ
+TABLE_EMPTY_TITLE,พร้อมทอย
+TABLE_EMPTY_HINT,ปัด เขย่า หรือแตะทอย
+TABLE_NO_DICE,เลือกลูกเต๋าด้านล่าง
+DICE_TITLE,ลูกเต๋าของคุณ
+DICE_CHANGE,เปลี่ยนลูกเต๋า
+DICE_CHOOSE,เลือกลูกเต๋า
+DICE_OWN,ลูกเต๋าของฉัน
+DICE_HINT,แตะลูกเต๋าเพื่อเพิ่ม แตะ − เพื่อเอาออก
+DICE_ADD,เพิ่ม {die}
+DICE_REMOVE,เอา {die} ออก
+DICE_CLEAR,ล้างทั้งหมด
+TABLE_MAX_DICE,สูงสุด 40 ลูก
+TABLE_ROLLING,กำลังกลิ้ง…
+HOLD_HINT,แตะลูกเต๋าเพื่อเก็บไว้
+HELD_COUNT,เก็บไว้: {count}
+ROLL_OF,ทอยครั้งที่ {roll} จาก 3
+GAME_ROLLS,จำนวนทอย: {rolls}
+END_SHORT,ปิด
+DOUBLES_STATUS,คู่ที่ {streak} จาก 3
+ROLLED_BY,{name} ทอย
+PRESET_FIVE_DICE_DESC,ทอยได้สามครั้งต่อตา เก็บลูกที่ต้องการ พร้อมคำแนะนำคะแนน
+PRESET_PROPERTY_DICE_DESC,ลูกเต๋าสองลูก ออกคู่ได้ทอยอีก คู่ที่สามต้องเข้าคุก
+PRESET_SETTLERS_DICE_DESC,ลูกเต๋าสองลูก เตือนโจรเมื่อออก 7 และนับทุกตัวเลข
+INSIGHT_NAT20,20 ธรรมชาติ
+INSIGHT_NAT20_DETAIL,ดีกว่านี้ไม่มีแล้ว
+INSIGHT_NAT1,1 ธรรมชาติ
+INSIGHT_NAT1_DETAIL,คราวหน้าโชคดีนะ
+INSIGHT_DOUBLES,คู่
+INSIGHT_DOUBLES_DETAIL,ทั้งสองลูกออก {value}
+INSIGHT_ALL_SAME,{value} ทุกลูก!
+INSIGHT_BEST,ดีที่สุด: {best}
+INSIGHT_ALSO,หรือ {tips}
+INSIGHT_FIVE_KIND,เหมือนห้าลูก!
+INSIGHT_FIVE_KIND_DETAIL,50 คะแนน
+INSIGHT_MOVE,เดินหน้า {total} ช่อง
+INSIGHT_DOUBLES_AGAIN,ออกคู่: เดิน {total} แล้วทอยอีก
+INSIGHT_DOUBLES_STREAK,คู่ที่ {streak} จาก 3
+INSIGHT_JAIL,คู่ที่สาม: เข้าคุก
+INSIGHT_JAIL_DETAIL,จบตาของคุณ
+INSIGHT_ROBBER,โจรบุก!
+INSIGHT_ROBBER_DETAIL,ย้ายโจร ตรวจมือที่ไพ่เต็ม
+INSIGHT_PRODUCE,{total} ให้ผลผลิต
+INSIGHT_PRODUCE_DETAIL,เกมนี้: {count} จาก {rolls}
+SCORE_1,หนึ่ง
+SCORE_2,สอง
+SCORE_3,สาม
+SCORE_4,สี่
+SCORE_5,ห้า
+SCORE_6,หก
+SCORE_THREE_KIND,เหมือนสามลูก
+SCORE_FOUR_KIND,เหมือนสี่ลูก
+SCORE_FULL_HOUSE,ฟูลเฮาส์
+SCORE_SMALL_STRAIGHT,เรียงเล็ก
+SCORE_LARGE_STRAIGHT,เรียงใหญ่
+SCORE_FIVE_KIND,เหมือนห้าลูก
+SCORE_CHANCE,เสี่ยงโชค
+PLAYERS,ผู้เล่น
+PLAYERS_ADD,ผู้เล่น
+PLAYERS_HINT,แตะชื่อเพื่อให้ตาผู้เล่นนั้น แตะสีเพื่อเปลี่ยนสี
+PLAYERS_EMPTY,เพิ่มชื่อ แล้วตาจะเลื่อนไปเอง
+PLAYER_NAME,ชื่อ
+ADD,เพิ่ม
+TURN,ตา
+LIBRARY_GAMES,เกม
+LIBRARY_RECENT,ใช้ล่าสุด
+LIBRARY_SKINS,ลูกเต๋า
+LIBRARY_SURFACES,โต๊ะ
+PLAY,เล่น
+CONTINUE,เล่นต่อ
+ACTIVE,บนโต๊ะ
+HISTORY_EMPTY_TITLE,ยังไม่มีการทอย
+HISTORY_EMPTY,ทุกครั้งที่ทอยจะแสดงที่นี่
+HISTORY_EVERYONE,ทุกคน
+HISTORY_CLEAR,ล้าง
+HISTORY_CLEAR_TITLE,ล้างประวัติไหม
+HISTORY_CLEAR_BODY,ผลการทอยทั้งหมดจะถูกลบและกู้คืนไม่ได้
+HISTORY_ROLLS,จำนวนทอย
+HISTORY_AVERAGE,เฉลี่ย
+HISTORY_HIGHEST,สูงสุด
+TODAY,วันนี้
+YESTERDAY,เมื่อวาน
+SETTINGS_ROLLING,การทอย
+SETTINGS_LOOK,หน้าตา
+SETTINGS_FEEL,เสียงและการสั่น
+SETTINGS_PRIVACY,ความเป็นส่วนตัว
+QUICK_MODE,โหมดเร็ว
+QUICK_MODE_DESC,แสดงผลทันที ไม่มีภาพเคลื่อนไหว
+SWIPE,ปัดเพื่อทอย
+SHAKE,เขย่าเพื่อทอย
+AUTO_ADVANCE,เลื่อนตาอัตโนมัติ
+SOUND,เสียง
+HAPTICS,การสั่น
+KEEP_AWAKE,เปิดหน้าจอค้างไว้
+PIPS,จุดบน d6
+THEME,ธีม
+THEME_SYSTEM,อัตโนมัติ
+THEME_LIGHT,สว่าง
+THEME_DARK,มืด
+LANGUAGE,ภาษา
+PRIVACY_OPTIONS,ความเป็นส่วนตัวของโฆษณา
+SKIN_IVORY,งาช้าง
+SKIN_OBSIDIAN,ออบซิเดียน
+SKIN_JADE,หยก
+SKIN_RUBY,ทับทิม
+SKIN_BRASS,ทองเหลือง
+SKIN_BONE,กระดูกและหมึก
+SKIN_SAPPHIRE,ไพลิน
+SKIN_AMBER,อำพัน
+SURFACE_AUTO,อัตโนมัติ
+SURFACE_FELT,สักหลาด
+SURFACE_WALNUT,วอลนัต
+SURFACE_SLATE,หินชนวน
+SURFACE_LINEN,ลินิน
+PREMIUM_TITLE,{name} เป็นลายพรีเมียม
+PREMIUM_BODY,ดูโฆษณาสั้น ๆ เพื่อใช้ได้ 24 ชั่วโมง
+PREMIUM_WATCH,ดูโฆษณา · 24 ชม.
+PREMIUM_NO_AD,ตอนนี้ไม่มีโฆษณา ลองใหม่ภายหลัง
+PREMIUM_UNLOCKED,{name} เป็นของคุณ 24 ชั่วโมง
+PREMIUM_LEFT,เหลือ {hours} ชม.
+TRACKING_REASON,ช่วยให้เราแสดงโฆษณาที่เหมาะกับคุณมากขึ้น หากไม่อนุญาต Rollkeeper ก็ยังทำงานเหมือนเดิม

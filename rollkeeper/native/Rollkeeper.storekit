@@ -1,0 +1,21 @@
+{
+  "identifier" : "A1B2C3D4",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "3.99",
+      "familyShareable" : false,
+      "internalID" : "6700000001",
+      "localizations" : [
+        { "description" : "No ads and every premium skin.", "displayName" : "Rollkeeper Pro", "locale" : "en_US" },
+        { "description" : "Geen advertenties en alle premium skins.", "displayName" : "Rollkeeper Pro", "locale" : "nl" }
+      ],
+      "productID" : "nl.digitaldiamonds.rollkeeper.pro",
+      "referenceName" : "Rollkeeper Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : { "_locale" : "nl", "_storefront" : "NLD" },
+  "subscriptionGroups" : [],
+  "version" : { "major" : 3, "minor" : 0 }
+}

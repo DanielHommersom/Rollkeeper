@@ -1,0 +1,142 @@
+keys,id
+TAB_TABLE,Meja
+TAB_LIBRARY,Koleksi
+TAB_HISTORY,Riwayat
+TAB_SETTINGS,Pengaturan
+DIE_LETTER,d
+DIE_COIN,koin
+COIN_HEADS,Angka
+COIN_TAILS,Gambar
+COINS_RESULT,{heads}× Angka · {tails}× Gambar
+ROLL,Lempar
+ROLL_AGAIN,Lempar lagi
+ROLL_REST,Lempar sisanya
+NEXT_TURN,Giliran berikutnya
+NEXT_PLAYER,Giliran {name}
+END_TURN,Akhiri giliran
+END_GAME,Akhiri permainan
+END_GAME_TITLE,Akhiri permainan?
+END_GAME_BODY,Penghitung permainan ini kembali ke nol. Lemparan tetap ada di riwayat.
+CANCEL,Batal
+CLOSE,Tutup
+DONE,Selesai
+TABLE_EMPTY_TITLE,Siap melempar
+TABLE_EMPTY_HINT,"Usap, goyangkan, atau ketuk Lempar"
+TABLE_NO_DICE,Pilih dadu di bawah
+DICE_TITLE,Dadumu
+DICE_CHANGE,Ganti dadu
+DICE_CHOOSE,Pilih dadu
+DICE_OWN,Daduku
+DICE_HINT,"Ketuk dadu untuk menambah, − untuk mengurangi"
+DICE_ADD,Tambah {die}
+DICE_REMOVE,Kurangi {die}
+DICE_CLEAR,Hapus semua
+TABLE_MAX_DICE,Maksimal 40 dadu
+TABLE_ROLLING,Dadu bergulir…
+HOLD_HINT,Ketuk dadu untuk menahannya
+HELD_COUNT,Ditahan: {count}
+ROLL_OF,Lemparan {roll} dari 3
+GAME_ROLLS,Lemparan: {rolls}
+END_SHORT,Tutup
+DOUBLES_STATUS,Kembar {streak} dari 3
+ROLLED_BY,Lemparan {name}
+PRESET_FIVE_DICE_DESC,"Tiga lemparan per giliran, tahan sesukamu, dengan saran skor."
+PRESET_PROPERTY_DICE_DESC,"Dua dadu. Angka kembar berarti lempar lagi, yang ketiga masuk penjara."
+PRESET_SETTLERS_DICE_DESC,Dua dadu dengan tanda perampok di angka 7 dan penghitung tiap angka.
+INSIGHT_NAT20,20 alami
+INSIGHT_NAT20_DETAIL,Tidak bisa lebih tinggi
+INSIGHT_NAT1,1 alami
+INSIGHT_NAT1_DETAIL,Semoga lain kali beruntung
+INSIGHT_DOUBLES,Kembar
+INSIGHT_DOUBLES_DETAIL,Keduanya {value}
+INSIGHT_ALL_SAME,Semuanya {value}!
+INSIGHT_BEST,Terbaik: {best}
+INSIGHT_ALSO,Juga {tips}
+INSIGHT_FIVE_KIND,Lima sama!
+INSIGHT_FIVE_KIND_DETAIL,50 poin
+INSIGHT_MOVE,Maju {total} petak
+INSIGHT_DOUBLES_AGAIN,"Kembar: maju {total}, lempar lagi"
+INSIGHT_DOUBLES_STREAK,Kembar {streak} dari 3
+INSIGHT_JAIL,Kembar ketiga: masuk penjara
+INSIGHT_JAIL_DETAIL,Giliranmu selesai
+INSIGHT_ROBBER,Perampok menyerang!
+INSIGHT_ROBBER_DETAIL,"Pindahkan perampok, periksa tangan yang penuh"
+INSIGHT_PRODUCE,{total} menghasilkan
+INSIGHT_PRODUCE_DETAIL,Permainan ini: {count} dari {rolls}
+SCORE_1,Satu
+SCORE_2,Dua
+SCORE_3,Tiga
+SCORE_4,Empat
+SCORE_5,Lima
+SCORE_6,Enam
+SCORE_THREE_KIND,Tiga sama
+SCORE_FOUR_KIND,Empat sama
+SCORE_FULL_HOUSE,Full house
+SCORE_SMALL_STRAIGHT,Urutan kecil
+SCORE_LARGE_STRAIGHT,Urutan besar
+SCORE_FIVE_KIND,Lima sama
+SCORE_CHANCE,Bebas
+PLAYERS,Pemain
+PLAYERS_ADD,Pemain
+PLAYERS_HINT,Ketuk nama untuk memberi giliran. Ketuk warna untuk mengubahnya.
+PLAYERS_EMPTY,Tambahkan nama dan giliran akan berpindah sendiri.
+PLAYER_NAME,Nama
+ADD,Tambah
+TURN,Giliran
+LIBRARY_GAMES,Permainan
+LIBRARY_RECENT,Terakhir dipakai
+LIBRARY_SKINS,Dadu
+LIBRARY_SURFACES,Meja
+PLAY,Main
+CONTINUE,Lanjut
+ACTIVE,Di meja
+HISTORY_EMPTY_TITLE,Belum ada lemparan
+HISTORY_EMPTY,Semua lemparanmu muncul di sini.
+HISTORY_EVERYONE,Semua
+HISTORY_CLEAR,Hapus
+HISTORY_CLEAR_TITLE,Hapus riwayat?
+HISTORY_CLEAR_BODY,Semua lemparan akan dihapus. Ini tidak bisa dibatalkan.
+HISTORY_ROLLS,Lemparan
+HISTORY_AVERAGE,Rata-rata
+HISTORY_HIGHEST,Tertinggi
+TODAY,Hari ini
+YESTERDAY,Kemarin
+SETTINGS_ROLLING,Lemparan
+SETTINGS_LOOK,Tampilan
+SETTINGS_FEEL,Suara dan getaran
+SETTINGS_PRIVACY,Privasi
+QUICK_MODE,Mode cepat
+QUICK_MODE_DESC,"Hasil langsung, tanpa animasi"
+SWIPE,Usap untuk melempar
+SHAKE,Goyangkan untuk melempar
+AUTO_ADVANCE,Pindah giliran otomatis
+SOUND,Suara
+HAPTICS,Getaran
+KEEP_AWAKE,Layar tetap menyala
+PIPS,Titik pada d6
+THEME,Tema
+THEME_SYSTEM,Auto
+THEME_LIGHT,Terang
+THEME_DARK,Gelap
+LANGUAGE,Bahasa
+PRIVACY_OPTIONS,Privasi iklan
+SKIN_IVORY,Gading
+SKIN_OBSIDIAN,Obsidian
+SKIN_JADE,Giok
+SKIN_RUBY,Rubi
+SKIN_BRASS,Kuningan
+SKIN_BONE,Tulang dan tinta
+SKIN_SAPPHIRE,Safir
+SKIN_AMBER,Ambar
+SURFACE_AUTO,Otomatis
+SURFACE_FELT,Laken
+SURFACE_WALNUT,Kenari
+SURFACE_SLATE,Batu tulis
+SURFACE_LINEN,Linen
+PREMIUM_TITLE,{name} adalah tampilan premium
+PREMIUM_BODY,Tonton iklan singkat untuk memakainya selama 24 jam.
+PREMIUM_WATCH,Tonton iklan · 24 jam
+PREMIUM_NO_AD,Saat ini tidak ada iklan. Coba lagi nanti.
+PREMIUM_UNLOCKED,{name} milikmu selama 24 jam.
+PREMIUM_LEFT,sisa {hours} jam
+TRACKING_REASON,"Dengan ini kami bisa menampilkan iklan yang lebih cocok untukmu. Jika kamu menolak, Rollkeeper tetap berfungsi sama."

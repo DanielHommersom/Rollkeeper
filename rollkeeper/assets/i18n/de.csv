@@ -1,0 +1,142 @@
+keys,de
+TAB_TABLE,Tisch
+TAB_LIBRARY,Bibliothek
+TAB_HISTORY,Verlauf
+TAB_SETTINGS,Einstellungen
+DIE_LETTER,W
+DIE_COIN,Münze
+COIN_HEADS,Kopf
+COIN_TAILS,Zahl
+COINS_RESULT,{heads}× Kopf · {tails}× Zahl
+ROLL,Würfeln
+ROLL_AGAIN,Nochmal würfeln
+ROLL_REST,Rest würfeln
+NEXT_TURN,Nächster Zug
+NEXT_PLAYER,Jetzt: {name}
+END_TURN,Zug beenden
+END_GAME,Spiel beenden
+END_GAME_TITLE,Spiel beenden?
+END_GAME_BODY,Die Zähler dieses Spiels werden zurückgesetzt. Die Würfe bleiben im Verlauf.
+CANCEL,Abbrechen
+CLOSE,Schließen
+DONE,Fertig
+TABLE_EMPTY_TITLE,Bereit zum Würfeln
+TABLE_EMPTY_HINT,"Wische, schüttle oder tippe auf Würfeln"
+TABLE_NO_DICE,Wähle unten deine Würfel
+DICE_TITLE,Deine Würfel
+DICE_CHANGE,Würfel ändern
+DICE_CHOOSE,Würfel wählen
+DICE_OWN,Eigene Würfel
+DICE_HINT,"Tippe zum Hinzufügen auf einen Würfel, zum Entfernen auf −"
+DICE_ADD,{die} hinzufügen
+DICE_REMOVE,{die} entfernen
+DICE_CLEAR,Alle entfernen
+TABLE_MAX_DICE,Höchstens 40 Würfel
+TABLE_ROLLING,Es rollt …
+HOLD_HINT,"Tippe auf Würfel, um sie zu halten"
+HELD_COUNT,Gehalten: {count}
+ROLL_OF,Wurf {roll} von 3
+GAME_ROLLS,Würfe: {rolls}
+END_SHORT,Schließen
+DOUBLES_STATUS,Pasch {streak} von 3
+ROLLED_BY,Wurf: {name}
+PRESET_FIVE_DICE_DESC,"Drei Würfe pro Zug, halte, was du willst, mit Punktetipps."
+PRESET_PROPERTY_DICE_DESC,"Zwei Würfel. Pasch heißt nochmal würfeln, der dritte Pasch Gefängnis."
+PRESET_SETTLERS_DICE_DESC,Zwei Würfel mit Räuberalarm bei 7 und einem Zähler pro Zahl.
+INSIGHT_NAT20,Natürliche 20
+INSIGHT_NAT20_DETAIL,Besser geht es nicht
+INSIGHT_NAT1,Natürliche 1
+INSIGHT_NAT1_DETAIL,Nächstes Mal klappt es besser
+INSIGHT_DOUBLES,Pasch
+INSIGHT_DOUBLES_DETAIL,Beide zeigen {value}
+INSIGHT_ALL_SAME,Alle {value}!
+INSIGHT_BEST,Am besten: {best}
+INSIGHT_ALSO,Auch {tips}
+INSIGHT_FIVE_KIND,Fünferpasch!
+INSIGHT_FIVE_KIND_DETAIL,50 Punkte
+INSIGHT_MOVE,{total} Felder vor
+INSIGHT_DOUBLES_AGAIN,"Pasch: {total} vor, nochmal würfeln"
+INSIGHT_DOUBLES_STREAK,Pasch {streak} von 3
+INSIGHT_JAIL,Dritter Pasch: ab ins Gefängnis
+INSIGHT_JAIL_DETAIL,Dein Zug ist vorbei
+INSIGHT_ROBBER,Der Räuber schlägt zu!
+INSIGHT_ROBBER_DETAIL,"Versetze den Räuber, prüfe volle Hände"
+INSIGHT_PRODUCE,{total} bringt Ertrag
+INSIGHT_PRODUCE_DETAIL,In diesem Spiel: {count} von {rolls}
+SCORE_1,Einser
+SCORE_2,Zweier
+SCORE_3,Dreier
+SCORE_4,Vierer
+SCORE_5,Fünfer
+SCORE_6,Sechser
+SCORE_THREE_KIND,Dreierpasch
+SCORE_FOUR_KIND,Viererpasch
+SCORE_FULL_HOUSE,Full House
+SCORE_SMALL_STRAIGHT,Kleine Straße
+SCORE_LARGE_STRAIGHT,Große Straße
+SCORE_FIVE_KIND,Fünferpasch
+SCORE_CHANCE,Chance
+PLAYERS,Spieler
+PLAYERS_ADD,Spieler
+PLAYERS_HINT,"Tippe auf einen Namen, um den Zug zu übergeben. Tippe auf die Farbe, um sie zu ändern."
+PLAYERS_EMPTY,"Füge Namen hinzu, dann wandert der Zug von selbst weiter."
+PLAYER_NAME,Name
+ADD,Hinzufügen
+TURN,Am Zug
+LIBRARY_GAMES,Spiele
+LIBRARY_RECENT,Zuletzt verwendet
+LIBRARY_SKINS,Würfel
+LIBRARY_SURFACES,Tische
+PLAY,Spielen
+CONTINUE,Weiter
+ACTIVE,Auf dem Tisch
+HISTORY_EMPTY_TITLE,Noch keine Würfe
+HISTORY_EMPTY,"Alles, was du würfelst, siehst du hier."
+HISTORY_EVERYONE,Alle
+HISTORY_CLEAR,Löschen
+HISTORY_CLEAR_TITLE,Verlauf löschen?
+HISTORY_CLEAR_BODY,Alle Würfe werden gelöscht. Das lässt sich nicht rückgängig machen.
+HISTORY_ROLLS,Würfe
+HISTORY_AVERAGE,Durchschnitt
+HISTORY_HIGHEST,Höchster
+TODAY,Heute
+YESTERDAY,Gestern
+SETTINGS_ROLLING,Würfeln
+SETTINGS_LOOK,Darstellung
+SETTINGS_FEEL,Ton und Gefühl
+SETTINGS_PRIVACY,Datenschutz
+QUICK_MODE,Schnellmodus
+QUICK_MODE_DESC,"Sofort das Ergebnis, ohne Animation"
+SWIPE,Wischen zum Würfeln
+SHAKE,Schütteln zum Würfeln
+AUTO_ADVANCE,Zug automatisch weitergeben
+SOUND,Ton
+HAPTICS,Vibration
+KEEP_AWAKE,Bildschirm anlassen
+PIPS,Augen auf dem W6
+THEME,Design
+THEME_SYSTEM,Auto
+THEME_LIGHT,Hell
+THEME_DARK,Dunkel
+LANGUAGE,Sprache
+PRIVACY_OPTIONS,Datenschutz bei Werbung
+SKIN_IVORY,Elfenbein
+SKIN_OBSIDIAN,Obsidian
+SKIN_JADE,Jade
+SKIN_RUBY,Rubin
+SKIN_BRASS,Messing
+SKIN_BONE,Bein & Tinte
+SKIN_SAPPHIRE,Saphir
+SKIN_AMBER,Bernstein
+SURFACE_AUTO,Automatisch
+SURFACE_FELT,Filz
+SURFACE_WALNUT,Walnuss
+SURFACE_SLATE,Schiefer
+SURFACE_LINEN,Leinen
+PREMIUM_TITLE,{name} ist ein Premium-Design
+PREMIUM_BODY,Sieh dir eine kurze Werbung an und nutze es 24 Stunden lang.
+PREMIUM_WATCH,Werbung ansehen · 24 Std.
+PREMIUM_NO_AD,Gerade ist keine Werbung verfügbar. Versuche es später.
+PREMIUM_UNLOCKED,{name} gehört dir für 24 Stunden.
+PREMIUM_LEFT,noch {hours} Std.
+TRACKING_REASON,"So können wir Werbung zeigen, die besser zu dir passt. Wenn du ablehnst, funktioniert Rollkeeper genauso."

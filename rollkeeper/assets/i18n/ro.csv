@@ -1,0 +1,142 @@
+keys,ro
+TAB_TABLE,Masă
+TAB_LIBRARY,Colecție
+TAB_HISTORY,Istoric
+TAB_SETTINGS,Setări
+DIE_LETTER,d
+DIE_COIN,monedă
+COIN_HEADS,Cap
+COIN_TAILS,Pajură
+COINS_RESULT,{heads}× Cap · {tails}× Pajură
+ROLL,Aruncă
+ROLL_AGAIN,Aruncă din nou
+ROLL_REST,Aruncă restul
+NEXT_TURN,Tura următoare
+NEXT_PLAYER,Acum: {name}
+END_TURN,Încheie tura
+END_GAME,Încheie jocul
+END_GAME_TITLE,Încheie jocul?
+END_GAME_BODY,Contoarele acestui joc revin la zero. Aruncările rămân în istoric.
+CANCEL,Anulează
+CLOSE,Închide
+DONE,Gata
+TABLE_EMPTY_TITLE,Gata de aruncat
+TABLE_EMPTY_HINT,"Glisează, scutură sau atinge Aruncă"
+TABLE_NO_DICE,Alege zarurile mai jos
+DICE_TITLE,Zarurile tale
+DICE_CHANGE,Schimbă zarurile
+DICE_CHOOSE,Alege zarurile
+DICE_OWN,Zarurile mele
+DICE_HINT,"Atinge un zar ca să-l adaugi, − ca să-l scoți"
+DICE_ADD,Adaugă {die}
+DICE_REMOVE,Scoate {die}
+DICE_CLEAR,Șterge tot
+TABLE_MAX_DICE,Maximum 40 de zaruri
+TABLE_ROLLING,Se rostogolesc…
+HOLD_HINT,Atinge zarurile pe care le păstrezi
+HELD_COUNT,Păstrate: {count}
+ROLL_OF,Aruncarea {roll} din 3
+GAME_ROLLS,Aruncări: {rolls}
+END_SHORT,Închide
+DOUBLES_STATUS,Dubla {streak} din 3
+ROLLED_BY,Aruncare: {name}
+PRESET_FIVE_DICE_DESC,"Trei aruncări pe tură, păstrează ce vrei, cu sfaturi de punctaj."
+PRESET_PROPERTY_DICE_DESC,"Două zaruri. La dublă arunci din nou, la a treia mergi la închisoare."
+PRESET_SETTLERS_DICE_DESC,Două zaruri cu alertă de hoț la 7 și un contor pentru fiecare număr.
+INSIGHT_NAT20,20 natural
+INSIGHT_NAT20_DETAIL,Mai bine nu se poate
+INSIGHT_NAT1,1 natural
+INSIGHT_NAT1_DETAIL,Mai mult noroc data viitoare
+INSIGHT_DOUBLES,Dublă
+INSIGHT_DOUBLES_DETAIL,Ambele arată {value}
+INSIGHT_ALL_SAME,Toate {value}!
+INSIGHT_BEST,Cel mai bun: {best}
+INSIGHT_ALSO,Și {tips}
+INSIGHT_FIVE_KIND,Cinci la fel!
+INSIGHT_FIVE_KIND_DETAIL,50 de puncte
+INSIGHT_MOVE,Mută {total} spații
+INSIGHT_DOUBLES_AGAIN,"Dublă: mută {total}, aruncă din nou"
+INSIGHT_DOUBLES_STREAK,Dubla {streak} din 3
+INSIGHT_JAIL,A treia dublă: la închisoare
+INSIGHT_JAIL_DETAIL,Tura ta s-a încheiat
+INSIGHT_ROBBER,Hoțul atacă!
+INSIGHT_ROBBER_DETAIL,"Mută hoțul, verifică mâinile pline"
+INSIGHT_PRODUCE,{total} produce
+INSIGHT_PRODUCE_DETAIL,În acest joc: {count} din {rolls}
+SCORE_1,Unu
+SCORE_2,Doi
+SCORE_3,Trei
+SCORE_4,Patru
+SCORE_5,Cinci
+SCORE_6,Șase
+SCORE_THREE_KIND,Trei la fel
+SCORE_FOUR_KIND,Patru la fel
+SCORE_FULL_HOUSE,Full
+SCORE_SMALL_STRAIGHT,Chintă mică
+SCORE_LARGE_STRAIGHT,Chintă mare
+SCORE_FIVE_KIND,Cinci la fel
+SCORE_CHANCE,Șansă
+PLAYERS,Jucători
+PLAYERS_ADD,Jucători
+PLAYERS_HINT,Atinge un nume ca să-i dai tura. Atinge culoarea ca s-o schimbi.
+PLAYERS_EMPTY,Adaugă nume și tura trece singură mai departe.
+PLAYER_NAME,Nume
+ADD,Adaugă
+TURN,Tura
+LIBRARY_GAMES,Jocuri
+LIBRARY_RECENT,Folosite recent
+LIBRARY_SKINS,Zaruri
+LIBRARY_SURFACES,Mese
+PLAY,Joacă
+CONTINUE,Continuă
+ACTIVE,Pe masă
+HISTORY_EMPTY_TITLE,Nicio aruncare încă
+HISTORY_EMPTY,Aici vezi tot ce arunci.
+HISTORY_EVERYONE,Toți
+HISTORY_CLEAR,Șterge
+HISTORY_CLEAR_TITLE,Ștergi istoricul?
+HISTORY_CLEAR_BODY,Toate aruncările vor fi șterse. Acțiunea nu poate fi anulată.
+HISTORY_ROLLS,Aruncări
+HISTORY_AVERAGE,Medie
+HISTORY_HIGHEST,Maxim
+TODAY,Astăzi
+YESTERDAY,Ieri
+SETTINGS_ROLLING,Aruncare
+SETTINGS_LOOK,Aspect
+SETTINGS_FEEL,Sunet și vibrații
+SETTINGS_PRIVACY,Confidențialitate
+QUICK_MODE,Mod rapid
+QUICK_MODE_DESC,"Rezultat imediat, fără animație"
+SWIPE,Glisează ca să arunci
+SHAKE,Scutură ca să arunci
+AUTO_ADVANCE,Trece tura automat
+SOUND,Sunet
+HAPTICS,Vibrații
+KEEP_AWAKE,Ține ecranul aprins
+PIPS,Puncte pe d6
+THEME,Temă
+THEME_SYSTEM,Auto
+THEME_LIGHT,Luminoasă
+THEME_DARK,Întunecată
+LANGUAGE,Limbă
+PRIVACY_OPTIONS,Confidențialitatea reclamelor
+SKIN_IVORY,Fildeș
+SKIN_OBSIDIAN,Obsidian
+SKIN_JADE,Jad
+SKIN_RUBY,Rubin
+SKIN_BRASS,Alamă
+SKIN_BONE,Os și cerneală
+SKIN_SAPPHIRE,Safir
+SKIN_AMBER,Chihlimbar
+SURFACE_AUTO,Automată
+SURFACE_FELT,Fetru
+SURFACE_WALNUT,Nuc
+SURFACE_SLATE,Ardezie
+SURFACE_LINEN,In
+PREMIUM_TITLE,{name} este un aspect premium
+PREMIUM_BODY,Privește o reclamă scurtă și folosește-l 24 de ore.
+PREMIUM_WATCH,Vezi reclama · 24 h
+PREMIUM_NO_AD,Nicio reclamă disponibilă acum. Încearcă mai târziu.
+PREMIUM_UNLOCKED,{name} este al tău 24 de ore.
+PREMIUM_LEFT,încă {hours} h
+TRACKING_REASON,"Astfel putem afișa reclame mai potrivite pentru tine. Dacă refuzi, Rollkeeper funcționează la fel."

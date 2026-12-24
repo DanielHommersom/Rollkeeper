@@ -1,0 +1,142 @@
+keys,es
+TAB_TABLE,Mesa
+TAB_LIBRARY,Colección
+TAB_HISTORY,Historial
+TAB_SETTINGS,Ajustes
+DIE_LETTER,d
+DIE_COIN,moneda
+COIN_HEADS,Cara
+COIN_TAILS,Cruz
+COINS_RESULT,{heads}× Cara · {tails}× Cruz
+ROLL,Tirar
+ROLL_AGAIN,Tirar otra vez
+ROLL_REST,Tirar el resto
+NEXT_TURN,Siguiente turno
+NEXT_PLAYER,Turno de {name}
+END_TURN,Acabar turno
+END_GAME,Acabar partida
+END_GAME_TITLE,¿Acabar partida?
+END_GAME_BODY,Los contadores de esta partida se ponen a cero. Las tiradas siguen en el historial.
+CANCEL,Cancelar
+CLOSE,Cerrar
+DONE,Listo
+TABLE_EMPTY_TITLE,Todo listo para tirar
+TABLE_EMPTY_HINT,"Desliza, agita o toca Tirar"
+TABLE_NO_DICE,Elige tus dados abajo
+DICE_TITLE,Tus dados
+DICE_CHANGE,Cambiar dados
+DICE_CHOOSE,Elegir dados
+DICE_OWN,Mis dados
+DICE_HINT,Toca un dado para añadirlo y − para quitarlo
+DICE_ADD,Añadir {die}
+DICE_REMOVE,Quitar {die}
+DICE_CLEAR,Quitar todo
+TABLE_MAX_DICE,El máximo es de 40 dados
+TABLE_ROLLING,Rodando…
+HOLD_HINT,Toca los dados que quieras guardar
+HELD_COUNT,Guardados: {count}
+ROLL_OF,Tirada {roll} de 3
+GAME_ROLLS,Tiradas: {rolls}
+END_SHORT,Cerrar
+DOUBLES_STATUS,Doble {streak} de 3
+ROLLED_BY,Tirada de {name}
+PRESET_FIVE_DICE_DESC,"Tres tiradas por turno, guarda lo que quieras, con consejos de puntuación."
+PRESET_PROPERTY_DICE_DESC,Dos dados. Con dobles tiras otra vez; el tercer doble te lleva a la cárcel.
+PRESET_SETTLERS_DICE_DESC,Dos dados con aviso de ladrón en el 7 y un contador por número.
+INSIGHT_NAT20,20 natural
+INSIGHT_NAT20_DETAIL,No se puede sacar más
+INSIGHT_NAT1,1 natural
+INSIGHT_NAT1_DETAIL,Más suerte la próxima vez
+INSIGHT_DOUBLES,Dobles
+INSIGHT_DOUBLES_DETAIL,Los dos muestran {value}
+INSIGHT_ALL_SAME,¡Todos {value}!
+INSIGHT_BEST,Mejor: {best}
+INSIGHT_ALSO,También {tips}
+INSIGHT_FIVE_KIND,¡Cinco iguales!
+INSIGHT_FIVE_KIND_DETAIL,50 puntos
+INSIGHT_MOVE,Avanza {total} casillas
+INSIGHT_DOUBLES_AGAIN,Dobles: avanza {total} y tira otra vez
+INSIGHT_DOUBLES_STREAK,Doble {streak} de 3
+INSIGHT_JAIL,Tercer doble: a la cárcel
+INSIGHT_JAIL_DETAIL,Tu turno ha terminado
+INSIGHT_ROBBER,¡Ataca el ladrón!
+INSIGHT_ROBBER_DETAIL,Mueve al ladrón y revisa las manos llenas
+INSIGHT_PRODUCE,El {total} produce
+INSIGHT_PRODUCE_DETAIL,Esta partida: {count} de {rolls}
+SCORE_1,Unos
+SCORE_2,Doses
+SCORE_3,Treses
+SCORE_4,Cuatros
+SCORE_5,Cincos
+SCORE_6,Seises
+SCORE_THREE_KIND,Trío
+SCORE_FOUR_KIND,Póker
+SCORE_FULL_HOUSE,Full
+SCORE_SMALL_STRAIGHT,Escalera corta
+SCORE_LARGE_STRAIGHT,Escalera larga
+SCORE_FIVE_KIND,Cinco iguales
+SCORE_CHANCE,Suerte
+PLAYERS,Jugadores
+PLAYERS_ADD,Jugadores
+PLAYERS_HINT,Toca un nombre para darle el turno. Toca el color para cambiarlo.
+PLAYERS_EMPTY,Añade nombres y el turno pasará solo.
+PLAYER_NAME,Nombre
+ADD,Añadir
+TURN,Turno
+LIBRARY_GAMES,Juegos
+LIBRARY_RECENT,Recientes
+LIBRARY_SKINS,Dados
+LIBRARY_SURFACES,Mesas
+PLAY,Jugar
+CONTINUE,Seguir
+ACTIVE,En la mesa
+HISTORY_EMPTY_TITLE,Aún no hay tiradas
+HISTORY_EMPTY,Aquí verás todo lo que tires.
+HISTORY_EVERYONE,Todos
+HISTORY_CLEAR,Borrar
+HISTORY_CLEAR_TITLE,¿Borrar el historial?
+HISTORY_CLEAR_BODY,Se borrarán todas las tiradas. No se puede deshacer.
+HISTORY_ROLLS,Tiradas
+HISTORY_AVERAGE,Media
+HISTORY_HIGHEST,Máximo
+TODAY,Hoy
+YESTERDAY,Ayer
+SETTINGS_ROLLING,Tirar
+SETTINGS_LOOK,Aspecto
+SETTINGS_FEEL,Sonido y tacto
+SETTINGS_PRIVACY,Privacidad
+QUICK_MODE,Modo rápido
+QUICK_MODE_DESC,"Resultado al instante, sin animación"
+SWIPE,Deslizar para tirar
+SHAKE,Agitar para tirar
+AUTO_ADVANCE,Pasar el turno automáticamente
+SOUND,Sonido
+HAPTICS,Vibración
+KEEP_AWAKE,Mantener la pantalla encendida
+PIPS,Puntos en el d6
+THEME,Tema
+THEME_SYSTEM,Auto
+THEME_LIGHT,Claro
+THEME_DARK,Oscuro
+LANGUAGE,Idioma
+PRIVACY_OPTIONS,Privacidad de los anuncios
+SKIN_IVORY,Marfil
+SKIN_OBSIDIAN,Obsidiana
+SKIN_JADE,Jade
+SKIN_RUBY,Rubí
+SKIN_BRASS,Latón
+SKIN_BONE,Hueso y tinta
+SKIN_SAPPHIRE,Zafiro
+SKIN_AMBER,Ámbar
+SURFACE_AUTO,Automática
+SURFACE_FELT,Fieltro
+SURFACE_WALNUT,Nogal
+SURFACE_SLATE,Pizarra
+SURFACE_LINEN,Lino
+PREMIUM_TITLE,{name} es un diseño premium
+PREMIUM_BODY,Mira un anuncio corto y úsalo durante 24 horas.
+PREMIUM_WATCH,Ver anuncio · 24 h
+PREMIUM_NO_AD,Ahora no hay anuncios disponibles. Inténtalo más tarde.
+PREMIUM_UNLOCKED,{name} es tuyo durante 24 horas.
+PREMIUM_LEFT,quedan {hours} h
+TRACKING_REASON,"Así podemos mostrarte anuncios que encajen mejor contigo. Si dices que no, Rollkeeper funciona igual."

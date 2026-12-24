@@ -1,0 +1,142 @@
+keys,ar
+TAB_TABLE,الطاولة
+TAB_LIBRARY,المجموعة
+TAB_HISTORY,السجل
+TAB_SETTINGS,الإعدادات
+DIE_LETTER,d
+DIE_COIN,عملة
+COIN_HEADS,صورة
+COIN_TAILS,كتابة
+COINS_RESULT,{heads}× صورة · {tails}× كتابة
+ROLL,ارمِ
+ROLL_AGAIN,ارمِ مجددًا
+ROLL_REST,ارمِ الباقي
+NEXT_TURN,الدور التالي
+NEXT_PLAYER,الدور: {name}
+END_TURN,إنهاء الدور
+END_GAME,إنهاء اللعبة
+END_GAME_TITLE,إنهاء اللعبة؟
+END_GAME_BODY,ستعود عدادات هذه اللعبة إلى الصفر. تبقى الرميات في السجل.
+CANCEL,إلغاء
+CLOSE,إغلاق
+DONE,تم
+TABLE_EMPTY_TITLE,جاهز للرمي
+TABLE_EMPTY_HINT,اسحب أو هزّ الهاتف أو اضغط على ارمِ
+TABLE_NO_DICE,اختر أحجار النرد أدناه
+DICE_TITLE,نردك
+DICE_CHANGE,تغيير النرد
+DICE_CHOOSE,اختيار النرد
+DICE_OWN,نردي
+DICE_HINT,اضغط على حجر لإضافته وعلى − لإزالته
+DICE_ADD,إضافة {die}
+DICE_REMOVE,إزالة {die}
+DICE_CLEAR,مسح الكل
+TABLE_MAX_DICE,الحد الأقصى 40 حجر نرد
+TABLE_ROLLING,يتدحرج النرد…
+HOLD_HINT,اضغط على الأحجار للاحتفاظ بها
+HELD_COUNT,محتفظ بها: {count}
+ROLL_OF,الرمية {roll} من 3
+GAME_ROLLS,الرميات: {rolls}
+END_SHORT,إغلاق
+DOUBLES_STATUS,الزوج {streak} من 3
+ROLLED_BY,رمية {name}
+PRESET_FIVE_DICE_DESC,ثلاث رميات في كل دور، احتفظ بما تريد، مع نصائح للنقاط.
+PRESET_PROPERTY_DICE_DESC,حجران. الزوج يعني رمية أخرى، والزوج الثالث يعني السجن.
+PRESET_SETTLERS_DICE_DESC,حجران مع تنبيه اللص عند 7 وعداد لكل رقم.
+INSIGHT_NAT20,20 طبيعية
+INSIGHT_NAT20_DETAIL,لا يوجد أفضل من ذلك
+INSIGHT_NAT1,1 طبيعية
+INSIGHT_NAT1_DETAIL,حظ أوفر في المرة القادمة
+INSIGHT_DOUBLES,زوج
+INSIGHT_DOUBLES_DETAIL,كلاهما {value}
+INSIGHT_ALL_SAME,الكل {value}!
+INSIGHT_BEST,الأفضل: {best}
+INSIGHT_ALSO,أيضًا {tips}
+INSIGHT_FIVE_KIND,خمسة متشابهة!
+INSIGHT_FIVE_KIND_DETAIL,50 نقطة
+INSIGHT_MOVE,تقدم {total} خانات
+INSIGHT_DOUBLES_AGAIN,زوج: تقدم {total} وارمِ مجددًا
+INSIGHT_DOUBLES_STREAK,الزوج {streak} من 3
+INSIGHT_JAIL,الزوج الثالث: إلى السجن
+INSIGHT_JAIL_DETAIL,انتهى دورك
+INSIGHT_ROBBER,اللص يهجم!
+INSIGHT_ROBBER_DETAIL,حرّك اللص وتحقق من الأيدي الممتلئة
+INSIGHT_PRODUCE,الرقم {total} ينتج
+INSIGHT_PRODUCE_DETAIL,في هذه اللعبة: {count} من {rolls}
+SCORE_1,آحاد
+SCORE_2,اثنانات
+SCORE_3,ثلاثات
+SCORE_4,أربعات
+SCORE_5,خمسات
+SCORE_6,ستات
+SCORE_THREE_KIND,ثلاثة متشابهة
+SCORE_FOUR_KIND,أربعة متشابهة
+SCORE_FULL_HOUSE,فول هاوس
+SCORE_SMALL_STRAIGHT,تسلسل صغير
+SCORE_LARGE_STRAIGHT,تسلسل كبير
+SCORE_FIVE_KIND,خمسة متشابهة
+SCORE_CHANCE,حظ
+PLAYERS,اللاعبون
+PLAYERS_ADD,اللاعبون
+PLAYERS_HINT,اضغط على اسم لمنحه الدور. اضغط على اللون لتغييره.
+PLAYERS_EMPTY,أضف الأسماء وسينتقل الدور تلقائيًا.
+PLAYER_NAME,الاسم
+ADD,إضافة
+TURN,الدور
+LIBRARY_GAMES,الألعاب
+LIBRARY_RECENT,المستخدمة مؤخرًا
+LIBRARY_SKINS,النرد
+LIBRARY_SURFACES,الطاولات
+PLAY,العب
+CONTINUE,متابعة
+ACTIVE,على الطاولة
+HISTORY_EMPTY_TITLE,لا توجد رميات بعد
+HISTORY_EMPTY,كل ما ترميه يظهر هنا.
+HISTORY_EVERYONE,الجميع
+HISTORY_CLEAR,مسح
+HISTORY_CLEAR_TITLE,مسح السجل؟
+HISTORY_CLEAR_BODY,ستُحذف كل الرميات. لا يمكن التراجع عن ذلك.
+HISTORY_ROLLS,الرميات
+HISTORY_AVERAGE,المتوسط
+HISTORY_HIGHEST,الأعلى
+TODAY,اليوم
+YESTERDAY,أمس
+SETTINGS_ROLLING,الرمي
+SETTINGS_LOOK,المظهر
+SETTINGS_FEEL,الصوت والاهتزاز
+SETTINGS_PRIVACY,الخصوصية
+QUICK_MODE,الوضع السريع
+QUICK_MODE_DESC,النتيجة فورًا دون حركة
+SWIPE,السحب للرمي
+SHAKE,الهز للرمي
+AUTO_ADVANCE,نقل الدور تلقائيًا
+SOUND,الصوت
+HAPTICS,الاهتزاز
+KEEP_AWAKE,إبقاء الشاشة مضاءة
+PIPS,نقاط على d6
+THEME,السمة
+THEME_SYSTEM,تلقائي
+THEME_LIGHT,فاتح
+THEME_DARK,داكن
+LANGUAGE,اللغة
+PRIVACY_OPTIONS,خصوصية الإعلانات
+SKIN_IVORY,عاج
+SKIN_OBSIDIAN,سبج
+SKIN_JADE,يشم
+SKIN_RUBY,ياقوت أحمر
+SKIN_BRASS,نحاس
+SKIN_BONE,عظم وحبر
+SKIN_SAPPHIRE,ياقوت أزرق
+SKIN_AMBER,كهرمان
+SURFACE_AUTO,تلقائي
+SURFACE_FELT,لباد
+SURFACE_WALNUT,جوز
+SURFACE_SLATE,أردواز
+SURFACE_LINEN,كتان
+PREMIUM_TITLE,{name} مظهر مميز
+PREMIUM_BODY,شاهد إعلانًا قصيرًا لاستخدامه 24 ساعة.
+PREMIUM_WATCH,مشاهدة إعلان · 24 ساعة
+PREMIUM_NO_AD,لا يوجد إعلان متاح الآن. حاول لاحقًا.
+PREMIUM_UNLOCKED,{name} لك لمدة 24 ساعة.
+PREMIUM_LEFT,بقي {hours} س
+TRACKING_REASON,يتيح لنا ذلك عرض إعلانات تناسبك أكثر. إذا رفضت فسيعمل Rollkeeper بالطريقة نفسها.

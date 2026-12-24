@@ -1,0 +1,157 @@
+keys,en,nl
+TAB_TABLE,Table,Tafel
+TAB_LIBRARY,Library,Bibliotheek
+TAB_HISTORY,History,Geschiedenis
+TAB_SETTINGS,Settings,Instellingen
+DIE_LETTER,d,d
+DIE_COIN,coin,munt
+COIN_HEADS,Heads,Kop
+COIN_TAILS,Tails,Munt
+COINS_RESULT,{heads} heads · {tails} tails,{heads} kop · {tails} munt
+ROLL,Roll,Gooi
+ROLL_AGAIN,Roll again,Opnieuw
+ROLL_REST,Roll the rest,Gooi de rest
+NEXT_TURN,Next turn,Volgende beurt
+NEXT_PLAYER,Next: {name},Nu {name}
+END_TURN,End turn,Beurt klaar
+END_GAME,End game,Spel sluiten
+END_GAME_TITLE,End this game?,Dit spel sluiten?
+END_GAME_BODY,The counters of this game are reset. The rolls stay in your history.,De tellers van dit spel gaan op nul. De worpen blijven in je geschiedenis.
+CANCEL,Cancel,Annuleren
+CLOSE,Close,Sluiten
+DONE,Done,Klaar
+TABLE_EMPTY_TITLE,Ready to roll,Klaar om te gooien
+TABLE_EMPTY_HINT,"Swipe, shake or tap Roll","Veeg, schud of tik op Gooi"
+TABLE_NO_DICE,Pick your dice below,Kies hieronder je dobbelstenen
+DICE_TITLE,Your dice,Jouw stenen
+DICE_CHANGE,Change dice,Stenen wijzigen
+DICE_CHOOSE,Choose dice,Kies stenen
+DICE_OWN,My dice,Eigen stenen
+DICE_HINT,"Tap a die to add it, tap − to remove it","Tik op een steen om toe te voegen, op − om weg te halen"
+DICE_ADD,Add {die},{die} toevoegen
+DICE_REMOVE,Remove {die},{die} weghalen
+DICE_CLEAR,Clear all,Wis alles
+TABLE_MAX_DICE,40 dice is the maximum,40 dobbelstenen is het maximum
+TABLE_ROLLING,Rolling…,Daar gaat-ie…
+HOLD_HINT,Tap dice to hold them,Tik op dobbelstenen om ze vast te houden
+HELD_COUNT,{count} held,{count} vastgehouden
+ROLL_OF,Roll {roll} of 3,Worp {roll} van 3
+GAME_ROLLS,Rolls: {rolls},Worpen: {rolls}
+END_SHORT,Close,Sluit
+DOUBLES_STATUS,Doubles {streak} of 3,Dubbel {streak} van 3
+ROLLED_BY,{name} rolled,{name} gooide
+PRESET_FIVE_DICE,Five Dice,Five Dice
+PRESET_FIVE_DICE_DESC,"Three rolls per turn, hold what you like, with scoring tips.","Drie worpen per beurt, houd vast wat je wilt, met scoretips."
+PRESET_PROPERTY_DICE,Property Dice,Property Dice
+PRESET_PROPERTY_DICE_DESC,"Two dice. Doubles roll again, the third double means jail.","Twee stenen. Dubbel is opnieuw gooien, de derde keer de gevangenis in."
+PRESET_SETTLERS_DICE,Settlers Dice,Settlers Dice
+PRESET_SETTLERS_DICE_DESC,Two dice with a robber alert on 7 and a counter per number.,"Twee stenen, roveralarm bij 7 en een teller per getal."
+INSIGHT_NAT20,Natural 20,Natuurlijke 20
+INSIGHT_NAT20_DETAIL,The best you can roll,Hoger kan niet
+INSIGHT_NAT1,Natural 1,Natuurlijke 1
+INSIGHT_NAT1_DETAIL,Better luck next time,Volgende keer beter
+INSIGHT_DOUBLES,Doubles,Dubbel
+INSIGHT_DOUBLES_DETAIL,Both show {value},Allebei {value}
+INSIGHT_ALL_SAME,All {value}!,Allemaal {value}!
+INSIGHT_BEST,Best: {best},Beste: {best}
+INSIGHT_ALSO,Also {tips},Ook {tips}
+INSIGHT_FIVE_KIND,Five of a kind!,Vijf gelijke!
+INSIGHT_FIVE_KIND_DETAIL,50 points,50 punten
+INSIGHT_MOVE,Move {total} spaces,Ga {total} vakjes vooruit
+INSIGHT_DOUBLES_AGAIN,"Doubles: move {total}, roll again","Dubbel: {total} vooruit, gooi opnieuw"
+INSIGHT_DOUBLES_STREAK,Doubles {streak} of 3,Dubbel {streak} van 3
+INSIGHT_JAIL,Third double: go to jail,Derde dubbel: naar de gevangenis
+INSIGHT_JAIL_DETAIL,Your turn is over,Je beurt is voorbij
+INSIGHT_ROBBER,The robber strikes!,De rover slaat toe!
+INSIGHT_ROBBER_DETAIL,"Move the robber, check for full hands","Verplaats de rover, controleer volle handen"
+INSIGHT_PRODUCE,{total} produces,{total} levert op
+INSIGHT_PRODUCE_DETAIL,This game: {count} of {rolls},Dit spel: {count} van {rolls}
+SCORE_1,Ones,Enen
+SCORE_2,Twos,Tweeën
+SCORE_3,Threes,Drieën
+SCORE_4,Fours,Vieren
+SCORE_5,Fives,Vijven
+SCORE_6,Sixes,Zessen
+SCORE_THREE_KIND,Three of a kind,Drie gelijke
+SCORE_FOUR_KIND,Four of a kind,Vier gelijke
+SCORE_FULL_HOUSE,Full house,Full house
+SCORE_SMALL_STRAIGHT,Small straight,Kleine straat
+SCORE_LARGE_STRAIGHT,Large straight,Grote straat
+SCORE_FIVE_KIND,Five of a kind,Vijf gelijke
+SCORE_CHANCE,Chance,Kans
+PLAYERS,Players,Spelers
+PLAYERS_ADD,Add players,Spelers
+PLAYERS_HINT,Tap a name to give that player the turn. Tap the colour to change it.,Tik op een naam om die speler de beurt te geven. Tik op de kleur om die te wijzigen.
+PLAYERS_EMPTY,Add names and the turn moves along by itself.,Voeg namen toe en de beurt schuift vanzelf door.
+PLAYER_NAME,Name,Naam
+ADD,Add,Voeg toe
+TURN,Turn,Beurt
+LIBRARY_GAMES,Games,Spellen
+LIBRARY_RECENT,Recently used,Recent gebruikt
+LIBRARY_SKINS,Dice,Dobbelstenen
+LIBRARY_SURFACES,Tables,Tafels
+PLAY,Play,Speel
+CONTINUE,Resume,Verder
+ACTIVE,On the table,Op tafel
+HISTORY_EMPTY_TITLE,No rolls yet,Nog geen worpen
+HISTORY_EMPTY,Everything you roll shows up here.,Alles wat je gooit zie je hier terug.
+HISTORY_EVERYONE,Everyone,Iedereen
+HISTORY_CLEAR,Clear,Wissen
+HISTORY_CLEAR_TITLE,Clear the history?,Geschiedenis wissen?
+HISTORY_CLEAR_BODY,All rolls are deleted. This cannot be undone.,Alle worpen worden verwijderd. Dit kun je niet terugdraaien.
+HISTORY_ROLLS,Rolls,Worpen
+HISTORY_AVERAGE,Average,Gemiddeld
+HISTORY_HIGHEST,Highest,Hoogste
+TODAY,Today,Vandaag
+YESTERDAY,Yesterday,Gisteren
+SETTINGS_ROLLING,Rolling,Gooien
+SETTINGS_LOOK,Appearance,Weergave
+SETTINGS_FEEL,Sound and feel,Geluid en gevoel
+SETTINGS_PRIVACY,Privacy,Privacy
+QUICK_MODE,Quick mode,Snelmodus
+QUICK_MODE_DESC,Result at once without animation,"Meteen de uitkomst, zonder animatie"
+SWIPE,Swipe to roll,Vegen om te gooien
+SHAKE,Shake to roll,Schudden om te gooien
+AUTO_ADVANCE,Pass the turn automatically,Beurt automatisch doorgeven
+SOUND,Sound,Geluid
+HAPTICS,Vibration,Trillingen
+KEEP_AWAKE,Keep the screen on,Scherm aan houden
+PIPS,Pips on the d6,Ogen op de d6
+THEME,Theme,Thema
+THEME_SYSTEM,Auto,Auto
+THEME_LIGHT,Light,Licht
+THEME_DARK,Dark,Donker
+LANGUAGE,Language,Taal
+PRIVACY_OPTIONS,Ad privacy choices,Privacykeuzes voor advertenties
+SKIN_IVORY,Ivory,Ivoor
+SKIN_OBSIDIAN,Obsidian,Obsidiaan
+SKIN_JADE,Jade,Jade
+SKIN_RUBY,Ruby,Robijn
+SKIN_BRASS,Brass,Messing
+SKIN_BONE,Bone & Ink,Been & inkt
+SKIN_SAPPHIRE,Sapphire,Saffier
+SKIN_AMBER,Amber,Amber
+SURFACE_AUTO,Automatic,Automatisch
+SURFACE_FELT,Felt,Vilt
+SURFACE_WALNUT,Walnut,Walnoot
+SURFACE_SLATE,Slate,Leisteen
+SURFACE_LINEN,Linen,Linnen
+PRO,Rollkeeper Pro,Rollkeeper Pro
+PRO_DESC,No ads and every premium skin. Pay once.,Geen advertenties en alle premium skins. Eenmalig betalen.
+PRO_ACTIVE,Thank you! Everything is unlocked.,Dank je wel! Alles is ontgrendeld.
+PRO_BUY,Unlock for {price},Ontgrendel voor {price}
+PRO_BUY_NO_PRICE,Unlock Pro,Ontgrendel Pro
+PRO_RESTORE,Restore purchase,Aankoop herstellen
+PRO_UNAVAILABLE,The store is not available right now.,De winkel is nu niet bereikbaar.
+PRO_FAILED,The purchase did not go through.,De aankoop is niet gelukt.
+PRO_PENDING,The purchase is waiting for approval.,De aankoop wacht op goedkeuring.
+PRO_RESTORED,Your purchase has been restored.,Je aankoop is hersteld.
+PRO_NOTHING,No earlier purchase found.,Geen eerdere aankoop gevonden.
+PREMIUM_TITLE,{name} is a premium look,{name} is een premium stijl
+PREMIUM_BODY,Watch a short ad to use it for 24 hours.,Bekijk een korte advertentie en gebruik hem 24 uur.
+PREMIUM_BODY_PRO,"Watch a short ad to use it for 24 hours, or unlock everything with Pro.","Bekijk een korte advertentie en gebruik hem 24 uur, of ontgrendel alles met Pro."
+PREMIUM_WATCH,Watch ad · 24 hours,Bekijk advertentie · 24 uur
+PREMIUM_NO_AD,No ad available right now. Try again later.,Nu geen advertentie beschikbaar. Probeer het later.
+PREMIUM_UNLOCKED,{name} is yours for 24 hours.,{name} is 24 uur van jou.
+PREMIUM_LEFT,{hours} h left,nog {hours} u
+TRACKING_REASON,This lets us show ads that suit you better. Rollkeeper works the same if you say no.,"Hiermee tonen we advertenties die beter bij je passen. Zeg je nee, dan werkt Rollkeeper precies hetzelfde."

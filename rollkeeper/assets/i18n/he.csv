@@ -1,0 +1,142 @@
+keys,he
+TAB_TABLE,שולחן
+TAB_LIBRARY,אוסף
+TAB_HISTORY,היסטוריה
+TAB_SETTINGS,הגדרות
+DIE_LETTER,d
+DIE_COIN,מטבע
+COIN_HEADS,עץ
+COIN_TAILS,פלי
+COINS_RESULT,{heads}× עץ · {tails}× פלי
+ROLL,הטלה
+ROLL_AGAIN,הטלה נוספת
+ROLL_REST,הטלת השאר
+NEXT_TURN,התור הבא
+NEXT_PLAYER,התור של {name}
+END_TURN,סיום התור
+END_GAME,סיום המשחק
+END_GAME_TITLE,סיום המשחק?
+END_GAME_BODY,המונים של המשחק יתאפסו. ההטלות יישארו בהיסטוריה.
+CANCEL,ביטול
+CLOSE,סגירה
+DONE,סיום
+TABLE_EMPTY_TITLE,מוכנים להטלה
+TABLE_EMPTY_HINT,"החליקו, נערו או הקישו על הטלה"
+TABLE_NO_DICE,בחרו קוביות למטה
+DICE_TITLE,הקוביות שלך
+DICE_CHANGE,החלפת קוביות
+DICE_CHOOSE,בחירת קוביות
+DICE_OWN,הקוביות שלי
+DICE_HINT,"הקישו על קובייה כדי להוסיף, על − כדי להסיר"
+DICE_ADD,הוספת {die}
+DICE_REMOVE,הסרת {die}
+DICE_CLEAR,ניקוי הכול
+TABLE_MAX_DICE,המקסימום הוא 40 קוביות
+TABLE_ROLLING,מתגלגל…
+HOLD_HINT,הקישו על קוביות כדי לשמור אותן
+HELD_COUNT,נשמרו: {count}
+ROLL_OF,הטלה {roll} מתוך 3
+GAME_ROLLS,הטלות: {rolls}
+END_SHORT,סגירה
+DOUBLES_STATUS,דאבל {streak} מתוך 3
+ROLLED_BY,הטלה של {name}
+PRESET_FIVE_DICE_DESC,"שלוש הטלות בכל תור, שומרים מה שרוצים, עם טיפים לניקוד."
+PRESET_PROPERTY_DICE_DESC,"שתי קוביות. דאבל מזכה בהטלה נוספת, השלישי שולח לכלא."
+PRESET_SETTLERS_DICE_DESC,"שתי קוביות, התראת שודד ב-7 ומונה לכל מספר."
+INSIGHT_NAT20,20 טבעי
+INSIGHT_NAT20_DETAIL,אין טוב מזה
+INSIGHT_NAT1,1 טבעי
+INSIGHT_NAT1_DETAIL,בהצלחה בפעם הבאה
+INSIGHT_DOUBLES,דאבל
+INSIGHT_DOUBLES_DETAIL,שתיהן מראות {value}
+INSIGHT_ALL_SAME,כולן {value}!
+INSIGHT_BEST,הכי טוב: {best}
+INSIGHT_ALSO,גם {tips}
+INSIGHT_FIVE_KIND,חמישייה!
+INSIGHT_FIVE_KIND_DETAIL,50 נקודות
+INSIGHT_MOVE,התקדמות של {total} משבצות
+INSIGHT_DOUBLES_AGAIN,דאבל: {total} קדימה והטלה נוספת
+INSIGHT_DOUBLES_STREAK,דאבל {streak} מתוך 3
+INSIGHT_JAIL,דאבל שלישי: לכלא
+INSIGHT_JAIL_DETAIL,התור שלך נגמר
+INSIGHT_ROBBER,השודד תוקף!
+INSIGHT_ROBBER_DETAIL,"הזיזו את השודד, בדקו ידיים מלאות"
+INSIGHT_PRODUCE,{total} מניב
+INSIGHT_PRODUCE_DETAIL,במשחק הזה: {count} מתוך {rolls}
+SCORE_1,אחדות
+SCORE_2,שתיים
+SCORE_3,שלוש
+SCORE_4,ארבע
+SCORE_5,חמש
+SCORE_6,שש
+SCORE_THREE_KIND,שלישייה
+SCORE_FOUR_KIND,רביעייה
+SCORE_FULL_HOUSE,פול האוס
+SCORE_SMALL_STRAIGHT,רצף קטן
+SCORE_LARGE_STRAIGHT,רצף גדול
+SCORE_FIVE_KIND,חמישייה
+SCORE_CHANCE,מזל
+PLAYERS,שחקנים
+PLAYERS_ADD,שחקנים
+PLAYERS_HINT,הקישו על שם כדי להעביר אליו את התור. הקישו על הצבע כדי לשנות אותו.
+PLAYERS_EMPTY,הוסיפו שמות והתור יעבור מעצמו.
+PLAYER_NAME,שם
+ADD,הוספה
+TURN,תור
+LIBRARY_GAMES,משחקים
+LIBRARY_RECENT,בשימוש לאחרונה
+LIBRARY_SKINS,קוביות
+LIBRARY_SURFACES,שולחנות
+PLAY,משחק
+CONTINUE,המשך
+ACTIVE,על השולחן
+HISTORY_EMPTY_TITLE,עדיין אין הטלות
+HISTORY_EMPTY,כל ההטלות שלך יופיעו כאן.
+HISTORY_EVERYONE,כולם
+HISTORY_CLEAR,ניקוי
+HISTORY_CLEAR_TITLE,לנקות את ההיסטוריה?
+HISTORY_CLEAR_BODY,כל ההטלות יימחקו. אי אפשר לבטל את הפעולה.
+HISTORY_ROLLS,הטלות
+HISTORY_AVERAGE,ממוצע
+HISTORY_HIGHEST,הגבוה ביותר
+TODAY,היום
+YESTERDAY,אתמול
+SETTINGS_ROLLING,הטלה
+SETTINGS_LOOK,מראה
+SETTINGS_FEEL,צליל ותחושה
+SETTINGS_PRIVACY,פרטיות
+QUICK_MODE,מצב מהיר
+QUICK_MODE_DESC,"תוצאה מיידית, בלי אנימציה"
+SWIPE,החלקה להטלה
+SHAKE,ניעור להטלה
+AUTO_ADVANCE,העברת התור אוטומטית
+SOUND,צליל
+HAPTICS,רטט
+KEEP_AWAKE,השארת המסך דולק
+PIPS,נקודות על d6
+THEME,ערכת נושא
+THEME_SYSTEM,אוטומטי
+THEME_LIGHT,בהיר
+THEME_DARK,כהה
+LANGUAGE,שפה
+PRIVACY_OPTIONS,פרטיות במודעות
+SKIN_IVORY,שנהב
+SKIN_OBSIDIAN,אובסידיאן
+SKIN_JADE,ירקן
+SKIN_RUBY,אודם
+SKIN_BRASS,פליז
+SKIN_BONE,עצם ודיו
+SKIN_SAPPHIRE,ספיר
+SKIN_AMBER,ענבר
+SURFACE_AUTO,אוטומטי
+SURFACE_FELT,לבד
+SURFACE_WALNUT,אגוז
+SURFACE_SLATE,צפחה
+SURFACE_LINEN,פשתן
+PREMIUM_TITLE,{name} הוא עיצוב פרימיום
+PREMIUM_BODY,צפו במודעה קצרה והשתמשו בו 24 שעות.
+PREMIUM_WATCH,צפייה במודעה · 24 שעות
+PREMIUM_NO_AD,אין כרגע מודעה זמינה. נסו שוב מאוחר יותר.
+PREMIUM_UNLOCKED,{name} שלך ל-24 שעות.
+PREMIUM_LEFT,עוד {hours} שע׳
+TRACKING_REASON,"כך נוכל להציג מודעות שמתאימות לך יותר. אם תסרבו, Rollkeeper יפעל בדיוק אותו דבר."

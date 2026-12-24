@@ -1,0 +1,142 @@
+keys,hi
+TAB_TABLE,टेबल
+TAB_LIBRARY,संग्रह
+TAB_HISTORY,इतिहास
+TAB_SETTINGS,सेटिंग
+DIE_LETTER,d
+DIE_COIN,सिक्का
+COIN_HEADS,चित
+COIN_TAILS,पट
+COINS_RESULT,{heads}× चित · {tails}× पट
+ROLL,फेंकें
+ROLL_AGAIN,फिर फेंकें
+ROLL_REST,बाकी फेंकें
+NEXT_TURN,अगली बारी
+NEXT_PLAYER,बारी: {name}
+END_TURN,बारी खत्म
+END_GAME,खेल खत्म करें
+END_GAME_TITLE,खेल खत्म करें?
+END_GAME_BODY,इस खेल की गिनती शून्य हो जाएगी। आपकी चालें इतिहास में रहेंगी।
+CANCEL,रद्द करें
+CLOSE,बंद करें
+DONE,हो गया
+TABLE_EMPTY_TITLE,फेंकने के लिए तैयार
+TABLE_EMPTY_HINT,"स्वाइप करें, हिलाएँ या फेंकें पर टैप करें"
+TABLE_NO_DICE,नीचे अपने पासे चुनें
+DICE_TITLE,आपके पासे
+DICE_CHANGE,पासे बदलें
+DICE_CHOOSE,पासे चुनें
+DICE_OWN,मेरे पासे
+DICE_HINT,"जोड़ने के लिए पासे पर, हटाने के लिए − पर टैप करें"
+DICE_ADD,{die} जोड़ें
+DICE_REMOVE,{die} हटाएँ
+DICE_CLEAR,सब हटाएँ
+TABLE_MAX_DICE,अधिकतम 40 पासे
+TABLE_ROLLING,पासे लुढ़क रहे हैं…
+HOLD_HINT,रोकने के लिए पासों पर टैप करें
+HELD_COUNT,रोके गए: {count}
+ROLL_OF,3 में से चाल {roll}
+GAME_ROLLS,चालें: {rolls}
+END_SHORT,बंद करें
+DOUBLES_STATUS,3 में से जोड़ी {streak}
+ROLLED_BY,चाल: {name}
+PRESET_FIVE_DICE_DESC,"हर बारी में तीन चालें, जो चाहें रोकें, अंकों के सुझाव के साथ।"
+PRESET_PROPERTY_DICE_DESC,"दो पासे। जोड़ी आने पर फिर फेंकें, तीसरी जोड़ी पर जेल।"
+PRESET_SETTLERS_DICE_DESC,"दो पासे, 7 पर लुटेरे की चेतावनी और हर अंक की गिनती।"
+INSIGHT_NAT20,नैचुरल 20
+INSIGHT_NAT20_DETAIL,इससे बेहतर कुछ नहीं
+INSIGHT_NAT1,नैचुरल 1
+INSIGHT_NAT1_DETAIL,अगली बार किस्मत साथ देगी
+INSIGHT_DOUBLES,जोड़ी
+INSIGHT_DOUBLES_DETAIL,दोनों पर {value}
+INSIGHT_ALL_SAME,सभी {value}!
+INSIGHT_BEST,सबसे अच्छा: {best}
+INSIGHT_ALSO,और भी {tips}
+INSIGHT_FIVE_KIND,पाँच समान!
+INSIGHT_FIVE_KIND_DETAIL,50 अंक
+INSIGHT_MOVE,{total} घर आगे बढ़ें
+INSIGHT_DOUBLES_AGAIN,"जोड़ी: {total} घर आगे, फिर फेंकें"
+INSIGHT_DOUBLES_STREAK,3 में से जोड़ी {streak}
+INSIGHT_JAIL,तीसरी जोड़ी: जेल जाएँ
+INSIGHT_JAIL_DETAIL,आपकी बारी खत्म
+INSIGHT_ROBBER,लुटेरे का हमला!
+INSIGHT_ROBBER_DETAIL,"लुटेरे को हटाएँ, भरे हाथ जाँचें"
+INSIGHT_PRODUCE,{total} से उपज
+INSIGHT_PRODUCE_DETAIL,इस खेल में: {rolls} में से {count}
+SCORE_1,एक
+SCORE_2,दो
+SCORE_3,तीन
+SCORE_4,चार
+SCORE_5,पाँच
+SCORE_6,छह
+SCORE_THREE_KIND,तीन समान
+SCORE_FOUR_KIND,चार समान
+SCORE_FULL_HOUSE,फ़ुल हाउस
+SCORE_SMALL_STRAIGHT,छोटी सीढ़ी
+SCORE_LARGE_STRAIGHT,बड़ी सीढ़ी
+SCORE_FIVE_KIND,पाँच समान
+SCORE_CHANCE,मौका
+PLAYERS,खिलाड़ी
+PLAYERS_ADD,खिलाड़ी
+PLAYERS_HINT,बारी देने के लिए नाम पर टैप करें। रंग बदलने के लिए रंग पर टैप करें।
+PLAYERS_EMPTY,नाम जोड़ें और बारी अपने आप आगे बढ़ेगी।
+PLAYER_NAME,नाम
+ADD,जोड़ें
+TURN,बारी
+LIBRARY_GAMES,खेल
+LIBRARY_RECENT,हाल में इस्तेमाल
+LIBRARY_SKINS,पासे
+LIBRARY_SURFACES,टेबल
+PLAY,खेलें
+CONTINUE,जारी रखें
+ACTIVE,टेबल पर
+HISTORY_EMPTY_TITLE,अभी कोई चाल नहीं
+HISTORY_EMPTY,"आप जो भी फेंकेंगे, यहाँ दिखेगा।"
+HISTORY_EVERYONE,सभी
+HISTORY_CLEAR,मिटाएँ
+HISTORY_CLEAR_TITLE,इतिहास मिटाएँ?
+HISTORY_CLEAR_BODY,सभी चालें मिट जाएँगी। इसे वापस नहीं लाया जा सकता।
+HISTORY_ROLLS,चालें
+HISTORY_AVERAGE,औसत
+HISTORY_HIGHEST,सबसे ज़्यादा
+TODAY,आज
+YESTERDAY,कल
+SETTINGS_ROLLING,फेंकना
+SETTINGS_LOOK,दिखावट
+SETTINGS_FEEL,ध्वनि और कंपन
+SETTINGS_PRIVACY,निजता
+QUICK_MODE,तेज़ मोड
+QUICK_MODE_DESC,बिना ऐनिमेशन तुरंत नतीजा
+SWIPE,स्वाइप से फेंकें
+SHAKE,हिलाकर फेंकें
+AUTO_ADVANCE,बारी अपने आप आगे बढ़ाएँ
+SOUND,ध्वनि
+HAPTICS,कंपन
+KEEP_AWAKE,स्क्रीन चालू रखें
+PIPS,d6 पर बिंदु
+THEME,थीम
+THEME_SYSTEM,ऑटो
+THEME_LIGHT,हल्की
+THEME_DARK,गहरी
+LANGUAGE,भाषा
+PRIVACY_OPTIONS,विज्ञापन निजता
+SKIN_IVORY,हाथीदाँत
+SKIN_OBSIDIAN,ऑब्सीडियन
+SKIN_JADE,जेड
+SKIN_RUBY,माणिक
+SKIN_BRASS,पीतल
+SKIN_BONE,हड्डी और स्याही
+SKIN_SAPPHIRE,नीलम
+SKIN_AMBER,अंबर
+SURFACE_AUTO,अपने आप
+SURFACE_FELT,फ़ेल्ट
+SURFACE_WALNUT,अखरोट
+SURFACE_SLATE,स्लेट
+SURFACE_LINEN,लिनन
+PREMIUM_TITLE,{name} एक प्रीमियम रूप है
+PREMIUM_BODY,छोटा विज्ञापन देखें और इसे 24 घंटे इस्तेमाल करें।
+PREMIUM_WATCH,विज्ञापन देखें · 24 घंटे
+PREMIUM_NO_AD,अभी कोई विज्ञापन उपलब्ध नहीं है। बाद में कोशिश करें।
+PREMIUM_UNLOCKED,{name} 24 घंटे के लिए आपका है।
+PREMIUM_LEFT,{hours} घंटे बाकी
+TRACKING_REASON,इससे हम आपके लिए ज़्यादा उपयुक्त विज्ञापन दिखा सकते हैं। मना करने पर भी Rollkeeper वैसे ही काम करेगा।

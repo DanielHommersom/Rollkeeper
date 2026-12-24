@@ -1,0 +1,142 @@
+keys,pl
+TAB_TABLE,Stół
+TAB_LIBRARY,Kolekcja
+TAB_HISTORY,Historia
+TAB_SETTINGS,Ustawienia
+DIE_LETTER,k
+DIE_COIN,moneta
+COIN_HEADS,Orzeł
+COIN_TAILS,Reszka
+COINS_RESULT,{heads}× Orzeł · {tails}× Reszka
+ROLL,Rzuć
+ROLL_AGAIN,Rzuć ponownie
+ROLL_REST,Rzuć resztą
+NEXT_TURN,Następna tura
+NEXT_PLAYER,Teraz: {name}
+END_TURN,Zakończ turę
+END_GAME,Zakończ grę
+END_GAME_TITLE,Zakończ grę?
+END_GAME_BODY,Liczniki tej gry zostaną wyzerowane. Rzuty pozostaną w historii.
+CANCEL,Anuluj
+CLOSE,Zamknij
+DONE,Gotowe
+TABLE_EMPTY_TITLE,Można rzucać
+TABLE_EMPTY_HINT,"Przesuń, potrząśnij lub dotknij Rzuć"
+TABLE_NO_DICE,Wybierz kości poniżej
+DICE_TITLE,Twoje kości
+DICE_CHANGE,Zmień kości
+DICE_CHOOSE,Wybierz kości
+DICE_OWN,Moje kości
+DICE_HINT,"Dotknij kości, aby ją dodać, lub −, aby usunąć"
+DICE_ADD,Dodaj {die}
+DICE_REMOVE,Usuń {die}
+DICE_CLEAR,Usuń wszystkie
+TABLE_MAX_DICE,Maksymalnie 40 kości
+TABLE_ROLLING,Kości w ruchu…
+HOLD_HINT,"Dotknij kości, aby je zatrzymać"
+HELD_COUNT,Zatrzymane: {count}
+ROLL_OF,Rzut {roll} z 3
+GAME_ROLLS,Rzuty: {rolls}
+END_SHORT,Zamknij
+DOUBLES_STATUS,Dublet {streak} z 3
+ROLLED_BY,Rzut: {name}
+PRESET_FIVE_DICE_DESC,"Trzy rzuty na turę, zatrzymuj, co chcesz, ze wskazówkami punktacji."
+PRESET_PROPERTY_DICE_DESC,"Dwie kości. Dublet to kolejny rzut, trzeci oznacza więzienie."
+PRESET_SETTLERS_DICE_DESC,Dwie kości z alarmem złodzieja przy 7 i licznikiem każdej liczby.
+INSIGHT_NAT20,Naturalna 20
+INSIGHT_NAT20_DETAIL,Lepiej się nie da
+INSIGHT_NAT1,Naturalna 1
+INSIGHT_NAT1_DETAIL,Następnym razem będzie lepiej
+INSIGHT_DOUBLES,Dublet
+INSIGHT_DOUBLES_DETAIL,Na obu {value}
+INSIGHT_ALL_SAME,Same {value}!
+INSIGHT_BEST,Najlepiej: {best}
+INSIGHT_ALSO,Także {tips}
+INSIGHT_FIVE_KIND,Pięć jednakowych!
+INSIGHT_FIVE_KIND_DETAIL,50 punktów
+INSIGHT_MOVE,Idź o {total} pól
+INSIGHT_DOUBLES_AGAIN,"Dublet: idź o {total}, rzuć ponownie"
+INSIGHT_DOUBLES_STREAK,Dublet {streak} z 3
+INSIGHT_JAIL,Trzeci dublet: do więzienia
+INSIGHT_JAIL_DETAIL,Koniec twojej tury
+INSIGHT_ROBBER,Złodziej atakuje!
+INSIGHT_ROBBER_DETAIL,"Przesuń złodzieja, sprawdź pełne ręce"
+INSIGHT_PRODUCE,{total} daje surowce
+INSIGHT_PRODUCE_DETAIL,W tej grze: {count} z {rolls}
+SCORE_1,Jedynki
+SCORE_2,Dwójki
+SCORE_3,Trójki
+SCORE_4,Czwórki
+SCORE_5,Piątki
+SCORE_6,Szóstki
+SCORE_THREE_KIND,Trzy jednakowe
+SCORE_FOUR_KIND,Cztery jednakowe
+SCORE_FULL_HOUSE,Full
+SCORE_SMALL_STRAIGHT,Mały strit
+SCORE_LARGE_STRAIGHT,Duży strit
+SCORE_FIVE_KIND,Pięć jednakowych
+SCORE_CHANCE,Szansa
+PLAYERS,Gracze
+PLAYERS_ADD,Gracze
+PLAYERS_HINT,"Dotknij imienia, aby przekazać turę. Dotknij koloru, aby go zmienić."
+PLAYERS_EMPTY,"Dodaj imiona, a tura będzie przechodzić sama."
+PLAYER_NAME,Imię
+ADD,Dodaj
+TURN,Tura
+LIBRARY_GAMES,Gry
+LIBRARY_RECENT,Ostatnio używane
+LIBRARY_SKINS,Kości
+LIBRARY_SURFACES,Stoły
+PLAY,Graj
+CONTINUE,Wznów
+ACTIVE,Na stole
+HISTORY_EMPTY_TITLE,Brak rzutów
+HISTORY_EMPTY,Tu zobaczysz wszystkie swoje rzuty.
+HISTORY_EVERYONE,Wszyscy
+HISTORY_CLEAR,Wyczyść
+HISTORY_CLEAR_TITLE,Wyczyścić historię?
+HISTORY_CLEAR_BODY,Wszystkie rzuty zostaną usunięte. Tego nie można cofnąć.
+HISTORY_ROLLS,Rzuty
+HISTORY_AVERAGE,Średnia
+HISTORY_HIGHEST,Najwyższy
+TODAY,Dzisiaj
+YESTERDAY,Wczoraj
+SETTINGS_ROLLING,Rzucanie
+SETTINGS_LOOK,Wygląd
+SETTINGS_FEEL,Dźwięk i wibracje
+SETTINGS_PRIVACY,Prywatność
+QUICK_MODE,Tryb szybki
+QUICK_MODE_DESC,"Wynik od razu, bez animacji"
+SWIPE,Rzut przesunięciem
+SHAKE,Rzut potrząśnięciem
+AUTO_ADVANCE,Automatycznie przekazuj turę
+SOUND,Dźwięk
+HAPTICS,Wibracje
+KEEP_AWAKE,Nie wygaszaj ekranu
+PIPS,Oczka na k6
+THEME,Motyw
+THEME_SYSTEM,Auto
+THEME_LIGHT,Jasny
+THEME_DARK,Ciemny
+LANGUAGE,Język
+PRIVACY_OPTIONS,Prywatność reklam
+SKIN_IVORY,Kość słoniowa
+SKIN_OBSIDIAN,Obsydian
+SKIN_JADE,Jadeit
+SKIN_RUBY,Rubin
+SKIN_BRASS,Mosiądz
+SKIN_BONE,Kość i tusz
+SKIN_SAPPHIRE,Szafir
+SKIN_AMBER,Bursztyn
+SURFACE_AUTO,Automatycznie
+SURFACE_FELT,Filc
+SURFACE_WALNUT,Orzech
+SURFACE_SLATE,Łupek
+SURFACE_LINEN,Len
+PREMIUM_TITLE,{name} to wygląd premium
+PREMIUM_BODY,Obejrzyj krótką reklamę i używaj go przez 24 godziny.
+PREMIUM_WATCH,Obejrzyj reklamę · 24 godz.
+PREMIUM_NO_AD,Brak dostępnej reklamy. Spróbuj później.
+PREMIUM_UNLOCKED,{name} – twój wygląd na 24 godziny.
+PREMIUM_LEFT,jeszcze {hours} godz.
+TRACKING_REASON,"Dzięki temu możemy pokazywać lepiej dopasowane reklamy. Jeśli odmówisz, Rollkeeper będzie działać tak samo."

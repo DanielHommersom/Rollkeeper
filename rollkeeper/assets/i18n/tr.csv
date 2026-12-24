@@ -1,0 +1,142 @@
+keys,tr
+TAB_TABLE,Masa
+TAB_LIBRARY,Koleksiyon
+TAB_HISTORY,Geçmiş
+TAB_SETTINGS,Ayarlar
+DIE_LETTER,d
+DIE_COIN,para
+COIN_HEADS,Yazı
+COIN_TAILS,Tura
+COINS_RESULT,{heads}× Yazı · {tails}× Tura
+ROLL,Zar at
+ROLL_AGAIN,Tekrar at
+ROLL_REST,Kalanı at
+NEXT_TURN,Sonraki tur
+NEXT_PLAYER,Sıra: {name}
+END_TURN,Turu bitir
+END_GAME,Oyunu bitir
+END_GAME_TITLE,Oyunu bitir?
+END_GAME_BODY,Bu oyunun sayaçları sıfırlanır. Atışlar geçmişte kalır.
+CANCEL,Vazgeç
+CLOSE,Kapat
+DONE,Tamam
+TABLE_EMPTY_TITLE,Atışa hazır
+TABLE_EMPTY_HINT,"Kaydır, salla veya Zar at düğmesine dokun"
+TABLE_NO_DICE,Zarlarını aşağıdan seç
+DICE_TITLE,Zarların
+DICE_CHANGE,Zarları değiştir
+DICE_CHOOSE,Zar seç
+DICE_OWN,Zarlarım
+DICE_HINT,"Eklemek için zara, çıkarmak için − işaretine dokun"
+DICE_ADD,{die} ekle
+DICE_REMOVE,{die} çıkar
+DICE_CLEAR,Hepsini sil
+TABLE_MAX_DICE,En fazla 40 zar
+TABLE_ROLLING,Zarlar yuvarlanıyor…
+HOLD_HINT,Tutmak istediğin zarlara dokun
+HELD_COUNT,Tutulan: {count}
+ROLL_OF,Atış {roll} / 3
+GAME_ROLLS,Atış: {rolls}
+END_SHORT,Kapat
+DOUBLES_STATUS,Çift {streak} / 3
+ROLLED_BY,Atan: {name}
+PRESET_FIVE_DICE_DESC,"Her turda üç atış, istediğini tut, puan ipuçlarıyla."
+PRESET_PROPERTY_DICE_DESC,"İki zar. Çift gelirse tekrar atarsın, üçüncü çift hapse götürür."
+PRESET_SETTLERS_DICE_DESC,"İki zar, 7 gelince hırsız uyarısı ve her sayı için sayaç."
+INSIGHT_NAT20,Doğal 20
+INSIGHT_NAT20_DETAIL,Daha iyisi olamaz
+INSIGHT_NAT1,Doğal 1
+INSIGHT_NAT1_DETAIL,Bir dahaki sefere
+INSIGHT_DOUBLES,Çift
+INSIGHT_DOUBLES_DETAIL,İkisi de {value}
+INSIGHT_ALL_SAME,Hepsi {value}!
+INSIGHT_BEST,En iyi: {best}
+INSIGHT_ALSO,Ayrıca {tips}
+INSIGHT_FIVE_KIND,Beş aynı!
+INSIGHT_FIVE_KIND_DETAIL,50 puan
+INSIGHT_MOVE,{total} kare ilerle
+INSIGHT_DOUBLES_AGAIN,"Çift: {total} ilerle, tekrar at"
+INSIGHT_DOUBLES_STREAK,Çift {streak} / 3
+INSIGHT_JAIL,Üçüncü çift: hapse gir
+INSIGHT_JAIL_DETAIL,Sıran bitti
+INSIGHT_ROBBER,Hırsız geldi!
+INSIGHT_ROBBER_DETAIL,"Hırsızı taşı, dolu elleri kontrol et"
+INSIGHT_PRODUCE,{total} ürün veriyor
+INSIGHT_PRODUCE_DETAIL,Bu oyunda: {count} / {rolls}
+SCORE_1,Birler
+SCORE_2,İkiler
+SCORE_3,Üçler
+SCORE_4,Dörtler
+SCORE_5,Beşler
+SCORE_6,Altılar
+SCORE_THREE_KIND,Üç aynı
+SCORE_FOUR_KIND,Dört aynı
+SCORE_FULL_HOUSE,Full
+SCORE_SMALL_STRAIGHT,Küçük sıra
+SCORE_LARGE_STRAIGHT,Büyük sıra
+SCORE_FIVE_KIND,Beş aynı
+SCORE_CHANCE,Şans
+PLAYERS,Oyuncular
+PLAYERS_ADD,Oyuncular
+PLAYERS_HINT,Sırayı vermek için isme dokun. Değiştirmek için renge dokun.
+PLAYERS_EMPTY,"İsim ekle, sıra kendiliğinden ilerlesin."
+PLAYER_NAME,İsim
+ADD,Ekle
+TURN,Sıra
+LIBRARY_GAMES,Oyunlar
+LIBRARY_RECENT,Son kullanılanlar
+LIBRARY_SKINS,Zarlar
+LIBRARY_SURFACES,Masalar
+PLAY,Oyna
+CONTINUE,Devam et
+ACTIVE,Masada
+HISTORY_EMPTY_TITLE,Henüz atış yok
+HISTORY_EMPTY,Attığın her şey burada görünür.
+HISTORY_EVERYONE,Herkes
+HISTORY_CLEAR,Temizle
+HISTORY_CLEAR_TITLE,Geçmiş temizlensin mi?
+HISTORY_CLEAR_BODY,Tüm atışlar silinir. Bu işlem geri alınamaz.
+HISTORY_ROLLS,Atış
+HISTORY_AVERAGE,Ortalama
+HISTORY_HIGHEST,En yüksek
+TODAY,Bugün
+YESTERDAY,Dün
+SETTINGS_ROLLING,Atış
+SETTINGS_LOOK,Görünüm
+SETTINGS_FEEL,Ses ve his
+SETTINGS_PRIVACY,Gizlilik
+QUICK_MODE,Hızlı mod
+QUICK_MODE_DESC,"Animasyonsuz, anında sonuç"
+SWIPE,Kaydırarak at
+SHAKE,Sallayarak at
+AUTO_ADVANCE,Sırayı otomatik geçir
+SOUND,Ses
+HAPTICS,Titreşim
+KEEP_AWAKE,Ekranı açık tut
+PIPS,d6 üzerinde noktalar
+THEME,Tema
+THEME_SYSTEM,Oto
+THEME_LIGHT,Açık
+THEME_DARK,Koyu
+LANGUAGE,Dil
+PRIVACY_OPTIONS,Reklam gizliliği
+SKIN_IVORY,Fildişi
+SKIN_OBSIDIAN,Obsidyen
+SKIN_JADE,Yeşim
+SKIN_RUBY,Yakut
+SKIN_BRASS,Pirinç
+SKIN_BONE,Kemik ve mürekkep
+SKIN_SAPPHIRE,Safir
+SKIN_AMBER,Kehribar
+SURFACE_AUTO,Otomatik
+SURFACE_FELT,Keçe
+SURFACE_WALNUT,Ceviz
+SURFACE_SLATE,Arduvaz
+SURFACE_LINEN,Keten
+PREMIUM_TITLE,{name} premium bir görünümdür
+PREMIUM_BODY,"Kısa bir reklam izle, 24 saat kullan."
+PREMIUM_WATCH,Reklam izle · 24 saat
+PREMIUM_NO_AD,Şu anda reklam yok. Daha sonra tekrar dene.
+PREMIUM_UNLOCKED,{name} 24 saat senin.
+PREMIUM_LEFT,{hours} sa kaldı
+TRACKING_REASON,Böylece sana daha uygun reklamlar gösterebiliriz. Hayır dersen Rollkeeper aynı şekilde çalışır.

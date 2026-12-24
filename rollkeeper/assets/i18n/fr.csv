@@ -1,0 +1,142 @@
+keys,fr
+TAB_TABLE,Table
+TAB_LIBRARY,Collection
+TAB_HISTORY,Historique
+TAB_SETTINGS,Réglages
+DIE_LETTER,d
+DIE_COIN,pièce
+COIN_HEADS,Face
+COIN_TAILS,Pile
+COINS_RESULT,{heads}× Face · {tails}× Pile
+ROLL,Lancer
+ROLL_AGAIN,Relancer
+ROLL_REST,Lancer le reste
+NEXT_TURN,Tour suivant
+NEXT_PLAYER,"À toi, {name}"
+END_TURN,Finir le tour
+END_GAME,Finir la partie
+END_GAME_TITLE,Finir la partie ?
+END_GAME_BODY,Les compteurs de cette partie sont remis à zéro. Les lancers restent dans l’historique.
+CANCEL,Annuler
+CLOSE,Fermer
+DONE,OK
+TABLE_EMPTY_TITLE,À toi de lancer
+TABLE_EMPTY_HINT,"Balaie, secoue ou touche Lancer"
+TABLE_NO_DICE,Choisis tes dés ci-dessous
+DICE_TITLE,Tes dés
+DICE_CHANGE,Changer les dés
+DICE_CHOOSE,Choisir les dés
+DICE_OWN,Mes dés
+DICE_HINT,"Touche un dé pour l’ajouter, − pour le retirer"
+DICE_ADD,Ajouter {die}
+DICE_REMOVE,Retirer {die}
+DICE_CLEAR,Tout retirer
+TABLE_MAX_DICE,40 dés au maximum
+TABLE_ROLLING,Ça roule…
+HOLD_HINT,Touche les dés à garder
+HELD_COUNT,Dés gardés : {count}
+ROLL_OF,Lancer {roll} sur 3
+GAME_ROLLS,Lancers : {rolls}
+END_SHORT,Fermer
+DOUBLES_STATUS,Double {streak} sur 3
+ROLLED_BY,Lancer de {name}
+PRESET_FIVE_DICE_DESC,"Trois lancers par tour, garde ce que tu veux, avec des conseils de score."
+PRESET_PROPERTY_DICE_DESC,"Deux dés. Un double fait rejouer, le troisième mène en prison."
+PRESET_SETTLERS_DICE_DESC,"Deux dés, une alerte voleur sur 7 et un compteur par nombre."
+INSIGHT_NAT20,20 naturel
+INSIGHT_NAT20_DETAIL,Impossible de faire mieux
+INSIGHT_NAT1,1 naturel
+INSIGHT_NAT1_DETAIL,Plus de chance la prochaine fois
+INSIGHT_DOUBLES,Double
+INSIGHT_DOUBLES_DETAIL,Les deux affichent {value}
+INSIGHT_ALL_SAME,Que des {value} !
+INSIGHT_BEST,Meilleur : {best}
+INSIGHT_ALSO,Aussi {tips}
+INSIGHT_FIVE_KIND,Cinq identiques !
+INSIGHT_FIVE_KIND_DETAIL,50 points
+INSIGHT_MOVE,Avance de {total} cases
+INSIGHT_DOUBLES_AGAIN,"Double : avance de {total}, relance"
+INSIGHT_DOUBLES_STREAK,Double {streak} sur 3
+INSIGHT_JAIL,Troisième double : en prison
+INSIGHT_JAIL_DETAIL,Ton tour est fini
+INSIGHT_ROBBER,Le voleur frappe !
+INSIGHT_ROBBER_DETAIL,"Déplace le voleur, vérifie les mains pleines"
+INSIGHT_PRODUCE,Le {total} produit
+INSIGHT_PRODUCE_DETAIL,Cette partie : {count} sur {rolls}
+SCORE_1,As
+SCORE_2,Deux
+SCORE_3,Trois
+SCORE_4,Quatre
+SCORE_5,Cinq
+SCORE_6,Six
+SCORE_THREE_KIND,Brelan
+SCORE_FOUR_KIND,Carré
+SCORE_FULL_HOUSE,Full
+SCORE_SMALL_STRAIGHT,Petite suite
+SCORE_LARGE_STRAIGHT,Grande suite
+SCORE_FIVE_KIND,Cinq identiques
+SCORE_CHANCE,Chance
+PLAYERS,Joueurs
+PLAYERS_ADD,Joueurs
+PLAYERS_HINT,Touche un nom pour lui donner le tour. Touche la couleur pour la changer.
+PLAYERS_EMPTY,Ajoute des noms et le tour passe tout seul.
+PLAYER_NAME,Nom
+ADD,Ajouter
+TURN,À jouer
+LIBRARY_GAMES,Jeux
+LIBRARY_RECENT,Récents
+LIBRARY_SKINS,Dés
+LIBRARY_SURFACES,Tables
+PLAY,Jouer
+CONTINUE,Reprendre
+ACTIVE,Sur la table
+HISTORY_EMPTY_TITLE,Aucun lancer
+HISTORY_EMPTY,Tous tes lancers apparaissent ici.
+HISTORY_EVERYONE,Tous
+HISTORY_CLEAR,Effacer
+HISTORY_CLEAR_TITLE,Effacer l’historique ?
+HISTORY_CLEAR_BODY,Tous les lancers seront supprimés. C’est irréversible.
+HISTORY_ROLLS,Lancers
+HISTORY_AVERAGE,Moyenne
+HISTORY_HIGHEST,Maximum
+TODAY,Aujourd’hui
+YESTERDAY,Hier
+SETTINGS_ROLLING,Lancer
+SETTINGS_LOOK,Apparence
+SETTINGS_FEEL,Son et sensations
+SETTINGS_PRIVACY,Confidentialité
+QUICK_MODE,Mode rapide
+QUICK_MODE_DESC,"Résultat immédiat, sans animation"
+SWIPE,Balayer pour lancer
+SHAKE,Secouer pour lancer
+AUTO_ADVANCE,Passer le tour automatiquement
+SOUND,Son
+HAPTICS,Vibrations
+KEEP_AWAKE,Garder l’écran allumé
+PIPS,Points sur le d6
+THEME,Thème
+THEME_SYSTEM,Auto
+THEME_LIGHT,Clair
+THEME_DARK,Sombre
+LANGUAGE,Langue
+PRIVACY_OPTIONS,Choix publicitaires
+SKIN_IVORY,Ivoire
+SKIN_OBSIDIAN,Obsidienne
+SKIN_JADE,Jade
+SKIN_RUBY,Rubis
+SKIN_BRASS,Laiton
+SKIN_BONE,Os et encre
+SKIN_SAPPHIRE,Saphir
+SKIN_AMBER,Ambre
+SURFACE_AUTO,Automatique
+SURFACE_FELT,Feutre
+SURFACE_WALNUT,Noyer
+SURFACE_SLATE,Ardoise
+SURFACE_LINEN,Lin
+PREMIUM_TITLE,{name} est un style premium
+PREMIUM_BODY,Regarde une courte pub pour l’utiliser pendant 24 heures.
+PREMIUM_WATCH,Voir la pub · 24 h
+PREMIUM_NO_AD,Aucune pub disponible. Réessaie plus tard.
+PREMIUM_UNLOCKED,{name} est à toi pendant 24 heures.
+PREMIUM_LEFT,encore {hours} h
+TRACKING_REASON,"Cela nous permet d’afficher des publicités qui te correspondent mieux. Si tu refuses, Rollkeeper fonctionne de la même façon."

@@ -1,0 +1,11 @@
+[configuration]
+
+entry_symbol = "rollkeeper_native_init"
+compatibility_minimum = "4.7"
+
+[libraries]
+
+ios.debug = "res://native/bin/RollkeeperNative.xcframework"
+ios.release = "res://native/bin/RollkeeperNative.xcframework"
+macos.debug = "res://native/bin/libRollkeeperNative.macos.dylib"
+macos.release = "res://native/bin/libRollkeeperNative.macos.dylib"

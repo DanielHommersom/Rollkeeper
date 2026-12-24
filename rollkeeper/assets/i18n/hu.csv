@@ -1,0 +1,142 @@
+keys,hu
+TAB_TABLE,Asztal
+TAB_LIBRARY,Gyűjtemény
+TAB_HISTORY,Előzmények
+TAB_SETTINGS,Beállítások
+DIE_LETTER,d
+DIE_COIN,érme
+COIN_HEADS,Fej
+COIN_TAILS,Írás
+COINS_RESULT,{heads}× Fej · {tails}× Írás
+ROLL,Dobás
+ROLL_AGAIN,Dobj újra
+ROLL_REST,Többi dobása
+NEXT_TURN,Következő kör
+NEXT_PLAYER,Most: {name}
+END_TURN,Kör vége
+END_GAME,Játék vége
+END_GAME_TITLE,Játék vége?
+END_GAME_BODY,A játék számlálói lenullázódnak. A dobások az előzményekben maradnak.
+CANCEL,Mégse
+CLOSE,Bezárás
+DONE,Kész
+TABLE_EMPTY_TITLE,Jöhet a dobás
+TABLE_EMPTY_HINT,"Húzd el, rázd meg, vagy koppints a Dobásra"
+TABLE_NO_DICE,Válassz kockákat alább
+DICE_TITLE,Kockáid
+DICE_CHANGE,Kockák cseréje
+DICE_CHOOSE,Kockaválasztás
+DICE_OWN,Saját kockák
+DICE_HINT,"Koppints egy kockára a hozzáadáshoz, a − jelre az elvételhez"
+DICE_ADD,{die} hozzáadása
+DICE_REMOVE,{die} elvétele
+DICE_CLEAR,Összes törlése
+TABLE_MAX_DICE,Legfeljebb 40 kocka lehet
+TABLE_ROLLING,Gurulnak…
+HOLD_HINT,Koppints a megtartandó kockákra
+HELD_COUNT,Megtartva: {count}
+ROLL_OF,{roll}. dobás a 3-ból
+GAME_ROLLS,Dobások: {rolls}
+END_SHORT,Bezárás
+DOUBLES_STATUS,{streak}. dupla a 3-ból
+ROLLED_BY,Dobott: {name}
+PRESET_FIVE_DICE_DESC,"Körönként három dobás, tartsd meg, amit akarsz, pontozási tippekkel."
+PRESET_PROPERTY_DICE_DESC,"Két kocka. Duplánál újra dobsz, a harmadiknál börtön vár."
+PRESET_SETTLERS_DICE_DESC,"Két kocka, rablóriasztás 7-nél és számláló minden számhoz."
+INSIGHT_NAT20,Természetes 20
+INSIGHT_NAT20_DETAIL,Ennél jobb nincs
+INSIGHT_NAT1,Természetes 1
+INSIGHT_NAT1_DETAIL,Legközelebb jobb lesz
+INSIGHT_DOUBLES,Dupla
+INSIGHT_DOUBLES_DETAIL,Mindkettő {value}
+INSIGHT_ALL_SAME,Mind {value}!
+INSIGHT_BEST,Legjobb: {best}
+INSIGHT_ALSO,Még: {tips}
+INSIGHT_FIVE_KIND,Öt egyforma!
+INSIGHT_FIVE_KIND_DETAIL,50 pont
+INSIGHT_MOVE,Lépj {total} mezőt
+INSIGHT_DOUBLES_AGAIN,"Dupla: lépj {total} mezőt, dobj újra"
+INSIGHT_DOUBLES_STREAK,{streak}. dupla a 3-ból
+INSIGHT_JAIL,Harmadik dupla: irány a börtön
+INSIGHT_JAIL_DETAIL,A köröd véget ért
+INSIGHT_ROBBER,Lecsap a rabló!
+INSIGHT_ROBBER_DETAIL,"Mozgasd a rablót, nézd meg a teli kezeket"
+INSIGHT_PRODUCE,A {total} termel
+INSIGHT_PRODUCE_DETAIL,Ebben a játékban: {count} / {rolls}
+SCORE_1,Egyesek
+SCORE_2,Kettesek
+SCORE_3,Hármasok
+SCORE_4,Négyesek
+SCORE_5,Ötösök
+SCORE_6,Hatosok
+SCORE_THREE_KIND,Három egyforma
+SCORE_FOUR_KIND,Négy egyforma
+SCORE_FULL_HOUSE,Full
+SCORE_SMALL_STRAIGHT,Kis sor
+SCORE_LARGE_STRAIGHT,Nagy sor
+SCORE_FIVE_KIND,Öt egyforma
+SCORE_CHANCE,Esély
+PLAYERS,Játékosok
+PLAYERS_ADD,Játékosok
+PLAYERS_HINT,Koppints egy névre a kör átadásához. Koppints a színre a módosításához.
+PLAYERS_EMPTY,"Adj hozzá neveket, és a kör magától továbbmegy."
+PLAYER_NAME,Név
+ADD,Hozzáadás
+TURN,Soron
+LIBRARY_GAMES,Játékok
+LIBRARY_RECENT,Legutóbbiak
+LIBRARY_SKINS,Kockák
+LIBRARY_SURFACES,Asztalok
+PLAY,Játék
+CONTINUE,Folytatás
+ACTIVE,Az asztalon
+HISTORY_EMPTY_TITLE,Még nincs dobás
+HISTORY_EMPTY,Itt látod az összes dobásodat.
+HISTORY_EVERYONE,Mindenki
+HISTORY_CLEAR,Törlés
+HISTORY_CLEAR_TITLE,Törlöd az előzményeket?
+HISTORY_CLEAR_BODY,Az összes dobás törlődik. Ez nem vonható vissza.
+HISTORY_ROLLS,Dobások
+HISTORY_AVERAGE,Átlag
+HISTORY_HIGHEST,Legnagyobb
+TODAY,Ma
+YESTERDAY,Tegnap
+SETTINGS_ROLLING,Dobás
+SETTINGS_LOOK,Megjelenés
+SETTINGS_FEEL,Hang és rezgés
+SETTINGS_PRIVACY,Adatvédelem
+QUICK_MODE,Gyors mód
+QUICK_MODE_DESC,"Azonnali eredmény, animáció nélkül"
+SWIPE,Dobás elhúzással
+SHAKE,Dobás rázással
+AUTO_ADVANCE,Kör automatikus átadása
+SOUND,Hang
+HAPTICS,Rezgés
+KEEP_AWAKE,Képernyő ébren tartása
+PIPS,Pöttyök a d6-on
+THEME,Téma
+THEME_SYSTEM,Auto
+THEME_LIGHT,Világos
+THEME_DARK,Sötét
+LANGUAGE,Nyelv
+PRIVACY_OPTIONS,Hirdetések adatvédelme
+SKIN_IVORY,Elefántcsont
+SKIN_OBSIDIAN,Obszidián
+SKIN_JADE,Jáde
+SKIN_RUBY,Rubin
+SKIN_BRASS,Sárgaréz
+SKIN_BONE,Csont és tinta
+SKIN_SAPPHIRE,Zafír
+SKIN_AMBER,Borostyán
+SURFACE_AUTO,Automatikus
+SURFACE_FELT,Filc
+SURFACE_WALNUT,Dió
+SURFACE_SLATE,Pala
+SURFACE_LINEN,Len
+PREMIUM_TITLE,{name}: prémium megjelenés
+PREMIUM_BODY,"Nézz meg egy rövid hirdetést, és használd 24 órán át."
+PREMIUM_WATCH,Hirdetés · 24 óra
+PREMIUM_NO_AD,Most nincs elérhető hirdetés. Próbáld később.
+PREMIUM_UNLOCKED,{name}: 24 órán át a tiéd.
+PREMIUM_LEFT,még {hours} óra
+TRACKING_REASON,"Így hozzád jobban illő hirdetéseket mutathatunk. Ha nemet mondasz, a Rollkeeper ugyanúgy működik."

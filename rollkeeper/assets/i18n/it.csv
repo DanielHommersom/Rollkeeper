@@ -1,0 +1,142 @@
+keys,it
+TAB_TABLE,Tavolo
+TAB_LIBRARY,Raccolta
+TAB_HISTORY,Cronologia
+TAB_SETTINGS,Impostazioni
+DIE_LETTER,d
+DIE_COIN,moneta
+COIN_HEADS,Testa
+COIN_TAILS,Croce
+COINS_RESULT,{heads}× Testa · {tails}× Croce
+ROLL,Lancia
+ROLL_AGAIN,Lancia ancora
+ROLL_REST,Lancia il resto
+NEXT_TURN,Prossimo turno
+NEXT_PLAYER,Tocca a {name}
+END_TURN,Fine turno
+END_GAME,Termina partita
+END_GAME_TITLE,Termina partita?
+END_GAME_BODY,I contatori di questa partita si azzerano. I lanci restano nella cronologia.
+CANCEL,Annulla
+CLOSE,Chiudi
+DONE,Fine
+TABLE_EMPTY_TITLE,Pronti a lanciare
+TABLE_EMPTY_HINT,"Scorri, scuoti o tocca Lancia"
+TABLE_NO_DICE,Scegli i dadi qui sotto
+DICE_TITLE,I tuoi dadi
+DICE_CHANGE,Cambia dadi
+DICE_CHOOSE,Scegli i dadi
+DICE_OWN,I miei dadi
+DICE_HINT,"Tocca un dado per aggiungerlo, − per toglierlo"
+DICE_ADD,Aggiungi {die}
+DICE_REMOVE,Togli {die}
+DICE_CLEAR,Togli tutti
+TABLE_MAX_DICE,Il massimo è 40 dadi
+TABLE_ROLLING,Si lancia…
+HOLD_HINT,Tocca i dadi da tenere
+HELD_COUNT,Tenuti: {count}
+ROLL_OF,Lancio {roll} di 3
+GAME_ROLLS,Lanci: {rolls}
+END_SHORT,Chiudi
+DOUBLES_STATUS,Doppio {streak} di 3
+ROLLED_BY,Lancio di {name}
+PRESET_FIVE_DICE_DESC,"Tre lanci per turno, tieni quello che vuoi, con consigli sui punti."
+PRESET_PROPERTY_DICE_DESC,"Due dadi. Con un doppio rilanci, al terzo vai in prigione."
+PRESET_SETTLERS_DICE_DESC,Due dadi con avviso ladro sul 7 e un contatore per numero.
+INSIGHT_NAT20,20 naturale
+INSIGHT_NAT20_DETAIL,Meglio di così non si può
+INSIGHT_NAT1,1 naturale
+INSIGHT_NAT1_DETAIL,Andrà meglio la prossima volta
+INSIGHT_DOUBLES,Doppio
+INSIGHT_DOUBLES_DETAIL,Entrambi segnano {value}
+INSIGHT_ALL_SAME,Tutti {value}!
+INSIGHT_BEST,Migliore: {best}
+INSIGHT_ALSO,Anche {tips}
+INSIGHT_FIVE_KIND,Cinque uguali!
+INSIGHT_FIVE_KIND_DETAIL,50 punti
+INSIGHT_MOVE,Avanza di {total} caselle
+INSIGHT_DOUBLES_AGAIN,Doppio: avanza di {total} e rilancia
+INSIGHT_DOUBLES_STREAK,Doppio {streak} di 3
+INSIGHT_JAIL,Terzo doppio: in prigione
+INSIGHT_JAIL_DETAIL,Il tuo turno è finito
+INSIGHT_ROBBER,Il ladro colpisce!
+INSIGHT_ROBBER_DETAIL,"Sposta il ladro, controlla le mani piene"
+INSIGHT_PRODUCE,Il {total} produce
+INSIGHT_PRODUCE_DETAIL,Questa partita: {count} su {rolls}
+SCORE_1,Uno
+SCORE_2,Due
+SCORE_3,Tre
+SCORE_4,Quattro
+SCORE_5,Cinque
+SCORE_6,Sei
+SCORE_THREE_KIND,Tris
+SCORE_FOUR_KIND,Poker
+SCORE_FULL_HOUSE,Full
+SCORE_SMALL_STRAIGHT,Scala piccola
+SCORE_LARGE_STRAIGHT,Scala grande
+SCORE_FIVE_KIND,Cinque uguali
+SCORE_CHANCE,Chance
+PLAYERS,Giocatori
+PLAYERS_ADD,Giocatori
+PLAYERS_HINT,Tocca un nome per dargli il turno. Tocca il colore per cambiarlo.
+PLAYERS_EMPTY,Aggiungi i nomi e il turno passa da solo.
+PLAYER_NAME,Nome
+ADD,Aggiungi
+TURN,Turno
+LIBRARY_GAMES,Giochi
+LIBRARY_RECENT,Recenti
+LIBRARY_SKINS,Dadi
+LIBRARY_SURFACES,Tavoli
+PLAY,Gioca
+CONTINUE,Riprendi
+ACTIVE,Sul tavolo
+HISTORY_EMPTY_TITLE,Ancora nessun lancio
+HISTORY_EMPTY,Qui trovi tutto quello che lanci.
+HISTORY_EVERYONE,Tutti
+HISTORY_CLEAR,Cancella
+HISTORY_CLEAR_TITLE,Cancellare la cronologia?
+HISTORY_CLEAR_BODY,Tutti i lanci verranno eliminati. Non si può annullare.
+HISTORY_ROLLS,Lanci
+HISTORY_AVERAGE,Media
+HISTORY_HIGHEST,Massimo
+TODAY,Oggi
+YESTERDAY,Ieri
+SETTINGS_ROLLING,Lancio
+SETTINGS_LOOK,Aspetto
+SETTINGS_FEEL,Suono e vibrazione
+SETTINGS_PRIVACY,Privacy
+QUICK_MODE,Modalità rapida
+QUICK_MODE_DESC,"Risultato subito, senza animazione"
+SWIPE,Scorri per lanciare
+SHAKE,Scuoti per lanciare
+AUTO_ADVANCE,Passa il turno automaticamente
+SOUND,Suono
+HAPTICS,Vibrazione
+KEEP_AWAKE,Tieni acceso lo schermo
+PIPS,Puntini sul d6
+THEME,Tema
+THEME_SYSTEM,Auto
+THEME_LIGHT,Chiaro
+THEME_DARK,Scuro
+LANGUAGE,Lingua
+PRIVACY_OPTIONS,Privacy degli annunci
+SKIN_IVORY,Avorio
+SKIN_OBSIDIAN,Ossidiana
+SKIN_JADE,Giada
+SKIN_RUBY,Rubino
+SKIN_BRASS,Ottone
+SKIN_BONE,Osso e inchiostro
+SKIN_SAPPHIRE,Zaffiro
+SKIN_AMBER,Ambra
+SURFACE_AUTO,Automatico
+SURFACE_FELT,Feltro
+SURFACE_WALNUT,Noce
+SURFACE_SLATE,Ardesia
+SURFACE_LINEN,Lino
+PREMIUM_TITLE,{name} è uno stile premium
+PREMIUM_BODY,Guarda un breve annuncio e usalo per 24 ore.
+PREMIUM_WATCH,Guarda annuncio · 24 ore
+PREMIUM_NO_AD,Nessun annuncio disponibile ora. Riprova più tardi.
+PREMIUM_UNLOCKED,{name} è tuo per 24 ore.
+PREMIUM_LEFT,ancora {hours} h
+TRACKING_REASON,"Così possiamo mostrarti annunci più adatti a te. Se dici di no, Rollkeeper funziona allo stesso modo."

@@ -1,0 +1,142 @@
+keys,ms
+TAB_TABLE,Meja
+TAB_LIBRARY,Koleksi
+TAB_HISTORY,Sejarah
+TAB_SETTINGS,Tetapan
+DIE_LETTER,d
+DIE_COIN,syiling
+COIN_HEADS,Kepala
+COIN_TAILS,Ekor
+COINS_RESULT,{heads}× Kepala · {tails}× Ekor
+ROLL,Baling
+ROLL_AGAIN,Baling lagi
+ROLL_REST,Baling bakinya
+NEXT_TURN,Giliran seterusnya
+NEXT_PLAYER,Giliran {name}
+END_TURN,Tamat giliran
+END_GAME,Tamatkan permainan
+END_GAME_TITLE,Tamatkan permainan?
+END_GAME_BODY,Pembilang permainan ini kembali kepada sifar. Balingan kekal dalam sejarah.
+CANCEL,Batal
+CLOSE,Tutup
+DONE,Selesai
+TABLE_EMPTY_TITLE,Sedia untuk membaling
+TABLE_EMPTY_HINT,"Leret, goncang atau ketik Baling"
+TABLE_NO_DICE,Pilih dadu di bawah
+DICE_TITLE,Dadu anda
+DICE_CHANGE,Tukar dadu
+DICE_CHOOSE,Pilih dadu
+DICE_OWN,Dadu saya
+DICE_HINT,"Ketik dadu untuk menambah, − untuk membuang"
+DICE_ADD,Tambah {die}
+DICE_REMOVE,Buang {die}
+DICE_CLEAR,Buang semua
+TABLE_MAX_DICE,Maksimum 40 dadu
+TABLE_ROLLING,Dadu bergolek…
+HOLD_HINT,Ketik dadu untuk menyimpannya
+HELD_COUNT,Disimpan: {count}
+ROLL_OF,Balingan {roll} daripada 3
+GAME_ROLLS,Balingan: {rolls}
+END_SHORT,Tutup
+DOUBLES_STATUS,Kembar {streak} daripada 3
+ROLLED_BY,Balingan {name}
+PRESET_FIVE_DICE_DESC,"Tiga balingan setiap giliran, simpan mana-mana dadu, dengan petua mata."
+PRESET_PROPERTY_DICE_DESC,"Dua dadu. Dadu kembar bermakna baling lagi, kali ketiga masuk penjara."
+PRESET_SETTLERS_DICE_DESC,Dua dadu dengan amaran perompak pada 7 dan pembilang setiap nombor.
+INSIGHT_NAT20,20 semula jadi
+INSIGHT_NAT20_DETAIL,Tiada yang lebih tinggi
+INSIGHT_NAT1,1 semula jadi
+INSIGHT_NAT1_DETAIL,Semoga bertuah lain kali
+INSIGHT_DOUBLES,Kembar
+INSIGHT_DOUBLES_DETAIL,Kedua-duanya {value}
+INSIGHT_ALL_SAME,Semuanya {value}!
+INSIGHT_BEST,Terbaik: {best}
+INSIGHT_ALSO,Juga {tips}
+INSIGHT_FIVE_KIND,Lima sama!
+INSIGHT_FIVE_KIND_DETAIL,50 mata
+INSIGHT_MOVE,Gerak {total} petak
+INSIGHT_DOUBLES_AGAIN,"Kembar: gerak {total}, baling lagi"
+INSIGHT_DOUBLES_STREAK,Kembar {streak} daripada 3
+INSIGHT_JAIL,Kembar ketiga: masuk penjara
+INSIGHT_JAIL_DETAIL,Giliran anda tamat
+INSIGHT_ROBBER,Perompak menyerang!
+INSIGHT_ROBBER_DETAIL,"Alihkan perompak, semak tangan yang penuh"
+INSIGHT_PRODUCE,{total} mengeluarkan hasil
+INSIGHT_PRODUCE_DETAIL,Permainan ini: {count} daripada {rolls}
+SCORE_1,Satu
+SCORE_2,Dua
+SCORE_3,Tiga
+SCORE_4,Empat
+SCORE_5,Lima
+SCORE_6,Enam
+SCORE_THREE_KIND,Tiga sama
+SCORE_FOUR_KIND,Empat sama
+SCORE_FULL_HOUSE,Full house
+SCORE_SMALL_STRAIGHT,Turutan kecil
+SCORE_LARGE_STRAIGHT,Turutan besar
+SCORE_FIVE_KIND,Lima sama
+SCORE_CHANCE,Bebas
+PLAYERS,Pemain
+PLAYERS_ADD,Pemain
+PLAYERS_HINT,Ketik nama untuk memberi giliran. Ketik warna untuk menukarnya.
+PLAYERS_EMPTY,Tambah nama dan giliran akan bertukar sendiri.
+PLAYER_NAME,Nama
+ADD,Tambah
+TURN,Giliran
+LIBRARY_GAMES,Permainan
+LIBRARY_RECENT,Baru digunakan
+LIBRARY_SKINS,Dadu
+LIBRARY_SURFACES,Meja
+PLAY,Main
+CONTINUE,Sambung
+ACTIVE,Di meja
+HISTORY_EMPTY_TITLE,Belum ada balingan
+HISTORY_EMPTY,Semua balingan anda muncul di sini.
+HISTORY_EVERYONE,Semua
+HISTORY_CLEAR,Kosongkan
+HISTORY_CLEAR_TITLE,Kosongkan sejarah?
+HISTORY_CLEAR_BODY,Semua balingan akan dipadamkan. Ini tidak boleh dibuat asal.
+HISTORY_ROLLS,Balingan
+HISTORY_AVERAGE,Purata
+HISTORY_HIGHEST,Tertinggi
+TODAY,Hari ini
+YESTERDAY,Semalam
+SETTINGS_ROLLING,Balingan
+SETTINGS_LOOK,Penampilan
+SETTINGS_FEEL,Bunyi dan getaran
+SETTINGS_PRIVACY,Privasi
+QUICK_MODE,Mod pantas
+QUICK_MODE_DESC,"Keputusan serta-merta, tanpa animasi"
+SWIPE,Leret untuk membaling
+SHAKE,Goncang untuk membaling
+AUTO_ADVANCE,Tukar giliran secara automatik
+SOUND,Bunyi
+HAPTICS,Getaran
+KEEP_AWAKE,Kekalkan skrin hidup
+PIPS,Titik pada d6
+THEME,Tema
+THEME_SYSTEM,Auto
+THEME_LIGHT,Cerah
+THEME_DARK,Gelap
+LANGUAGE,Bahasa
+PRIVACY_OPTIONS,Privasi iklan
+SKIN_IVORY,Gading
+SKIN_OBSIDIAN,Obsidian
+SKIN_JADE,Jed
+SKIN_RUBY,Delima
+SKIN_BRASS,Loyang
+SKIN_BONE,Tulang dan dakwat
+SKIN_SAPPHIRE,Nilam
+SKIN_AMBER,Ambar
+SURFACE_AUTO,Automatik
+SURFACE_FELT,Felt
+SURFACE_WALNUT,Walnut
+SURFACE_SLATE,Batu loh
+SURFACE_LINEN,Linen
+PREMIUM_TITLE,{name} ialah rupa premium
+PREMIUM_BODY,Tonton iklan ringkas untuk menggunakannya selama 24 jam.
+PREMIUM_WATCH,Tonton iklan · 24 jam
+PREMIUM_NO_AD,Tiada iklan sekarang. Cuba lagi nanti.
+PREMIUM_UNLOCKED,{name} milik anda selama 24 jam.
+PREMIUM_LEFT,baki {hours} jam
+TRACKING_REASON,"Dengan ini kami boleh memaparkan iklan yang lebih sesuai untuk anda. Jika anda menolak, Rollkeeper tetap berfungsi seperti biasa."

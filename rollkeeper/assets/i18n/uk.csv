@@ -1,0 +1,142 @@
+keys,uk
+TAB_TABLE,Стіл
+TAB_LIBRARY,Колекція
+TAB_HISTORY,Історія
+TAB_SETTINGS,Налаштування
+DIE_LETTER,d
+DIE_COIN,монета
+COIN_HEADS,Орел
+COIN_TAILS,Решка
+COINS_RESULT,{heads}× Орел · {tails}× Решка
+ROLL,Кинути
+ROLL_AGAIN,Ще раз
+ROLL_REST,Кинути решту
+NEXT_TURN,Наступний хід
+NEXT_PLAYER,Хід: {name}
+END_TURN,Кінець ходу
+END_GAME,Завершити гру
+END_GAME_TITLE,Завершити гру?
+END_GAME_BODY,Лічильники цієї гри обнуляться. Кидки залишаться в історії.
+CANCEL,Скасувати
+CLOSE,Закрити
+DONE,Готово
+TABLE_EMPTY_TITLE,Можна кидати
+TABLE_EMPTY_HINT,"Проведи, струсни або натисни «Кинути»"
+TABLE_NO_DICE,Вибери кубики нижче
+DICE_TITLE,Твої кубики
+DICE_CHANGE,Змінити кубики
+DICE_CHOOSE,Вибрати кубики
+DICE_OWN,Мої кубики
+DICE_HINT,"Натисни на кубик, щоб додати. Щоб прибрати, натисни −"
+DICE_ADD,Додати {die}
+DICE_REMOVE,Прибрати {die}
+DICE_CLEAR,Прибрати все
+TABLE_MAX_DICE,Не більше 40 кубиків
+TABLE_ROLLING,Кубики котяться…
+HOLD_HINT,"Натисни на кубики, щоб залишити їх"
+HELD_COUNT,Залишено: {count}
+ROLL_OF,Кидок {roll} з 3
+GAME_ROLLS,Кидки: {rolls}
+END_SHORT,Закрити
+DOUBLES_STATUS,Дубль {streak} з 3
+ROLLED_BY,Кидок: {name}
+PRESET_FIVE_DICE_DESC,"Три кидки за хід, залишай що хочеш, з підказками щодо очок."
+PRESET_PROPERTY_DICE_DESC,"Два кубики. Дубль дає ще кидок, третій дубль — в’язниця."
+PRESET_SETTLERS_DICE_DESC,"Два кубики, сигнал про розбійника на 7 і лічильник для кожного числа."
+INSIGHT_NAT20,Натуральна 20
+INSIGHT_NAT20_DETAIL,Краще не буває
+INSIGHT_NAT1,Натуральна 1
+INSIGHT_NAT1_DETAIL,Пощастить іншим разом
+INSIGHT_DOUBLES,Дубль
+INSIGHT_DOUBLES_DETAIL,На обох {value}
+INSIGHT_ALL_SAME,Усі {value}!
+INSIGHT_BEST,Найкраще: {best}
+INSIGHT_ALSO,Ще {tips}
+INSIGHT_FIVE_KIND,П’ять однакових!
+INSIGHT_FIVE_KIND_DETAIL,50 очок
+INSIGHT_MOVE,Уперед на {total}
+INSIGHT_DOUBLES_AGAIN,"Дубль: уперед на {total}, кидай ще"
+INSIGHT_DOUBLES_STREAK,Дубль {streak} з 3
+INSIGHT_JAIL,Третій дубль: до в’язниці
+INSIGHT_JAIL_DETAIL,Твій хід закінчено
+INSIGHT_ROBBER,Розбійник нападає!
+INSIGHT_ROBBER_DETAIL,"Пересунь розбійника, перевір повні руки"
+INSIGHT_PRODUCE,{total} дає прибуток
+INSIGHT_PRODUCE_DETAIL,У цій грі: {count} з {rolls}
+SCORE_1,Одиниці
+SCORE_2,Двійки
+SCORE_3,Трійки
+SCORE_4,Четвірки
+SCORE_5,П’ятірки
+SCORE_6,Шістки
+SCORE_THREE_KIND,Три однакові
+SCORE_FOUR_KIND,Чотири однакові
+SCORE_FULL_HOUSE,Фул-хаус
+SCORE_SMALL_STRAIGHT,Малий стрит
+SCORE_LARGE_STRAIGHT,Великий стрит
+SCORE_FIVE_KIND,П’ять однакових
+SCORE_CHANCE,Шанс
+PLAYERS,Гравці
+PLAYERS_ADD,Гравці
+PLAYERS_HINT,"Натисни на ім’я, щоб передати хід. Натисни на колір, щоб змінити його."
+PLAYERS_EMPTY,"Додай імена, і хід переходитиме сам."
+PLAYER_NAME,Ім’я
+ADD,Додати
+TURN,Хід
+LIBRARY_GAMES,Ігри
+LIBRARY_RECENT,Нещодавні
+LIBRARY_SKINS,Кубики
+LIBRARY_SURFACES,Столи
+PLAY,Грати
+CONTINUE,Продовжити
+ACTIVE,На столі
+HISTORY_EMPTY_TITLE,Кидків ще немає
+HISTORY_EMPTY,Тут з’являться всі твої кидки.
+HISTORY_EVERYONE,Усі
+HISTORY_CLEAR,Очистити
+HISTORY_CLEAR_TITLE,Очистити історію?
+HISTORY_CLEAR_BODY,Усі кидки буде видалено. Це не можна скасувати.
+HISTORY_ROLLS,Кидки
+HISTORY_AVERAGE,Середнє
+HISTORY_HIGHEST,Найбільше
+TODAY,Сьогодні
+YESTERDAY,Вчора
+SETTINGS_ROLLING,Кидок
+SETTINGS_LOOK,Вигляд
+SETTINGS_FEEL,Звук і відгук
+SETTINGS_PRIVACY,Конфіденційність
+QUICK_MODE,Швидкий режим
+QUICK_MODE_DESC,"Одразу результат, без анімації"
+SWIPE,Кидок проведенням
+SHAKE,Кидок струшуванням
+AUTO_ADVANCE,Передавати хід автоматично
+SOUND,Звук
+HAPTICS,Вібрація
+KEEP_AWAKE,Не вимикати екран
+PIPS,Крапки на d6
+THEME,Тема
+THEME_SYSTEM,Авто
+THEME_LIGHT,Світла
+THEME_DARK,Темна
+LANGUAGE,Мова
+PRIVACY_OPTIONS,Конфіденційність реклами
+SKIN_IVORY,Слонова кістка
+SKIN_OBSIDIAN,Обсидіан
+SKIN_JADE,Нефрит
+SKIN_RUBY,Рубін
+SKIN_BRASS,Латунь
+SKIN_BONE,Кістка й туш
+SKIN_SAPPHIRE,Сапфір
+SKIN_AMBER,Бурштин
+SURFACE_AUTO,Авто
+SURFACE_FELT,Сукно
+SURFACE_WALNUT,Горіх
+SURFACE_SLATE,Сланець
+SURFACE_LINEN,Льон
+PREMIUM_TITLE,{name} — преміумстиль
+PREMIUM_BODY,Переглянь коротку рекламу й користуйся 24 години.
+PREMIUM_WATCH,Дивитися рекламу · 24 год
+PREMIUM_NO_AD,Зараз реклами немає. Спробуй пізніше.
+PREMIUM_UNLOCKED,{name} — твій стиль на 24 години.
+PREMIUM_LEFT,ще {hours} год
+TRACKING_REASON,"Так ми зможемо показувати доречнішу рекламу. Якщо відмовишся, Rollkeeper працюватиме так само."

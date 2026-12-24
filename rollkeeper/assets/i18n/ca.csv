@@ -1,0 +1,142 @@
+keys,ca
+TAB_TABLE,Taula
+TAB_LIBRARY,Col·lecció
+TAB_HISTORY,Historial
+TAB_SETTINGS,Configuració
+DIE_LETTER,d
+DIE_COIN,moneda
+COIN_HEADS,Cara
+COIN_TAILS,Creu
+COINS_RESULT,{heads}× Cara · {tails}× Creu
+ROLL,Tira
+ROLL_AGAIN,Torna a tirar
+ROLL_REST,Tira la resta
+NEXT_TURN,Torn següent
+NEXT_PLAYER,Torn de {name}
+END_TURN,Acaba el torn
+END_GAME,Acaba la partida
+END_GAME_TITLE,Acaba la partida?
+END_GAME_BODY,Els comptadors d’aquesta partida es posen a zero. Les tirades es queden a l’historial.
+CANCEL,Cancel·la
+CLOSE,Tanca
+DONE,Fet
+TABLE_EMPTY_TITLE,Tot a punt per tirar
+TABLE_EMPTY_HINT,"Llisca, sacseja o toca Tira"
+TABLE_NO_DICE,Tria els daus aquí sota
+DICE_TITLE,Els teus daus
+DICE_CHANGE,Canvia els daus
+DICE_CHOOSE,Tria els daus
+DICE_OWN,Els meus daus
+DICE_HINT,Toca un dau per afegir-lo i − per treure’l
+DICE_ADD,Afegeix {die}
+DICE_REMOVE,Treu {die}
+DICE_CLEAR,Treu-ho tot
+TABLE_MAX_DICE,El màxim són 40 daus
+TABLE_ROLLING,Rodant…
+HOLD_HINT,Toca els daus que vulguis guardar
+HELD_COUNT,Guardats: {count}
+ROLL_OF,Tirada {roll} de 3
+GAME_ROLLS,Tirades: {rolls}
+END_SHORT,Tanca
+DOUBLES_STATUS,Doble {streak} de 3
+ROLLED_BY,Tirada de {name}
+PRESET_FIVE_DICE_DESC,"Tres tirades per torn, guarda el que vulguis, amb consells de puntuació."
+PRESET_PROPERTY_DICE_DESC,Dos daus. Amb dobles tornes a tirar; el tercer doble et porta a la presó.
+PRESET_SETTLERS_DICE_DESC,Dos daus amb avís de lladre al 7 i un comptador per número.
+INSIGHT_NAT20,20 natural
+INSIGHT_NAT20_DETAIL,No es pot treure més
+INSIGHT_NAT1,1 natural
+INSIGHT_NAT1_DETAIL,Més sort la pròxima vegada
+INSIGHT_DOUBLES,Dobles
+INSIGHT_DOUBLES_DETAIL,Tots dos mostren {value}
+INSIGHT_ALL_SAME,Tots {value}!
+INSIGHT_BEST,Millor: {best}
+INSIGHT_ALSO,També {tips}
+INSIGHT_FIVE_KIND,Cinc d’iguals!
+INSIGHT_FIVE_KIND_DETAIL,50 punts
+INSIGHT_MOVE,Avança {total} caselles
+INSIGHT_DOUBLES_AGAIN,Dobles: avança {total} i torna a tirar
+INSIGHT_DOUBLES_STREAK,Doble {streak} de 3
+INSIGHT_JAIL,Tercer doble: a la presó
+INSIGHT_JAIL_DETAIL,El teu torn s’ha acabat
+INSIGHT_ROBBER,El lladre ataca!
+INSIGHT_ROBBER_DETAIL,Mou el lladre i revisa les mans plenes
+INSIGHT_PRODUCE,El {total} produeix
+INSIGHT_PRODUCE_DETAIL,Aquesta partida: {count} de {rolls}
+SCORE_1,Uns
+SCORE_2,Dosos
+SCORE_3,Tresos
+SCORE_4,Quatres
+SCORE_5,Cincs
+SCORE_6,Sisos
+SCORE_THREE_KIND,Trio
+SCORE_FOUR_KIND,Pòquer
+SCORE_FULL_HOUSE,Full
+SCORE_SMALL_STRAIGHT,Escala curta
+SCORE_LARGE_STRAIGHT,Escala llarga
+SCORE_FIVE_KIND,Cinc d’iguals
+SCORE_CHANCE,Sort
+PLAYERS,Jugadors
+PLAYERS_ADD,Jugadors
+PLAYERS_HINT,Toca un nom per donar-li el torn. Toca el color per canviar-lo.
+PLAYERS_EMPTY,Afegeix noms i el torn passarà sol.
+PLAYER_NAME,Nom
+ADD,Afegeix
+TURN,Torn
+LIBRARY_GAMES,Jocs
+LIBRARY_RECENT,Recents
+LIBRARY_SKINS,Daus
+LIBRARY_SURFACES,Taules
+PLAY,Juga
+CONTINUE,Continua
+ACTIVE,A la taula
+HISTORY_EMPTY_TITLE,Encara no hi ha tirades
+HISTORY_EMPTY,Aquí veuràs tot el que tiris.
+HISTORY_EVERYONE,Tothom
+HISTORY_CLEAR,Esborra
+HISTORY_CLEAR_TITLE,Vols esborrar l’historial?
+HISTORY_CLEAR_BODY,S’esborraran totes les tirades. No es pot desfer.
+HISTORY_ROLLS,Tirades
+HISTORY_AVERAGE,Mitjana
+HISTORY_HIGHEST,Màxim
+TODAY,Avui
+YESTERDAY,Ahir
+SETTINGS_ROLLING,Tirades
+SETTINGS_LOOK,Aspecte
+SETTINGS_FEEL,So i tacte
+SETTINGS_PRIVACY,Privadesa
+QUICK_MODE,Mode ràpid
+QUICK_MODE_DESC,"Resultat a l’instant, sense animació"
+SWIPE,Llisca per tirar
+SHAKE,Sacseja per tirar
+AUTO_ADVANCE,Passa el torn automàticament
+SOUND,So
+HAPTICS,Vibració
+KEEP_AWAKE,Mantén la pantalla encesa
+PIPS,Punts al d6
+THEME,Tema
+THEME_SYSTEM,Auto
+THEME_LIGHT,Clar
+THEME_DARK,Fosc
+LANGUAGE,Idioma
+PRIVACY_OPTIONS,Privadesa dels anuncis
+SKIN_IVORY,Ivori
+SKIN_OBSIDIAN,Obsidiana
+SKIN_JADE,Jade
+SKIN_RUBY,Robí
+SKIN_BRASS,Llautó
+SKIN_BONE,Os i tinta
+SKIN_SAPPHIRE,Safir
+SKIN_AMBER,Ambre
+SURFACE_AUTO,Automàtica
+SURFACE_FELT,Feltre
+SURFACE_WALNUT,Noguera
+SURFACE_SLATE,Pissarra
+SURFACE_LINEN,Lli
+PREMIUM_TITLE,{name} és un disseny prèmium
+PREMIUM_BODY,Mira un anunci curt i fes-lo servir 24 hores.
+PREMIUM_WATCH,Mira l’anunci · 24 h
+PREMIUM_NO_AD,Ara no hi ha anuncis disponibles. Torna-ho a provar més tard.
+PREMIUM_UNLOCKED,{name} és teu durant 24 hores.
+PREMIUM_LEFT,queden {hours} h
+TRACKING_REASON,"Així podem mostrar-te anuncis que t’encaixin més. Si dius que no, Rollkeeper funciona igual."

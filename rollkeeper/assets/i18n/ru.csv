@@ -1,0 +1,142 @@
+keys,ru
+TAB_TABLE,Стол
+TAB_LIBRARY,Коллекция
+TAB_HISTORY,История
+TAB_SETTINGS,Настройки
+DIE_LETTER,d
+DIE_COIN,монета
+COIN_HEADS,Орёл
+COIN_TAILS,Решка
+COINS_RESULT,{heads}× Орёл · {tails}× Решка
+ROLL,Бросить
+ROLL_AGAIN,Ещё раз
+ROLL_REST,Бросить остальные
+NEXT_TURN,Следующий ход
+NEXT_PLAYER,Ходит: {name}
+END_TURN,Конец хода
+END_GAME,Завершить игру
+END_GAME_TITLE,Завершить игру?
+END_GAME_BODY,Счётчики этой игры обнулятся. Броски останутся в истории.
+CANCEL,Отмена
+CLOSE,Закрыть
+DONE,Готово
+TABLE_EMPTY_TITLE,Можно бросать
+TABLE_EMPTY_HINT,"Смахни, встряхни или нажми «Бросить»"
+TABLE_NO_DICE,Выбери кости ниже
+DICE_TITLE,Твои кости
+DICE_CHANGE,Сменить кости
+DICE_CHOOSE,Выбрать кости
+DICE_OWN,Мои кости
+DICE_HINT,"Нажми на кость, чтобы добавить. Чтобы убрать, нажми −"
+DICE_ADD,Добавить {die}
+DICE_REMOVE,Убрать {die}
+DICE_CLEAR,Убрать все
+TABLE_MAX_DICE,Не больше 40 костей
+TABLE_ROLLING,Кости катятся…
+HOLD_HINT,"Нажми на кости, чтобы оставить их"
+HELD_COUNT,Оставлено: {count}
+ROLL_OF,Бросок {roll} из 3
+GAME_ROLLS,Броски: {rolls}
+END_SHORT,Закрыть
+DOUBLES_STATUS,Дубль {streak} из 3
+ROLLED_BY,Бросок: {name}
+PRESET_FIVE_DICE_DESC,"Три броска за ход, оставляй что хочешь, с подсказками по очкам."
+PRESET_PROPERTY_DICE_DESC,"Две кости. Дубль даёт ещё бросок, третий дубль — тюрьма."
+PRESET_SETTLERS_DICE_DESC,"Две кости, сигнал о разбойнике на 7 и счётчик для каждого числа."
+INSIGHT_NAT20,Натуральная 20
+INSIGHT_NAT20_DETAIL,Лучше не бывает
+INSIGHT_NAT1,Натуральная 1
+INSIGHT_NAT1_DETAIL,Повезёт в другой раз
+INSIGHT_DOUBLES,Дубль
+INSIGHT_DOUBLES_DETAIL,На обеих {value}
+INSIGHT_ALL_SAME,Все {value}!
+INSIGHT_BEST,Лучшее: {best}
+INSIGHT_ALSO,Ещё {tips}
+INSIGHT_FIVE_KIND,Пять одинаковых!
+INSIGHT_FIVE_KIND_DETAIL,50 очков
+INSIGHT_MOVE,Вперёд на {total}
+INSIGHT_DOUBLES_AGAIN,"Дубль: вперёд на {total}, бросай ещё"
+INSIGHT_DOUBLES_STREAK,Дубль {streak} из 3
+INSIGHT_JAIL,Третий дубль: в тюрьму
+INSIGHT_JAIL_DETAIL,Твой ход окончен
+INSIGHT_ROBBER,Разбойник нападает!
+INSIGHT_ROBBER_DETAIL,"Передвинь разбойника, проверь полные руки"
+INSIGHT_PRODUCE,{total} приносит доход
+INSIGHT_PRODUCE_DETAIL,В этой игре: {count} из {rolls}
+SCORE_1,Единицы
+SCORE_2,Двойки
+SCORE_3,Тройки
+SCORE_4,Четвёрки
+SCORE_5,Пятёрки
+SCORE_6,Шестёрки
+SCORE_THREE_KIND,Три одинаковых
+SCORE_FOUR_KIND,Четыре одинаковых
+SCORE_FULL_HOUSE,Фулл-хаус
+SCORE_SMALL_STRAIGHT,Малый стрит
+SCORE_LARGE_STRAIGHT,Большой стрит
+SCORE_FIVE_KIND,Пять одинаковых
+SCORE_CHANCE,Шанс
+PLAYERS,Игроки
+PLAYERS_ADD,Игроки
+PLAYERS_HINT,"Нажми на имя, чтобы передать ход. Нажми на цвет, чтобы сменить его."
+PLAYERS_EMPTY,"Добавь имена, и ход будет переходить сам."
+PLAYER_NAME,Имя
+ADD,Добавить
+TURN,Ход
+LIBRARY_GAMES,Игры
+LIBRARY_RECENT,Недавние
+LIBRARY_SKINS,Кости
+LIBRARY_SURFACES,Столы
+PLAY,Играть
+CONTINUE,Продолжить
+ACTIVE,На столе
+HISTORY_EMPTY_TITLE,Бросков пока нет
+HISTORY_EMPTY,Здесь появятся все твои броски.
+HISTORY_EVERYONE,Все
+HISTORY_CLEAR,Очистить
+HISTORY_CLEAR_TITLE,Очистить историю?
+HISTORY_CLEAR_BODY,Все броски будут удалены. Это нельзя отменить.
+HISTORY_ROLLS,Броски
+HISTORY_AVERAGE,Среднее
+HISTORY_HIGHEST,Максимум
+TODAY,Сегодня
+YESTERDAY,Вчера
+SETTINGS_ROLLING,Бросок
+SETTINGS_LOOK,Внешний вид
+SETTINGS_FEEL,Звук и отклик
+SETTINGS_PRIVACY,Конфиденциальность
+QUICK_MODE,Быстрый режим
+QUICK_MODE_DESC,"Сразу результат, без анимации"
+SWIPE,Бросок смахиванием
+SHAKE,Бросок встряхиванием
+AUTO_ADVANCE,Передавать ход автоматически
+SOUND,Звук
+HAPTICS,Вибрация
+KEEP_AWAKE,Не выключать экран
+PIPS,Точки на d6
+THEME,Тема
+THEME_SYSTEM,Авто
+THEME_LIGHT,Светлая
+THEME_DARK,Тёмная
+LANGUAGE,Язык
+PRIVACY_OPTIONS,Конфиденциальность рекламы
+SKIN_IVORY,Слоновая кость
+SKIN_OBSIDIAN,Обсидиан
+SKIN_JADE,Нефрит
+SKIN_RUBY,Рубин
+SKIN_BRASS,Латунь
+SKIN_BONE,Кость и тушь
+SKIN_SAPPHIRE,Сапфир
+SKIN_AMBER,Янтарь
+SURFACE_AUTO,Авто
+SURFACE_FELT,Сукно
+SURFACE_WALNUT,Орех
+SURFACE_SLATE,Сланец
+SURFACE_LINEN,Лён
+PREMIUM_TITLE,{name} — премиум-стиль
+PREMIUM_BODY,Посмотри короткую рекламу и пользуйся 24 часа.
+PREMIUM_WATCH,Смотреть рекламу · 24 ч
+PREMIUM_NO_AD,Сейчас рекламы нет. Попробуй позже.
+PREMIUM_UNLOCKED,{name} — твой стиль на 24 часа.
+PREMIUM_LEFT,ещё {hours} ч
+TRACKING_REASON,"Так мы сможем показывать более подходящую рекламу. Если откажешься, Rollkeeper будет работать точно так же."

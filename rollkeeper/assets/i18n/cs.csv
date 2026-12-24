@@ -1,0 +1,142 @@
+keys,cs
+TAB_TABLE,Stůl
+TAB_LIBRARY,Knihovna
+TAB_HISTORY,Historie
+TAB_SETTINGS,Nastavení
+DIE_LETTER,k
+DIE_COIN,mince
+COIN_HEADS,Panna
+COIN_TAILS,Orel
+COINS_RESULT,{heads}× Panna · {tails}× Orel
+ROLL,Hodit
+ROLL_AGAIN,Hodit znovu
+ROLL_REST,Hodit zbytek
+NEXT_TURN,Další tah
+NEXT_PLAYER,Teď: {name}
+END_TURN,Ukončit tah
+END_GAME,Ukončit hru
+END_GAME_TITLE,Ukončit hru?
+END_GAME_BODY,Počítadla této hry se vynulují. Hody zůstanou v historii.
+CANCEL,Zrušit
+CLOSE,Zavřít
+DONE,Hotovo
+TABLE_EMPTY_TITLE,Můžeme házet
+TABLE_EMPTY_HINT,"Přejeď prstem, zatřes nebo klepni na Hodit"
+TABLE_NO_DICE,Níže si vyber kostky
+DICE_TITLE,Tvoje kostky
+DICE_CHANGE,Změnit kostky
+DICE_CHOOSE,Vybrat kostky
+DICE_OWN,Moje kostky
+DICE_HINT,"Klepnutím na kostku ji přidáš, na − odebereš"
+DICE_ADD,Přidat {die}
+DICE_REMOVE,Odebrat {die}
+DICE_CLEAR,Odebrat vše
+TABLE_MAX_DICE,Maximum je 40 kostek
+TABLE_ROLLING,Kostky se kutálejí…
+HOLD_HINT,Klepnutím si kostky podržíš
+HELD_COUNT,Podrženo: {count}
+ROLL_OF,Hod {roll} ze 3
+GAME_ROLLS,Hody: {rolls}
+END_SHORT,Zavřít
+DOUBLES_STATUS,Dvojice {streak} ze 3
+ROLLED_BY,Hod: {name}
+PRESET_FIVE_DICE_DESC,"Tři hody za tah, podrž si, co chceš, s tipy na body."
+PRESET_PROPERTY_DICE_DESC,"Dvě kostky. Dvojice znamená další hod, třetí dvojice vězení."
+PRESET_SETTLERS_DICE_DESC,"Dvě kostky, upozornění na zloděje při 7 a počítadlo každého čísla."
+INSIGHT_NAT20,Přirozená 20
+INSIGHT_NAT20_DETAIL,Víc už hodit nejde
+INSIGHT_NAT1,Přirozená 1
+INSIGHT_NAT1_DETAIL,Příště to vyjde líp
+INSIGHT_DOUBLES,Dvojice
+INSIGHT_DOUBLES_DETAIL,Na obou je {value}
+INSIGHT_ALL_SAME,Všude {value}!
+INSIGHT_BEST,Nejlepší: {best}
+INSIGHT_ALSO,Také {tips}
+INSIGHT_FIVE_KIND,Pětice!
+INSIGHT_FIVE_KIND_DETAIL,50 bodů
+INSIGHT_MOVE,Jdi o {total} polí
+INSIGHT_DOUBLES_AGAIN,"Dvojice: jdi o {total}, hoď znovu"
+INSIGHT_DOUBLES_STREAK,Dvojice {streak} ze 3
+INSIGHT_JAIL,Třetí dvojice: do vězení
+INSIGHT_JAIL_DETAIL,Tvůj tah skončil
+INSIGHT_ROBBER,Zloděj útočí!
+INSIGHT_ROBBER_DETAIL,"Přesuň zloděje, zkontroluj plné ruce"
+INSIGHT_PRODUCE,{total} vynáší
+INSIGHT_PRODUCE_DETAIL,V této hře: {count} z {rolls}
+SCORE_1,Jedničky
+SCORE_2,Dvojky
+SCORE_3,Trojky
+SCORE_4,Čtyřky
+SCORE_5,Pětky
+SCORE_6,Šestky
+SCORE_THREE_KIND,Trojice
+SCORE_FOUR_KIND,Čtveřice
+SCORE_FULL_HOUSE,Full house
+SCORE_SMALL_STRAIGHT,Malá postupka
+SCORE_LARGE_STRAIGHT,Velká postupka
+SCORE_FIVE_KIND,Pětice
+SCORE_CHANCE,Šance
+PLAYERS,Hráči
+PLAYERS_ADD,Hráči
+PLAYERS_HINT,Klepnutím na jméno předáš tah. Klepnutím na barvu ji změníš.
+PLAYERS_EMPTY,Přidej jména a tah se bude předávat sám.
+PLAYER_NAME,Jméno
+ADD,Přidat
+TURN,Na tahu
+LIBRARY_GAMES,Hry
+LIBRARY_RECENT,Naposledy použité
+LIBRARY_SKINS,Kostky
+LIBRARY_SURFACES,Stoly
+PLAY,Hrát
+CONTINUE,Pokračovat
+ACTIVE,Na stole
+HISTORY_EMPTY_TITLE,Zatím žádné hody
+HISTORY_EMPTY,"Tady uvidíš všechno, co hodíš."
+HISTORY_EVERYONE,Všichni
+HISTORY_CLEAR,Vymazat
+HISTORY_CLEAR_TITLE,Vymazat historii?
+HISTORY_CLEAR_BODY,Všechny hody se smažou. Nejde to vrátit.
+HISTORY_ROLLS,Hody
+HISTORY_AVERAGE,Průměr
+HISTORY_HIGHEST,Nejvyšší
+TODAY,Dnes
+YESTERDAY,Včera
+SETTINGS_ROLLING,Házení
+SETTINGS_LOOK,Vzhled
+SETTINGS_FEEL,Zvuk a odezva
+SETTINGS_PRIVACY,Soukromí
+QUICK_MODE,Rychlý režim
+QUICK_MODE_DESC,"Výsledek hned, bez animace"
+SWIPE,Házet přejetím
+SHAKE,Házet zatřesením
+AUTO_ADVANCE,Předávat tah automaticky
+SOUND,Zvuk
+HAPTICS,Vibrace
+KEEP_AWAKE,Nezhasínat displej
+PIPS,Tečky na k6
+THEME,Motiv
+THEME_SYSTEM,Auto
+THEME_LIGHT,Světlý
+THEME_DARK,Tmavý
+LANGUAGE,Jazyk
+PRIVACY_OPTIONS,Soukromí u reklam
+SKIN_IVORY,Slonovina
+SKIN_OBSIDIAN,Obsidián
+SKIN_JADE,Jadeit
+SKIN_RUBY,Rubín
+SKIN_BRASS,Mosaz
+SKIN_BONE,Kost a inkoust
+SKIN_SAPPHIRE,Safír
+SKIN_AMBER,Jantar
+SURFACE_AUTO,Automaticky
+SURFACE_FELT,Plst
+SURFACE_WALNUT,Ořech
+SURFACE_SLATE,Břidlice
+SURFACE_LINEN,Len
+PREMIUM_TITLE,{name} je prémiový vzhled
+PREMIUM_BODY,Zhlédni krátkou reklamu a používej ho 24 hodin.
+PREMIUM_WATCH,Zhlédnout reklamu · 24 h
+PREMIUM_NO_AD,Reklama teď není k dispozici. Zkus to později.
+PREMIUM_UNLOCKED,{name} je na 24 hodin tvůj vzhled.
+PREMIUM_LEFT,zbývá {hours} h
+TRACKING_REASON,"Díky tomu můžeme zobrazovat reklamy, které ti víc sednou. Když odmítneš, Rollkeeper funguje úplně stejně."

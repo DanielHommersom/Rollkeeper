@@ -1,0 +1,7 @@
+Fonts in this app, for writing systems that the main fonts do not cover. The files come with Godot Engine 4.7.
+
+Droid Sans Fallback, Droid Sans Japanese - Copyright Google Corporation
+  Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Vazirmatn - Copyright The Vazirmatn Project Authors
+Noto Sans Devanagari, Noto Sans Hebrew, Noto Sans Thai - Copyright The Noto Project Authors
+  SIL Open Font License, Version 1.1: https://openfontlicense.org

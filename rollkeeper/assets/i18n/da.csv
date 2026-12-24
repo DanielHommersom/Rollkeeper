@@ -1,0 +1,142 @@
+keys,da
+TAB_TABLE,Bord
+TAB_LIBRARY,Bibliotek
+TAB_HISTORY,Historik
+TAB_SETTINGS,Indstillinger
+DIE_LETTER,d
+DIE_COIN,mønt
+COIN_HEADS,Plat
+COIN_TAILS,Krone
+COINS_RESULT,{heads}× Plat · {tails}× Krone
+ROLL,Kast
+ROLL_AGAIN,Kast igen
+ROLL_REST,Kast resten
+NEXT_TURN,Næste tur
+NEXT_PLAYER,Nu: {name}
+END_TURN,Afslut tur
+END_GAME,Afslut spil
+END_GAME_TITLE,Afslut spil?
+END_GAME_BODY,Spillets tællere nulstilles. Kastene bliver i historikken.
+CANCEL,Annuller
+CLOSE,Luk
+DONE,Færdig
+TABLE_EMPTY_TITLE,Klar til at kaste
+TABLE_EMPTY_HINT,"Stryg, ryst eller tryk på Kast"
+TABLE_NO_DICE,Vælg dine terninger nedenfor
+DICE_TITLE,Dine terninger
+DICE_CHANGE,Skift terninger
+DICE_CHOOSE,Vælg terninger
+DICE_OWN,Mine terninger
+DICE_HINT,"Tryk på en terning for at tilføje, på − for at fjerne"
+DICE_ADD,Tilføj {die}
+DICE_REMOVE,Fjern {die}
+DICE_CLEAR,Fjern alle
+TABLE_MAX_DICE,Højst 40 terninger
+TABLE_ROLLING,Terningerne ruller …
+HOLD_HINT,Tryk på terninger for at holde dem
+HELD_COUNT,Holdt: {count}
+ROLL_OF,Kast {roll} af 3
+GAME_ROLLS,Kast: {rolls}
+END_SHORT,Luk
+DOUBLES_STATUS,To ens {streak} af 3
+ROLLED_BY,Kast: {name}
+PRESET_FIVE_DICE_DESC,"Tre kast pr. tur, hold det du vil, med pointtips."
+PRESET_PROPERTY_DICE_DESC,"To terninger. To ens giver et nyt kast, tredje gang betyder fængsel."
+PRESET_SETTLERS_DICE_DESC,To terninger med røveralarm ved 7 og en tæller pr. tal.
+INSIGHT_NAT20,Naturlig 20
+INSIGHT_NAT20_DETAIL,Højere kan du ikke slå
+INSIGHT_NAT1,Naturlig 1
+INSIGHT_NAT1_DETAIL,Bedre held næste gang
+INSIGHT_DOUBLES,To ens
+INSIGHT_DOUBLES_DETAIL,Begge viser {value}
+INSIGHT_ALL_SAME,Alle {value}!
+INSIGHT_BEST,Bedst: {best}
+INSIGHT_ALSO,Også {tips}
+INSIGHT_FIVE_KIND,Fem ens!
+INSIGHT_FIVE_KIND_DETAIL,50 point
+INSIGHT_MOVE,Ryk {total} felter frem
+INSIGHT_DOUBLES_AGAIN,"To ens: ryk {total}, kast igen"
+INSIGHT_DOUBLES_STREAK,To ens {streak} af 3
+INSIGHT_JAIL,Tredje gang to ens: i fængsel
+INSIGHT_JAIL_DETAIL,Din tur er slut
+INSIGHT_ROBBER,Røveren slår til!
+INSIGHT_ROBBER_DETAIL,"Flyt røveren, tjek fulde hænder"
+INSIGHT_PRODUCE,{total} giver udbytte
+INSIGHT_PRODUCE_DETAIL,Dette spil: {count} af {rolls}
+SCORE_1,Enere
+SCORE_2,Toere
+SCORE_3,Treere
+SCORE_4,Firere
+SCORE_5,Femmere
+SCORE_6,Seksere
+SCORE_THREE_KIND,Tre ens
+SCORE_FOUR_KIND,Fire ens
+SCORE_FULL_HOUSE,Fuldt hus
+SCORE_SMALL_STRAIGHT,Lille straight
+SCORE_LARGE_STRAIGHT,Stor straight
+SCORE_FIVE_KIND,Fem ens
+SCORE_CHANCE,Chance
+PLAYERS,Spillere
+PLAYERS_ADD,Spillere
+PLAYERS_HINT,Tryk på et navn for at give turen videre. Tryk på farven for at ændre den.
+PLAYERS_EMPTY,"Tilføj navne, så går turen videre af sig selv."
+PLAYER_NAME,Navn
+ADD,Tilføj
+TURN,Tur
+LIBRARY_GAMES,Spil
+LIBRARY_RECENT,Senest brugt
+LIBRARY_SKINS,Terninger
+LIBRARY_SURFACES,Borde
+PLAY,Spil
+CONTINUE,Fortsæt
+ACTIVE,På bordet
+HISTORY_EMPTY_TITLE,Ingen kast endnu
+HISTORY_EMPTY,"Alt, hvad du kaster, vises her."
+HISTORY_EVERYONE,Alle
+HISTORY_CLEAR,Ryd
+HISTORY_CLEAR_TITLE,Ryd historikken?
+HISTORY_CLEAR_BODY,Alle kast slettes. Det kan ikke fortrydes.
+HISTORY_ROLLS,Kast
+HISTORY_AVERAGE,Gennemsnit
+HISTORY_HIGHEST,Højeste
+TODAY,I dag
+YESTERDAY,I går
+SETTINGS_ROLLING,Kast
+SETTINGS_LOOK,Udseende
+SETTINGS_FEEL,Lyd og følelse
+SETTINGS_PRIVACY,Privatliv
+QUICK_MODE,Hurtigtilstand
+QUICK_MODE_DESC,"Resultat med det samme, uden animation"
+SWIPE,Stryg for at kaste
+SHAKE,Ryst for at kaste
+AUTO_ADVANCE,Giv turen videre automatisk
+SOUND,Lyd
+HAPTICS,Vibration
+KEEP_AWAKE,Hold skærmen tændt
+PIPS,Øjne på d6
+THEME,Tema
+THEME_SYSTEM,Auto
+THEME_LIGHT,Lyst
+THEME_DARK,Mørkt
+LANGUAGE,Sprog
+PRIVACY_OPTIONS,Privatliv og annoncer
+SKIN_IVORY,Elfenben
+SKIN_OBSIDIAN,Obsidian
+SKIN_JADE,Jade
+SKIN_RUBY,Rubin
+SKIN_BRASS,Messing
+SKIN_BONE,Ben og blæk
+SKIN_SAPPHIRE,Safir
+SKIN_AMBER,Rav
+SURFACE_AUTO,Automatisk
+SURFACE_FELT,Filt
+SURFACE_WALNUT,Valnød
+SURFACE_SLATE,Skifer
+SURFACE_LINEN,Hør
+PREMIUM_TITLE,{name} er et premiumdesign
+PREMIUM_BODY,"Se en kort annonce, og brug det i 24 timer."
+PREMIUM_WATCH,Se annonce · 24 timer
+PREMIUM_NO_AD,Ingen annonce lige nu. Prøv igen senere.
+PREMIUM_UNLOCKED,{name} er dit i 24 timer.
+PREMIUM_LEFT,{hours} t. tilbage
+TRACKING_REASON,"Så kan vi vise annoncer, der passer bedre til dig. Siger du nej, virker Rollkeeper på samme måde."

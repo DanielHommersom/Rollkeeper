@@ -1,0 +1,142 @@
+keys,ko
+TAB_TABLE,테이블
+TAB_LIBRARY,보관함
+TAB_HISTORY,기록
+TAB_SETTINGS,설정
+DIE_LETTER,d
+DIE_COIN,동전
+COIN_HEADS,앞면
+COIN_TAILS,뒷면
+COINS_RESULT,{heads}× 앞면 · {tails}× 뒷면
+ROLL,굴리기
+ROLL_AGAIN,다시 굴리기
+ROLL_REST,나머지 굴리기
+NEXT_TURN,다음 차례
+NEXT_PLAYER,{name} 차례
+END_TURN,차례 끝내기
+END_GAME,게임 끝내기
+END_GAME_TITLE,게임 끝내기?
+END_GAME_BODY,이 게임의 집계가 초기화됩니다. 굴린 결과는 기록에 남습니다.
+CANCEL,취소
+CLOSE,닫기
+DONE,완료
+TABLE_EMPTY_TITLE,굴릴 준비 완료
+TABLE_EMPTY_HINT,밀거나 흔들거나 굴리기를 누르세요
+TABLE_NO_DICE,아래에서 주사위를 고르세요
+DICE_TITLE,내 주사위
+DICE_CHANGE,주사위 변경
+DICE_CHOOSE,주사위 선택
+DICE_OWN,내 주사위
+DICE_HINT,"주사위를 누르면 추가, −를 누르면 제거"
+DICE_ADD,{die} 추가
+DICE_REMOVE,{die} 제거
+DICE_CLEAR,모두 지우기
+TABLE_MAX_DICE,주사위는 최대 40개입니다
+TABLE_ROLLING,굴러가는 중…
+HOLD_HINT,남길 주사위를 누르세요
+HELD_COUNT,남김: {count}
+ROLL_OF,3번 중 {roll}번째
+GAME_ROLLS,횟수: {rolls}
+END_SHORT,닫기
+DOUBLES_STATUS,더블 3번 중 {streak}번째
+ROLLED_BY,{name} 님이 굴림
+PRESET_FIVE_DICE_DESC,한 차례에 세 번 굴리고 원하는 주사위를 남기세요. 점수 도움말 제공.
+PRESET_PROPERTY_DICE_DESC,"주사위 두 개. 더블이면 다시 굴리고, 세 번째 더블은 감옥행."
+PRESET_SETTLERS_DICE_DESC,"주사위 두 개. 7이 나오면 도둑 알림, 숫자별 집계 제공."
+INSIGHT_NAT20,내추럴 20
+INSIGHT_NAT20_DETAIL,이보다 높을 순 없어요
+INSIGHT_NAT1,내추럴 1
+INSIGHT_NAT1_DETAIL,다음엔 더 잘될 거예요
+INSIGHT_DOUBLES,더블
+INSIGHT_DOUBLES_DETAIL,둘 다 {value}
+INSIGHT_ALL_SAME,모두 {value}!
+INSIGHT_BEST,최고: {best}
+INSIGHT_ALSO,또는 {tips}
+INSIGHT_FIVE_KIND,같은 눈 5개!
+INSIGHT_FIVE_KIND_DETAIL,50점
+INSIGHT_MOVE,{total}칸 이동
+INSIGHT_DOUBLES_AGAIN,더블: {total}칸 이동 후 다시 굴리기
+INSIGHT_DOUBLES_STREAK,더블 3번 중 {streak}번째
+INSIGHT_JAIL,세 번째 더블: 감옥으로
+INSIGHT_JAIL_DETAIL,차례가 끝났습니다
+INSIGHT_ROBBER,도둑이 나타났다!
+INSIGHT_ROBBER_DETAIL,도둑을 옮기고 손패를 확인하세요
+INSIGHT_PRODUCE,{total} 생산
+INSIGHT_PRODUCE_DETAIL,이번 게임: {rolls}번 중 {count}번
+SCORE_1,1의 합
+SCORE_2,2의 합
+SCORE_3,3의 합
+SCORE_4,4의 합
+SCORE_5,5의 합
+SCORE_6,6의 합
+SCORE_THREE_KIND,같은 눈 3개
+SCORE_FOUR_KIND,같은 눈 4개
+SCORE_FULL_HOUSE,풀하우스
+SCORE_SMALL_STRAIGHT,스몰 스트레이트
+SCORE_LARGE_STRAIGHT,라지 스트레이트
+SCORE_FIVE_KIND,같은 눈 5개
+SCORE_CHANCE,찬스
+PLAYERS,플레이어
+PLAYERS_ADD,플레이어
+PLAYERS_HINT,이름을 누르면 차례를 넘깁니다. 색을 누르면 색이 바뀝니다.
+PLAYERS_EMPTY,이름을 추가하면 차례가 자동으로 넘어갑니다.
+PLAYER_NAME,이름
+ADD,추가
+TURN,차례
+LIBRARY_GAMES,게임
+LIBRARY_RECENT,최근 사용
+LIBRARY_SKINS,주사위
+LIBRARY_SURFACES,테이블
+PLAY,시작
+CONTINUE,계속
+ACTIVE,사용 중
+HISTORY_EMPTY_TITLE,아직 기록이 없습니다
+HISTORY_EMPTY,굴린 결과가 모두 여기에 표시됩니다.
+HISTORY_EVERYONE,모두
+HISTORY_CLEAR,지우기
+HISTORY_CLEAR_TITLE,기록을 지울까요?
+HISTORY_CLEAR_BODY,모든 기록이 삭제되며 되돌릴 수 없습니다.
+HISTORY_ROLLS,횟수
+HISTORY_AVERAGE,평균
+HISTORY_HIGHEST,최고
+TODAY,오늘
+YESTERDAY,어제
+SETTINGS_ROLLING,굴리기
+SETTINGS_LOOK,화면
+SETTINGS_FEEL,소리와 진동
+SETTINGS_PRIVACY,개인정보 보호
+QUICK_MODE,빠른 모드
+QUICK_MODE_DESC,애니메이션 없이 바로 결과 표시
+SWIPE,밀어서 굴리기
+SHAKE,흔들어서 굴리기
+AUTO_ADVANCE,차례 자동으로 넘기기
+SOUND,소리
+HAPTICS,진동
+KEEP_AWAKE,화면 켜 두기
+PIPS,d6에 점 표시
+THEME,테마
+THEME_SYSTEM,자동
+THEME_LIGHT,밝게
+THEME_DARK,어둡게
+LANGUAGE,언어
+PRIVACY_OPTIONS,광고 개인정보 설정
+SKIN_IVORY,아이보리
+SKIN_OBSIDIAN,흑요석
+SKIN_JADE,옥
+SKIN_RUBY,루비
+SKIN_BRASS,황동
+SKIN_BONE,뼈와 잉크
+SKIN_SAPPHIRE,사파이어
+SKIN_AMBER,호박
+SURFACE_AUTO,자동
+SURFACE_FELT,펠트
+SURFACE_WALNUT,호두나무
+SURFACE_SLATE,슬레이트
+SURFACE_LINEN,리넨
+PREMIUM_TITLE,프리미엄 스킨: {name}
+PREMIUM_BODY,짧은 광고를 보고 24시간 동안 사용하세요.
+PREMIUM_WATCH,광고 보기 · 24시간
+PREMIUM_NO_AD,지금은 광고가 없습니다. 나중에 다시 시도하세요.
+PREMIUM_UNLOCKED,{name} 스킨을 24시간 동안 쓸 수 있습니다.
+PREMIUM_LEFT,{hours}시간 남음
+TRACKING_REASON,회원님에게 더 알맞은 광고를 보여 드릴 수 있습니다. 허용하지 않아도 Rollkeeper는 똑같이 작동합니다.

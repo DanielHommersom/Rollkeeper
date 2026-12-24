@@ -1,0 +1,142 @@
+keys,sv
+TAB_TABLE,Bord
+TAB_LIBRARY,Bibliotek
+TAB_HISTORY,Historik
+TAB_SETTINGS,Inställningar
+DIE_LETTER,T
+DIE_COIN,mynt
+COIN_HEADS,Krona
+COIN_TAILS,Klave
+COINS_RESULT,{heads}× Krona · {tails}× Klave
+ROLL,Kasta
+ROLL_AGAIN,Kasta igen
+ROLL_REST,Kasta resten
+NEXT_TURN,Nästa tur
+NEXT_PLAYER,Nu: {name}
+END_TURN,Avsluta tur
+END_GAME,Avsluta spel
+END_GAME_TITLE,Avsluta spel?
+END_GAME_BODY,Spelets räknare nollställs. Kasten finns kvar i historiken.
+CANCEL,Avbryt
+CLOSE,Stäng
+DONE,Klar
+TABLE_EMPTY_TITLE,Redo att kasta
+TABLE_EMPTY_HINT,"Svep, skaka eller tryck på Kasta"
+TABLE_NO_DICE,Välj dina tärningar nedan
+DICE_TITLE,Dina tärningar
+DICE_CHANGE,Byt tärningar
+DICE_CHOOSE,Välj tärningar
+DICE_OWN,Mina tärningar
+DICE_HINT,"Tryck på en tärning för att lägga till, på − för att ta bort"
+DICE_ADD,Lägg till {die}
+DICE_REMOVE,Ta bort {die}
+DICE_CLEAR,Ta bort alla
+TABLE_MAX_DICE,Högst 40 tärningar
+TABLE_ROLLING,Tärningarna rullar …
+HOLD_HINT,Tryck på tärningar för att hålla dem
+HELD_COUNT,Hållna: {count}
+ROLL_OF,Kast {roll} av 3
+GAME_ROLLS,Kast: {rolls}
+END_SHORT,Stäng
+DOUBLES_STATUS,Dubbelt {streak} av 3
+ROLLED_BY,Kast: {name}
+PRESET_FIVE_DICE_DESC,"Tre kast per tur, håll det du vill, med poängtips."
+PRESET_PROPERTY_DICE_DESC,"Två tärningar. Dubbelt ger ett nytt kast, tredje gången blir det fängelse."
+PRESET_SETTLERS_DICE_DESC,Två tärningar med rövarlarm vid 7 och en räknare per tal.
+INSIGHT_NAT20,Naturlig 20
+INSIGHT_NAT20_DETAIL,Högre går inte
+INSIGHT_NAT1,Naturlig 1
+INSIGHT_NAT1_DETAIL,Bättre lycka nästa gång
+INSIGHT_DOUBLES,Dubbelt
+INSIGHT_DOUBLES_DETAIL,Båda visar {value}
+INSIGHT_ALL_SAME,Alla {value}!
+INSIGHT_BEST,Bäst: {best}
+INSIGHT_ALSO,Även {tips}
+INSIGHT_FIVE_KIND,Femtal!
+INSIGHT_FIVE_KIND_DETAIL,50 poäng
+INSIGHT_MOVE,Gå {total} steg framåt
+INSIGHT_DOUBLES_AGAIN,"Dubbelt: gå {total}, kasta igen"
+INSIGHT_DOUBLES_STREAK,Dubbelt {streak} av 3
+INSIGHT_JAIL,Tredje dubbeln: gå i fängelse
+INSIGHT_JAIL_DETAIL,Din tur är slut
+INSIGHT_ROBBER,Rövaren slår till!
+INSIGHT_ROBBER_DETAIL,"Flytta rövaren, kolla fulla händer"
+INSIGHT_PRODUCE,{total} ger utdelning
+INSIGHT_PRODUCE_DETAIL,Det här spelet: {count} av {rolls}
+SCORE_1,Ettor
+SCORE_2,Tvåor
+SCORE_3,Treor
+SCORE_4,Fyror
+SCORE_5,Femmor
+SCORE_6,Sexor
+SCORE_THREE_KIND,Tretal
+SCORE_FOUR_KIND,Fyrtal
+SCORE_FULL_HOUSE,Kåk
+SCORE_SMALL_STRAIGHT,Liten stege
+SCORE_LARGE_STRAIGHT,Stor stege
+SCORE_FIVE_KIND,Femtal
+SCORE_CHANCE,Chans
+PLAYERS,Spelare
+PLAYERS_ADD,Spelare
+PLAYERS_HINT,Tryck på ett namn för att ge turen. Tryck på färgen för att ändra den.
+PLAYERS_EMPTY,Lägg till namn så går turen vidare av sig själv.
+PLAYER_NAME,Namn
+ADD,Lägg till
+TURN,Tur
+LIBRARY_GAMES,Spel
+LIBRARY_RECENT,Senast använda
+LIBRARY_SKINS,Tärningar
+LIBRARY_SURFACES,Bord
+PLAY,Spela
+CONTINUE,Fortsätt
+ACTIVE,På bordet
+HISTORY_EMPTY_TITLE,Inga kast än
+HISTORY_EMPTY,Allt du kastar visas här.
+HISTORY_EVERYONE,Alla
+HISTORY_CLEAR,Rensa
+HISTORY_CLEAR_TITLE,Rensa historiken?
+HISTORY_CLEAR_BODY,Alla kast tas bort. Det går inte att ångra.
+HISTORY_ROLLS,Kast
+HISTORY_AVERAGE,Medel
+HISTORY_HIGHEST,Högsta
+TODAY,I dag
+YESTERDAY,I går
+SETTINGS_ROLLING,Kast
+SETTINGS_LOOK,Utseende
+SETTINGS_FEEL,Ljud och känsla
+SETTINGS_PRIVACY,Integritet
+QUICK_MODE,Snabbläge
+QUICK_MODE_DESC,"Resultat direkt, utan animation"
+SWIPE,Svep för att kasta
+SHAKE,Skaka för att kasta
+AUTO_ADVANCE,Skicka turen vidare automatiskt
+SOUND,Ljud
+HAPTICS,Vibration
+KEEP_AWAKE,Håll skärmen tänd
+PIPS,Prickar på T6
+THEME,Tema
+THEME_SYSTEM,Auto
+THEME_LIGHT,Ljust
+THEME_DARK,Mörkt
+LANGUAGE,Språk
+PRIVACY_OPTIONS,Integritet för annonser
+SKIN_IVORY,Elfenben
+SKIN_OBSIDIAN,Obsidian
+SKIN_JADE,Jade
+SKIN_RUBY,Rubin
+SKIN_BRASS,Mässing
+SKIN_BONE,Ben och bläck
+SKIN_SAPPHIRE,Safir
+SKIN_AMBER,Bärnsten
+SURFACE_AUTO,Automatiskt
+SURFACE_FELT,Filt
+SURFACE_WALNUT,Valnöt
+SURFACE_SLATE,Skiffer
+SURFACE_LINEN,Linne
+PREMIUM_TITLE,{name} är en premiumdesign
+PREMIUM_BODY,Titta på en kort annons och använd den i 24 timmar.
+PREMIUM_WATCH,Se annons · 24 timmar
+PREMIUM_NO_AD,Ingen annons just nu. Försök igen senare.
+PREMIUM_UNLOCKED,{name} är din i 24 timmar.
+PREMIUM_LEFT,{hours} tim kvar
+TRACKING_REASON,Då kan vi visa annonser som passar dig bättre. Säger du nej fungerar Rollkeeper precis likadant.

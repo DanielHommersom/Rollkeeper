@@ -1,0 +1,142 @@
+keys,pt_BR
+TAB_TABLE,Mesa
+TAB_LIBRARY,Coleção
+TAB_HISTORY,Histórico
+TAB_SETTINGS,Ajustes
+DIE_LETTER,d
+DIE_COIN,moeda
+COIN_HEADS,Cara
+COIN_TAILS,Coroa
+COINS_RESULT,{heads}× Cara · {tails}× Coroa
+ROLL,Rolar
+ROLL_AGAIN,Rolar de novo
+ROLL_REST,Rolar o resto
+NEXT_TURN,Próxima vez
+NEXT_PLAYER,Vez de {name}
+END_TURN,Encerrar vez
+END_GAME,Encerrar jogo
+END_GAME_TITLE,Encerrar jogo?
+END_GAME_BODY,Os contadores deste jogo serão zerados. As rolagens continuam no histórico.
+CANCEL,Cancelar
+CLOSE,Fechar
+DONE,Pronto
+TABLE_EMPTY_TITLE,Tudo pronto para rolar
+TABLE_EMPTY_HINT,"Deslize, agite ou toque em Rolar"
+TABLE_NO_DICE,Escolha seus dados abaixo
+DICE_TITLE,Seus dados
+DICE_CHANGE,Trocar dados
+DICE_CHOOSE,Escolher dados
+DICE_OWN,Meus dados
+DICE_HINT,Toque em um dado para adicionar e em − para remover
+DICE_ADD,Adicionar {die}
+DICE_REMOVE,Remover {die}
+DICE_CLEAR,Remover tudo
+TABLE_MAX_DICE,O máximo é 40 dados
+TABLE_ROLLING,Rolando…
+HOLD_HINT,Toque nos dados que quer guardar
+HELD_COUNT,Guardados: {count}
+ROLL_OF,Rolagem {roll} de 3
+GAME_ROLLS,Rolagens: {rolls}
+END_SHORT,Fechar
+DOUBLES_STATUS,Dupla {streak} de 3
+ROLLED_BY,Rolagem de {name}
+PRESET_FIVE_DICE_DESC,"Três rolagens por vez, guarde o que quiser, com dicas de pontos."
+PRESET_PROPERTY_DICE_DESC,Dois dados. Dupla rola de novo; a terceira leva à prisão.
+PRESET_SETTLERS_DICE_DESC,Dois dados com alerta de ladrão no 7 e um contador por número.
+INSIGHT_NAT20,20 natural
+INSIGHT_NAT20_DETAIL,Não dá para tirar mais
+INSIGHT_NAT1,1 natural
+INSIGHT_NAT1_DETAIL,Mais sorte na próxima
+INSIGHT_DOUBLES,Dupla
+INSIGHT_DOUBLES_DETAIL,Os dois mostram {value}
+INSIGHT_ALL_SAME,Todos {value}!
+INSIGHT_BEST,Melhor: {best}
+INSIGHT_ALSO,Também {tips}
+INSIGHT_FIVE_KIND,Cinco iguais!
+INSIGHT_FIVE_KIND_DETAIL,50 pontos
+INSIGHT_MOVE,Avance {total} casas
+INSIGHT_DOUBLES_AGAIN,Dupla: avance {total} e role de novo
+INSIGHT_DOUBLES_STREAK,Dupla {streak} de 3
+INSIGHT_JAIL,Terceira dupla: vá para a prisão
+INSIGHT_JAIL_DETAIL,Sua vez acabou
+INSIGHT_ROBBER,O ladrão ataca!
+INSIGHT_ROBBER_DETAIL,Mova o ladrão e confira as mãos cheias
+INSIGHT_PRODUCE,O {total} produz
+INSIGHT_PRODUCE_DETAIL,Neste jogo: {count} de {rolls}
+SCORE_1,Uns
+SCORE_2,Dois
+SCORE_3,Três
+SCORE_4,Quatros
+SCORE_5,Cincos
+SCORE_6,Seis
+SCORE_THREE_KIND,Trinca
+SCORE_FOUR_KIND,Quadra
+SCORE_FULL_HOUSE,Full house
+SCORE_SMALL_STRAIGHT,Sequência menor
+SCORE_LARGE_STRAIGHT,Sequência maior
+SCORE_FIVE_KIND,Cinco iguais
+SCORE_CHANCE,Chance
+PLAYERS,Jogadores
+PLAYERS_ADD,Jogadores
+PLAYERS_HINT,Toque em um nome para passar a vez. Toque na cor para mudá-la.
+PLAYERS_EMPTY,Adicione nomes e a vez passa sozinha.
+PLAYER_NAME,Nome
+ADD,Adicionar
+TURN,Vez
+LIBRARY_GAMES,Jogos
+LIBRARY_RECENT,Recentes
+LIBRARY_SKINS,Dados
+LIBRARY_SURFACES,Mesas
+PLAY,Jogar
+CONTINUE,Continuar
+ACTIVE,Na mesa
+HISTORY_EMPTY_TITLE,Nenhuma rolagem ainda
+HISTORY_EMPTY,Tudo o que você rolar aparece aqui.
+HISTORY_EVERYONE,Todos
+HISTORY_CLEAR,Limpar
+HISTORY_CLEAR_TITLE,Limpar o histórico?
+HISTORY_CLEAR_BODY,Todas as rolagens serão apagadas. Não dá para desfazer.
+HISTORY_ROLLS,Rolagens
+HISTORY_AVERAGE,Média
+HISTORY_HIGHEST,Maior
+TODAY,Hoje
+YESTERDAY,Ontem
+SETTINGS_ROLLING,Rolagem
+SETTINGS_LOOK,Aparência
+SETTINGS_FEEL,Som e vibração
+SETTINGS_PRIVACY,Privacidade
+QUICK_MODE,Modo rápido
+QUICK_MODE_DESC,"Resultado na hora, sem animação"
+SWIPE,Deslizar para rolar
+SHAKE,Agitar para rolar
+AUTO_ADVANCE,Passar a vez automaticamente
+SOUND,Som
+HAPTICS,Vibração
+KEEP_AWAKE,Manter a tela ligada
+PIPS,Pontos no d6
+THEME,Tema
+THEME_SYSTEM,Auto
+THEME_LIGHT,Claro
+THEME_DARK,Escuro
+LANGUAGE,Idioma
+PRIVACY_OPTIONS,Privacidade dos anúncios
+SKIN_IVORY,Marfim
+SKIN_OBSIDIAN,Obsidiana
+SKIN_JADE,Jade
+SKIN_RUBY,Rubi
+SKIN_BRASS,Latão
+SKIN_BONE,Osso e tinta
+SKIN_SAPPHIRE,Safira
+SKIN_AMBER,Âmbar
+SURFACE_AUTO,Automática
+SURFACE_FELT,Feltro
+SURFACE_WALNUT,Nogueira
+SURFACE_SLATE,Ardósia
+SURFACE_LINEN,Linho
+PREMIUM_TITLE,{name} é um visual premium
+PREMIUM_BODY,Assista a um anúncio curto e use por 24 horas.
+PREMIUM_WATCH,Ver anúncio · 24 horas
+PREMIUM_NO_AD,Nenhum anúncio disponível agora. Tente mais tarde.
+PREMIUM_UNLOCKED,{name} é seu por 24 horas.
+PREMIUM_LEFT,restam {hours} h
+TRACKING_REASON,"Assim podemos mostrar anúncios que combinam mais com você. Se você disser não, o Rollkeeper funciona do mesmo jeito."

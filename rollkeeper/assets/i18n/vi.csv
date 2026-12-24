@@ -1,0 +1,142 @@
+keys,vi
+TAB_TABLE,Bàn
+TAB_LIBRARY,Thư viện
+TAB_HISTORY,Lịch sử
+TAB_SETTINGS,Cài đặt
+DIE_LETTER,d
+DIE_COIN,đồng xu
+COIN_HEADS,Ngửa
+COIN_TAILS,Sấp
+COINS_RESULT,{heads}× Ngửa · {tails}× Sấp
+ROLL,Tung
+ROLL_AGAIN,Tung lại
+ROLL_REST,Tung phần còn lại
+NEXT_TURN,Lượt tiếp
+NEXT_PLAYER,Lượt: {name}
+END_TURN,Hết lượt
+END_GAME,Kết thúc ván
+END_GAME_TITLE,Kết thúc ván?
+END_GAME_BODY,Bộ đếm của ván này sẽ về 0. Các lần tung vẫn còn trong lịch sử.
+CANCEL,Hủy
+CLOSE,Đóng
+DONE,Xong
+TABLE_EMPTY_TITLE,Sẵn sàng tung
+TABLE_EMPTY_HINT,"Vuốt, lắc hoặc chạm Tung"
+TABLE_NO_DICE,Chọn xúc xắc bên dưới
+DICE_TITLE,Xúc xắc của bạn
+DICE_CHANGE,Đổi xúc xắc
+DICE_CHOOSE,Chọn xúc xắc
+DICE_OWN,Xúc xắc của tôi
+DICE_HINT,"Chạm xúc xắc để thêm, chạm − để bớt"
+DICE_ADD,Thêm {die}
+DICE_REMOVE,Bớt {die}
+DICE_CLEAR,Xóa hết
+TABLE_MAX_DICE,Tối đa 40 viên xúc xắc
+TABLE_ROLLING,Đang lăn…
+HOLD_HINT,Chạm xúc xắc để giữ lại
+HELD_COUNT,Đã giữ: {count}
+ROLL_OF,Lần tung {roll}/3
+GAME_ROLLS,Lần tung: {rolls}
+END_SHORT,Đóng
+DOUBLES_STATUS,Đôi {streak}/3
+ROLLED_BY,Người tung: {name}
+PRESET_FIVE_DICE_DESC,"Ba lần tung mỗi lượt, giữ viên bạn muốn, có gợi ý điểm."
+PRESET_PROPERTY_DICE_DESC,"Hai xúc xắc. Ra đôi được tung lại, đôi thứ ba phải vào tù."
+PRESET_SETTLERS_DICE_DESC,"Hai xúc xắc, báo cướp khi ra 7 và bộ đếm cho từng số."
+INSIGHT_NAT20,20 tự nhiên
+INSIGHT_NAT20_DETAIL,Không thể cao hơn
+INSIGHT_NAT1,1 tự nhiên
+INSIGHT_NAT1_DETAIL,Chúc may mắn lần sau
+INSIGHT_DOUBLES,Đôi
+INSIGHT_DOUBLES_DETAIL,Cả hai đều ra {value}
+INSIGHT_ALL_SAME,Tất cả đều {value}!
+INSIGHT_BEST,Tốt nhất: {best}
+INSIGHT_ALSO,Còn có {tips}
+INSIGHT_FIVE_KIND,Năm giống nhau!
+INSIGHT_FIVE_KIND_DETAIL,50 điểm
+INSIGHT_MOVE,Đi {total} ô
+INSIGHT_DOUBLES_AGAIN,"Đôi: đi {total} ô, tung lại"
+INSIGHT_DOUBLES_STREAK,Đôi {streak}/3
+INSIGHT_JAIL,Đôi thứ ba: vào tù
+INSIGHT_JAIL_DETAIL,Hết lượt của bạn
+INSIGHT_ROBBER,Cướp tấn công!
+INSIGHT_ROBBER_DETAIL,"Di chuyển tên cướp, kiểm tra tay đầy bài"
+INSIGHT_PRODUCE,Số {total} sinh lợi
+INSIGHT_PRODUCE_DETAIL,Ván này: {count}/{rolls}
+SCORE_1,Mặt một
+SCORE_2,Mặt hai
+SCORE_3,Mặt ba
+SCORE_4,Mặt bốn
+SCORE_5,Mặt năm
+SCORE_6,Mặt sáu
+SCORE_THREE_KIND,Ba giống nhau
+SCORE_FOUR_KIND,Bốn giống nhau
+SCORE_FULL_HOUSE,Cù lũ
+SCORE_SMALL_STRAIGHT,Sảnh nhỏ
+SCORE_LARGE_STRAIGHT,Sảnh lớn
+SCORE_FIVE_KIND,Năm giống nhau
+SCORE_CHANCE,May rủi
+PLAYERS,Người chơi
+PLAYERS_ADD,Người chơi
+PLAYERS_HINT,Chạm vào tên để trao lượt. Chạm vào màu để đổi màu.
+PLAYERS_EMPTY,Thêm tên và lượt sẽ tự chuyển.
+PLAYER_NAME,Tên
+ADD,Thêm
+TURN,Lượt
+LIBRARY_GAMES,Trò chơi
+LIBRARY_RECENT,Dùng gần đây
+LIBRARY_SKINS,Xúc xắc
+LIBRARY_SURFACES,Mặt bàn
+PLAY,Chơi
+CONTINUE,Tiếp tục
+ACTIVE,Trên bàn
+HISTORY_EMPTY_TITLE,Chưa có lần tung nào
+HISTORY_EMPTY,Mọi lần tung sẽ hiện ở đây.
+HISTORY_EVERYONE,Mọi người
+HISTORY_CLEAR,Xóa
+HISTORY_CLEAR_TITLE,Xóa lịch sử?
+HISTORY_CLEAR_BODY,Tất cả lần tung sẽ bị xóa. Không thể hoàn tác.
+HISTORY_ROLLS,Lần tung
+HISTORY_AVERAGE,Trung bình
+HISTORY_HIGHEST,Cao nhất
+TODAY,Hôm nay
+YESTERDAY,Hôm qua
+SETTINGS_ROLLING,Cách tung
+SETTINGS_LOOK,Giao diện
+SETTINGS_FEEL,Âm thanh và rung
+SETTINGS_PRIVACY,Quyền riêng tư
+QUICK_MODE,Chế độ nhanh
+QUICK_MODE_DESC,"Có kết quả ngay, không hoạt ảnh"
+SWIPE,Vuốt để tung
+SHAKE,Lắc để tung
+AUTO_ADVANCE,Tự động chuyển lượt
+SOUND,Âm thanh
+HAPTICS,Rung
+KEEP_AWAKE,Giữ màn hình sáng
+PIPS,Chấm trên d6
+THEME,Chủ đề
+THEME_SYSTEM,Tự động
+THEME_LIGHT,Sáng
+THEME_DARK,Tối
+LANGUAGE,Ngôn ngữ
+PRIVACY_OPTIONS,Quyền riêng tư quảng cáo
+SKIN_IVORY,Ngà
+SKIN_OBSIDIAN,Hắc diện thạch
+SKIN_JADE,Ngọc bích
+SKIN_RUBY,Hồng ngọc
+SKIN_BRASS,Đồng thau
+SKIN_BONE,Xương và mực
+SKIN_SAPPHIRE,Lam ngọc
+SKIN_AMBER,Hổ phách
+SURFACE_AUTO,Tự động
+SURFACE_FELT,Nỉ
+SURFACE_WALNUT,Óc chó
+SURFACE_SLATE,Đá phiến
+SURFACE_LINEN,Vải lanh
+PREMIUM_TITLE,{name} là giao diện cao cấp
+PREMIUM_BODY,Xem một quảng cáo ngắn để dùng trong 24 giờ.
+PREMIUM_WATCH,Xem quảng cáo · 24 giờ
+PREMIUM_NO_AD,Hiện không có quảng cáo. Hãy thử lại sau.
+PREMIUM_UNLOCKED,{name} là của bạn trong 24 giờ.
+PREMIUM_LEFT,còn {hours} giờ
+TRACKING_REASON,"Nhờ vậy, chúng tôi có thể hiển thị quảng cáo phù hợp với bạn hơn. Nếu bạn từ chối, Rollkeeper vẫn hoạt động như cũ."

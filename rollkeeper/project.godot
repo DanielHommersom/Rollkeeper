@@ -1,0 +1,80 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[admob]
+
+general/android/enabled=false
+general/ios/app_id="ca-app-pub-3366446717708247~9978225381"
+
+[application]
+
+config/name="Rollkeeper"
+config/version="1.0.0"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "Mobile")
+run/low_processor_mode=true
+boot_splash/bg_color=Color(0.0784314, 0.0823529, 0.101961, 1)
+boot_splash/image="res://assets/icon/splash.png"
+config/icon="res://assets/icon/icon_1024.png"
+
+[autoload]
+
+Storage="*res://src/autoload/storage.gd"
+Settings="*res://src/autoload/settings.gd"
+Players="*res://src/autoload/players.gd"
+History="*res://src/autoload/history.gd"
+Entitlements="*res://src/autoload/entitlements.gd"
+Feedback="*res://src/autoload/feedback.gd"
+Game="*res://src/autoload/game.gd"
+Native="*res://src/autoload/native.gd"
+Purchases="*res://src/autoload/purchases.gd"
+Ads="*res://src/autoload/ads.gd"
+
+[display]
+
+window/size/viewport_width=390
+window/size/viewport_height=844
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/admob/plugin.cfg", "res://addons/gut/plugin.cfg", "res://addons/rollkeeper_export/plugin.cfg")
+
+[importer_defaults]
+
+wav={
+"compress/mode": 0
+}
+
+[input_devices]
+
+sensors/enable_accelerometer=true
+sensors/enable_gravity=true
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://assets/i18n/strings.en.translation", "res://assets/i18n/strings.nl.translation", "res://assets/i18n/de.de.translation", "res://assets/i18n/fr.fr.translation", "res://assets/i18n/es.es.translation", "res://assets/i18n/it.it.translation", "res://assets/i18n/pt_BR.pt_BR.translation", "res://assets/i18n/pt_PT.pt_PT.translation", "res://assets/i18n/ca.ca.translation", "res://assets/i18n/da.da.translation", "res://assets/i18n/sv.sv.translation", "res://assets/i18n/nb.nb.translation", "res://assets/i18n/fi.fi.translation", "res://assets/i18n/pl.pl.translation", "res://assets/i18n/cs.cs.translation", "res://assets/i18n/sk.sk.translation", "res://assets/i18n/hu.hu.translation", "res://assets/i18n/ro.ro.translation", "res://assets/i18n/hr.hr.translation", "res://assets/i18n/tr.tr.translation", "res://assets/i18n/el.el.translation", "res://assets/i18n/ru.ru.translation", "res://assets/i18n/uk.uk.translation", "res://assets/i18n/vi.vi.translation", "res://assets/i18n/id.id.translation", "res://assets/i18n/ms.ms.translation", "res://assets/i18n/ar.ar.translation", "res://assets/i18n/he.he.translation", "res://assets/i18n/hi.hi.translation", "res://assets/i18n/th.th.translation", "res://assets/i18n/ko.ko.translation", "res://assets/i18n/ja.ja.translation", "res://assets/i18n/zh_Hans.zh_Hans.translation", "res://assets/i18n/zh_Hant.zh_Hant.translation")
+locale/include_text_server_data=true
+
+[physics]
+
+common/physics_ticks_per_second=120
+common/max_physics_steps_per_frame=12
+3d/physics_engine="Jolt Physics"
+3d/default_gravity=38.0
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_3d=2

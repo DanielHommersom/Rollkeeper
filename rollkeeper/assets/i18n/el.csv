@@ -1,0 +1,142 @@
+keys,el
+TAB_TABLE,Τραπέζι
+TAB_LIBRARY,Συλλογή
+TAB_HISTORY,Ιστορικό
+TAB_SETTINGS,Ρυθμίσεις
+DIE_LETTER,d
+DIE_COIN,νόμισμα
+COIN_HEADS,Κορώνα
+COIN_TAILS,Γράμματα
+COINS_RESULT,{heads}× Κορώνα · {tails}× Γράμματα
+ROLL,Ρίξε
+ROLL_AGAIN,Ρίξε ξανά
+ROLL_REST,Ρίξε τα υπόλοιπα
+NEXT_TURN,Επόμενη σειρά
+NEXT_PLAYER,Σειρά: {name}
+END_TURN,Τέλος σειράς
+END_GAME,Τέλος παιχνιδιού
+END_GAME_TITLE,Τέλος παιχνιδιού;
+END_GAME_BODY,Οι μετρητές του παιχνιδιού μηδενίζονται. Οι ριξιές μένουν στο ιστορικό.
+CANCEL,Άκυρο
+CLOSE,Κλείσιμο
+DONE,Τέλος
+TABLE_EMPTY_TITLE,Έτοιμα για ρίξιμο
+TABLE_EMPTY_HINT,"Σύρε, κούνησε ή πάτησε Ρίξε"
+TABLE_NO_DICE,Διάλεξε ζάρια παρακάτω
+DICE_TITLE,Τα ζάρια σου
+DICE_CHANGE,Αλλαγή ζαριών
+DICE_CHOOSE,Διάλεξε ζάρια
+DICE_OWN,Τα ζάρια μου
+DICE_HINT,"Πάτησε ένα ζάρι για προσθήκη, το − για αφαίρεση"
+DICE_ADD,Προσθήκη {die}
+DICE_REMOVE,Αφαίρεση {die}
+DICE_CLEAR,Αφαίρεση όλων
+TABLE_MAX_DICE,Το μέγιστο είναι 40 ζάρια
+TABLE_ROLLING,Κυλάνε…
+HOLD_HINT,Πάτησε τα ζάρια που θες να κρατήσεις
+HELD_COUNT,Κρατημένα: {count}
+ROLL_OF,Ριξιά {roll} από 3
+GAME_ROLLS,Ριξιές: {rolls}
+END_SHORT,Κλείσιμο
+DOUBLES_STATUS,Διπλές {streak} από 3
+ROLLED_BY,Ριξιά: {name}
+PRESET_FIVE_DICE_DESC,"Τρεις ριξιές ανά σειρά, κράτα ό,τι θες, με συμβουλές για πόντους."
+PRESET_PROPERTY_DICE_DESC,"Δύο ζάρια. Με διπλές ξαναρίχνεις, η τρίτη διπλή σε στέλνει φυλακή."
+PRESET_SETTLERS_DICE_DESC,"Δύο ζάρια, ειδοποίηση ληστή στο 7 και μετρητής για κάθε αριθμό."
+INSIGHT_NAT20,Φυσικό 20
+INSIGHT_NAT20_DETAIL,Καλύτερα δεν γίνεται
+INSIGHT_NAT1,Φυσικό 1
+INSIGHT_NAT1_DETAIL,Καλύτερη τύχη την επόμενη φορά
+INSIGHT_DOUBLES,Διπλές
+INSIGHT_DOUBLES_DETAIL,Και τα δύο δείχνουν {value}
+INSIGHT_ALL_SAME,Όλα {value}!
+INSIGHT_BEST,Καλύτερο: {best}
+INSIGHT_ALSO,Επίσης {tips}
+INSIGHT_FIVE_KIND,Πέντε ίδια!
+INSIGHT_FIVE_KIND_DETAIL,50 πόντοι
+INSIGHT_MOVE,Προχώρα {total} θέσεις
+INSIGHT_DOUBLES_AGAIN,"Διπλές: προχώρα {total}, ρίξε ξανά"
+INSIGHT_DOUBLES_STREAK,Διπλές {streak} από 3
+INSIGHT_JAIL,Τρίτες διπλές: στη φυλακή
+INSIGHT_JAIL_DETAIL,Η σειρά σου τελείωσε
+INSIGHT_ROBBER,Ο ληστής χτυπά!
+INSIGHT_ROBBER_DETAIL,"Μετακίνησε τον ληστή, έλεγξε τα γεμάτα χέρια"
+INSIGHT_PRODUCE,Το {total} αποδίδει
+INSIGHT_PRODUCE_DETAIL,Σε αυτό το παιχνίδι: {count} από {rolls}
+SCORE_1,Άσοι
+SCORE_2,Δυάρια
+SCORE_3,Τριάρια
+SCORE_4,Τεσσάρια
+SCORE_5,Πεντάρια
+SCORE_6,Εξάρια
+SCORE_THREE_KIND,Τρία ίδια
+SCORE_FOUR_KIND,Τέσσερα ίδια
+SCORE_FULL_HOUSE,Φουλ
+SCORE_SMALL_STRAIGHT,Μικρή κέντα
+SCORE_LARGE_STRAIGHT,Μεγάλη κέντα
+SCORE_FIVE_KIND,Πέντε ίδια
+SCORE_CHANCE,Τύχη
+PLAYERS,Παίκτες
+PLAYERS_ADD,Παίκτες
+PLAYERS_HINT,Πάτησε ένα όνομα για να πάρει τη σειρά. Πάτησε το χρώμα για να το αλλάξεις.
+PLAYERS_EMPTY,Πρόσθεσε ονόματα και η σειρά προχωρά μόνη της.
+PLAYER_NAME,Όνομα
+ADD,Προσθήκη
+TURN,Σειρά
+LIBRARY_GAMES,Παιχνίδια
+LIBRARY_RECENT,Πρόσφατα
+LIBRARY_SKINS,Ζάρια
+LIBRARY_SURFACES,Τραπέζια
+PLAY,Παίξε
+CONTINUE,Συνέχεια
+ACTIVE,Στο τραπέζι
+HISTORY_EMPTY_TITLE,Καμία ριξιά ακόμα
+HISTORY_EMPTY,"Ό,τι ρίχνεις εμφανίζεται εδώ."
+HISTORY_EVERYONE,Όλοι
+HISTORY_CLEAR,Διαγραφή
+HISTORY_CLEAR_TITLE,Διαγραφή ιστορικού;
+HISTORY_CLEAR_BODY,Όλες οι ριξιές θα διαγραφούν. Δεν αναιρείται.
+HISTORY_ROLLS,Ριξιές
+HISTORY_AVERAGE,Μέσος όρος
+HISTORY_HIGHEST,Μέγιστο
+TODAY,Σήμερα
+YESTERDAY,Χθες
+SETTINGS_ROLLING,Ρίξιμο
+SETTINGS_LOOK,Εμφάνιση
+SETTINGS_FEEL,Ήχος και αίσθηση
+SETTINGS_PRIVACY,Απόρρητο
+QUICK_MODE,Γρήγορη λειτουργία
+QUICK_MODE_DESC,"Άμεσο αποτέλεσμα, χωρίς κίνηση"
+SWIPE,Σύρσιμο για ρίξιμο
+SHAKE,Κούνημα για ρίξιμο
+AUTO_ADVANCE,Αυτόματη αλλαγή σειράς
+SOUND,Ήχος
+HAPTICS,Δόνηση
+KEEP_AWAKE,Οθόνη πάντα ανοιχτή
+PIPS,Κουκκίδες στο d6
+THEME,Θέμα
+THEME_SYSTEM,Αυτόματο
+THEME_LIGHT,Φωτεινό
+THEME_DARK,Σκούρο
+LANGUAGE,Γλώσσα
+PRIVACY_OPTIONS,Απόρρητο διαφημίσεων
+SKIN_IVORY,Ελεφαντόδοντο
+SKIN_OBSIDIAN,Οψιδιανός
+SKIN_JADE,Νεφρίτης
+SKIN_RUBY,Ρουμπίνι
+SKIN_BRASS,Ορείχαλκος
+SKIN_BONE,Οστό και μελάνι
+SKIN_SAPPHIRE,Ζαφείρι
+SKIN_AMBER,Κεχριμπάρι
+SURFACE_AUTO,Αυτόματο
+SURFACE_FELT,Τσόχα
+SURFACE_WALNUT,Καρυδιά
+SURFACE_SLATE,Σχιστόλιθος
+SURFACE_LINEN,Λινό
+PREMIUM_TITLE,{name}: εμφάνιση premium
+PREMIUM_BODY,Δες μια σύντομη διαφήμιση και χρησιμοποίησέ την για 24 ώρες.
+PREMIUM_WATCH,Δες διαφήμιση · 24 ώρες
+PREMIUM_NO_AD,Δεν υπάρχει διαθέσιμη διαφήμιση. Δοκίμασε αργότερα.
+PREMIUM_UNLOCKED,{name}: δική σου για 24 ώρες.
+PREMIUM_LEFT,ακόμα {hours} ώ.
+TRACKING_REASON,"Έτσι μπορούμε να σου δείχνουμε πιο ταιριαστές διαφημίσεις. Αν πεις όχι, το Rollkeeper λειτουργεί ακριβώς το ίδιο."

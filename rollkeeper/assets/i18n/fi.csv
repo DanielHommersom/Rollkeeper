@@ -1,0 +1,142 @@
+keys,fi
+TAB_TABLE,Pöytä
+TAB_LIBRARY,Kirjasto
+TAB_HISTORY,Historia
+TAB_SETTINGS,Asetukset
+DIE_LETTER,d
+DIE_COIN,kolikko
+COIN_HEADS,Kruuna
+COIN_TAILS,Klaava
+COINS_RESULT,{heads}× Kruuna · {tails}× Klaava
+ROLL,Heitä
+ROLL_AGAIN,Heitä uudelleen
+ROLL_REST,Heitä loput
+NEXT_TURN,Seuraava vuoro
+NEXT_PLAYER,Nyt: {name}
+END_TURN,Lopeta vuoro
+END_GAME,Lopeta peli
+END_GAME_TITLE,Lopeta peli?
+END_GAME_BODY,Pelin laskurit nollataan. Heitot säilyvät historiassa.
+CANCEL,Peruuta
+CLOSE,Sulje
+DONE,Valmis
+TABLE_EMPTY_TITLE,Valmiina heittoon
+TABLE_EMPTY_HINT,"Pyyhkäise, ravista tai napauta Heitä"
+TABLE_NO_DICE,Valitse nopat alta
+DICE_TITLE,Noppasi
+DICE_CHANGE,Vaihda nopat
+DICE_CHOOSE,Valitse nopat
+DICE_OWN,Omat nopat
+DICE_HINT,"Lisää napauttamalla noppaa, poista napauttamalla −"
+DICE_ADD,Lisää {die}
+DICE_REMOVE,Poista {die}
+DICE_CLEAR,Poista kaikki
+TABLE_MAX_DICE,Enintään 40 noppaa
+TABLE_ROLLING,Nopat pyörivät…
+HOLD_HINT,Pidä noppia napauttamalla niitä
+HELD_COUNT,Pidetty: {count}
+ROLL_OF,Heitto {roll}/3
+GAME_ROLLS,Heitot: {rolls}
+END_SHORT,Sulje
+DOUBLES_STATUS,Tuplat {streak}/3
+ROLLED_BY,Heitto: {name}
+PRESET_FIVE_DICE_DESC,"Kolme heittoa vuorossa, pidä mitä haluat, mukana pistevinkit."
+PRESET_PROPERTY_DICE_DESC,"Kaksi noppaa. Tuplilla heität uudelleen, kolmannesta joudut vankilaan."
+PRESET_SETTLERS_DICE_DESC,"Kaksi noppaa, rosvohälytys luvulla 7 ja laskuri joka luvulle."
+INSIGHT_NAT20,Luonnollinen 20
+INSIGHT_NAT20_DETAIL,Parempaa ei voi heittää
+INSIGHT_NAT1,Luonnollinen 1
+INSIGHT_NAT1_DETAIL,Parempi onni ensi kerralla
+INSIGHT_DOUBLES,Tuplat
+INSIGHT_DOUBLES_DETAIL,Molemmissa {value}
+INSIGHT_ALL_SAME,Kaikki {value}!
+INSIGHT_BEST,Paras: {best}
+INSIGHT_ALSO,Myös {tips}
+INSIGHT_FIVE_KIND,Viisi samaa!
+INSIGHT_FIVE_KIND_DETAIL,50 pistettä
+INSIGHT_MOVE,Siirry {total} ruutua
+INSIGHT_DOUBLES_AGAIN,"Tuplat: siirry {total}, heitä uudelleen"
+INSIGHT_DOUBLES_STREAK,Tuplat {streak}/3
+INSIGHT_JAIL,Kolmannet tuplat: vankilaan
+INSIGHT_JAIL_DETAIL,Vuorosi päättyi
+INSIGHT_ROBBER,Rosvo iskee!
+INSIGHT_ROBBER_DETAIL,"Siirrä rosvoa, tarkista täydet kädet"
+INSIGHT_PRODUCE,{total} tuottaa
+INSIGHT_PRODUCE_DETAIL,Tässä pelissä: {count}/{rolls}
+SCORE_1,Ykköset
+SCORE_2,Kakkoset
+SCORE_3,Kolmoset
+SCORE_4,Neloset
+SCORE_5,Vitoset
+SCORE_6,Kutoset
+SCORE_THREE_KIND,Kolme samaa
+SCORE_FOUR_KIND,Neljä samaa
+SCORE_FULL_HOUSE,Täyskäsi
+SCORE_SMALL_STRAIGHT,Pieni suora
+SCORE_LARGE_STRAIGHT,Iso suora
+SCORE_FIVE_KIND,Viisi samaa
+SCORE_CHANCE,Sattuma
+PLAYERS,Pelaajat
+PLAYERS_ADD,Pelaajat
+PLAYERS_HINT,Anna vuoro napauttamalla nimeä. Vaihda väri napauttamalla sitä.
+PLAYERS_EMPTY,"Lisää nimiä, niin vuoro siirtyy itsestään."
+PLAYER_NAME,Nimi
+ADD,Lisää
+TURN,Vuoro
+LIBRARY_GAMES,Pelit
+LIBRARY_RECENT,Viimeksi käytetyt
+LIBRARY_SKINS,Nopat
+LIBRARY_SURFACES,Pöydät
+PLAY,Pelaa
+CONTINUE,Jatka
+ACTIVE,Pöydällä
+HISTORY_EMPTY_TITLE,Ei vielä heittoja
+HISTORY_EMPTY,Kaikki heittosi näkyvät täällä.
+HISTORY_EVERYONE,Kaikki
+HISTORY_CLEAR,Tyhjennä
+HISTORY_CLEAR_TITLE,Tyhjennetäänkö historia?
+HISTORY_CLEAR_BODY,Kaikki heitot poistetaan. Tätä ei voi perua.
+HISTORY_ROLLS,Heitot
+HISTORY_AVERAGE,Keskiarvo
+HISTORY_HIGHEST,Suurin
+TODAY,Tänään
+YESTERDAY,Eilen
+SETTINGS_ROLLING,Heittäminen
+SETTINGS_LOOK,Ulkoasu
+SETTINGS_FEEL,Ääni ja tuntuma
+SETTINGS_PRIVACY,Tietosuoja
+QUICK_MODE,Pikatila
+QUICK_MODE_DESC,Tulos heti ilman animaatiota
+SWIPE,Heitä pyyhkäisemällä
+SHAKE,Heitä ravistamalla
+AUTO_ADVANCE,Siirrä vuoro automaattisesti
+SOUND,Ääni
+HAPTICS,Värinä
+KEEP_AWAKE,Pidä näyttö päällä
+PIPS,Silmäluvut d6-nopassa
+THEME,Teema
+THEME_SYSTEM,Auto
+THEME_LIGHT,Vaalea
+THEME_DARK,Tumma
+LANGUAGE,Kieli
+PRIVACY_OPTIONS,Mainosten tietosuoja
+SKIN_IVORY,Norsunluu
+SKIN_OBSIDIAN,Obsidiaani
+SKIN_JADE,Jade
+SKIN_RUBY,Rubiini
+SKIN_BRASS,Messinki
+SKIN_BONE,Luu ja muste
+SKIN_SAPPHIRE,Safiiri
+SKIN_AMBER,Meripihka
+SURFACE_AUTO,Automaattinen
+SURFACE_FELT,Huopa
+SURFACE_WALNUT,Pähkinäpuu
+SURFACE_SLATE,Liuske
+SURFACE_LINEN,Pellava
+PREMIUM_TITLE,{name} on premium-ulkoasu
+PREMIUM_BODY,Katso lyhyt mainos ja käytä sitä 24 tuntia.
+PREMIUM_WATCH,Katso mainos · 24 t
+PREMIUM_NO_AD,Mainosta ei ole nyt saatavilla. Yritä myöhemmin.
+PREMIUM_UNLOCKED,{name} on sinun 24 tuntia.
+PREMIUM_LEFT,{hours} t jäljellä
+TRACKING_REASON,"Näin voimme näyttää sinulle sopivampia mainoksia. Jos kieltäydyt, Rollkeeper toimii aivan samalla tavalla."

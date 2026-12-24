@@ -1,0 +1,142 @@
+keys,hr
+TAB_TABLE,Stol
+TAB_LIBRARY,Zbirka
+TAB_HISTORY,Povijest
+TAB_SETTINGS,Postavke
+DIE_LETTER,d
+DIE_COIN,novčić
+COIN_HEADS,Glava
+COIN_TAILS,Pismo
+COINS_RESULT,{heads}× Glava · {tails}× Pismo
+ROLL,Baci
+ROLL_AGAIN,Baci ponovno
+ROLL_REST,Baci ostatak
+NEXT_TURN,Sljedeći potez
+NEXT_PLAYER,Sada: {name}
+END_TURN,Završi potez
+END_GAME,Završi igru
+END_GAME_TITLE,Završi igru?
+END_GAME_BODY,Brojači ove igre vraćaju se na nulu. Bacanja ostaju u povijesti.
+CANCEL,Odustani
+CLOSE,Zatvori
+DONE,Gotovo
+TABLE_EMPTY_TITLE,Spremno za bacanje
+TABLE_EMPTY_HINT,"Povuci, protresi ili dodirni Baci"
+TABLE_NO_DICE,Odaberi kockice u nastavku
+DICE_TITLE,Tvoje kockice
+DICE_CHANGE,Promijeni kockice
+DICE_CHOOSE,Odaberi kockice
+DICE_OWN,Moje kockice
+DICE_HINT,"Dodirni kockicu za dodavanje, − za uklanjanje"
+DICE_ADD,Dodaj {die}
+DICE_REMOVE,Ukloni {die}
+DICE_CLEAR,Ukloni sve
+TABLE_MAX_DICE,Najviše 40 kockica
+TABLE_ROLLING,Kotrljaju se…
+HOLD_HINT,Dodirni kockice koje želiš zadržati
+HELD_COUNT,Zadržano: {count}
+ROLL_OF,Bacanje {roll} od 3
+GAME_ROLLS,Bacanja: {rolls}
+END_SHORT,Zatvori
+DOUBLES_STATUS,Dvostruki {streak} od 3
+ROLLED_BY,Bacanje: {name}
+PRESET_FIVE_DICE_DESC,"Tri bacanja po potezu, zadrži što želiš, uz savjete za bodove."
+PRESET_PROPERTY_DICE_DESC,"Dvije kockice. Dvostruki bacaju ponovno, treći put ideš u zatvor."
+PRESET_SETTLERS_DICE_DESC,Dvije kockice s upozorenjem na lopova kod 7 i brojačem za svaki broj.
+INSIGHT_NAT20,Prirodna 20
+INSIGHT_NAT20_DETAIL,Bolje ne može
+INSIGHT_NAT1,Prirodna 1
+INSIGHT_NAT1_DETAIL,Više sreće sljedeći put
+INSIGHT_DOUBLES,Dvostruki
+INSIGHT_DOUBLES_DETAIL,Na obje je {value}
+INSIGHT_ALL_SAME,Sve {value}!
+INSIGHT_BEST,Najbolje: {best}
+INSIGHT_ALSO,Također {tips}
+INSIGHT_FIVE_KIND,Pet istih!
+INSIGHT_FIVE_KIND_DETAIL,50 bodova
+INSIGHT_MOVE,Pomakni se {total} polja
+INSIGHT_DOUBLES_AGAIN,"Dvostruki: pomak {total}, baci ponovno"
+INSIGHT_DOUBLES_STREAK,Dvostruki {streak} od 3
+INSIGHT_JAIL,Treći dvostruki: u zatvor
+INSIGHT_JAIL_DETAIL,Tvoj potez je gotov
+INSIGHT_ROBBER,Lopov napada!
+INSIGHT_ROBBER_DETAIL,"Pomakni lopova, provjeri pune ruke"
+INSIGHT_PRODUCE,{total} donosi
+INSIGHT_PRODUCE_DETAIL,U ovoj igri: {count} od {rolls}
+SCORE_1,Jedinice
+SCORE_2,Dvojke
+SCORE_3,Trojke
+SCORE_4,Četvorke
+SCORE_5,Petice
+SCORE_6,Šestice
+SCORE_THREE_KIND,Tri iste
+SCORE_FOUR_KIND,Četiri iste
+SCORE_FULL_HOUSE,Full house
+SCORE_SMALL_STRAIGHT,Mala skala
+SCORE_LARGE_STRAIGHT,Velika skala
+SCORE_FIVE_KIND,Pet istih
+SCORE_CHANCE,Šansa
+PLAYERS,Igrači
+PLAYERS_ADD,Igrači
+PLAYERS_HINT,Dodirni ime za predaju poteza. Dodirni boju za promjenu.
+PLAYERS_EMPTY,Dodaj imena i potez će prelaziti sam.
+PLAYER_NAME,Ime
+ADD,Dodaj
+TURN,Na potezu
+LIBRARY_GAMES,Igre
+LIBRARY_RECENT,Nedavno korišteno
+LIBRARY_SKINS,Kockice
+LIBRARY_SURFACES,Stolovi
+PLAY,Igraj
+CONTINUE,Nastavi
+ACTIVE,Na stolu
+HISTORY_EMPTY_TITLE,Još nema bacanja
+HISTORY_EMPTY,Ovdje vidiš sve što baciš.
+HISTORY_EVERYONE,Svi
+HISTORY_CLEAR,Obriši
+HISTORY_CLEAR_TITLE,Obrisati povijest?
+HISTORY_CLEAR_BODY,Sva bacanja bit će obrisana. To se ne može poništiti.
+HISTORY_ROLLS,Bacanja
+HISTORY_AVERAGE,Prosjek
+HISTORY_HIGHEST,Najviše
+TODAY,Danas
+YESTERDAY,Jučer
+SETTINGS_ROLLING,Bacanje
+SETTINGS_LOOK,Izgled
+SETTINGS_FEEL,Zvuk i vibracija
+SETTINGS_PRIVACY,Privatnost
+QUICK_MODE,Brzi način
+QUICK_MODE_DESC,"Rezultat odmah, bez animacije"
+SWIPE,Povuci za bacanje
+SHAKE,Protresi za bacanje
+AUTO_ADVANCE,Automatski predaj potez
+SOUND,Zvuk
+HAPTICS,Vibracija
+KEEP_AWAKE,Ne gasi zaslon
+PIPS,Točkice na d6
+THEME,Tema
+THEME_SYSTEM,Auto
+THEME_LIGHT,Svijetla
+THEME_DARK,Tamna
+LANGUAGE,Jezik
+PRIVACY_OPTIONS,Privatnost oglasa
+SKIN_IVORY,Bjelokost
+SKIN_OBSIDIAN,Opsidijan
+SKIN_JADE,Žad
+SKIN_RUBY,Rubin
+SKIN_BRASS,Mjed
+SKIN_BONE,Kost i tinta
+SKIN_SAPPHIRE,Safir
+SKIN_AMBER,Jantar
+SURFACE_AUTO,Automatski
+SURFACE_FELT,Filc
+SURFACE_WALNUT,Orah
+SURFACE_SLATE,Škriljevac
+SURFACE_LINEN,Lan
+PREMIUM_TITLE,{name} je premium izgled
+PREMIUM_BODY,Pogledaj kratki oglas i koristi ga 24 sata.
+PREMIUM_WATCH,Pogledaj oglas · 24 h
+PREMIUM_NO_AD,Trenutačno nema oglasa. Pokušaj kasnije.
+PREMIUM_UNLOCKED,{name} je tvoj izgled na 24 sata.
+PREMIUM_LEFT,još {hours} h
+TRACKING_REASON,"Tako možemo prikazivati oglase koji ti više odgovaraju. Ako odbiješ, Rollkeeper radi potpuno isto."
