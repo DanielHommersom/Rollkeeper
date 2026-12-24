@@ -17,6 +17,7 @@ var _bar_margin: MarginContainer
 var _layout := UI.column(0)
 var _overlay := Control.new()
 var _toast: Control
+var _splash: Splash
 
 
 func _ready() -> void:
@@ -60,6 +61,21 @@ func _ready() -> void:
 	_bar.resized.connect(_update_banner)
 	_overlay.child_entered_tree.connect(func(_node: Node) -> void: _update_banner.call_deferred())
 	_overlay.child_exiting_tree.connect(func(_node: Node) -> void: _update_banner.call_deferred())
+	if get_tree().current_scene == self: # Not in the tests.
+		play_splash()
+
+
+func play_splash() -> void:
+	_splash = Splash.new()
+	_splash.finished.connect(func() -> void:
+		_splash = null
+		_update_banner())
+	add_child(_splash)
+
+
+## Something lies over the page: no throwing by shaking, no banner and no question.
+func is_covered() -> bool:
+	return _splash != null or _overlay.get_children().any(func(node: Node) -> bool: return node is Sheet and not node.is_queued_for_deletion())
 
 
 func show_tab(id: String) -> void:
@@ -101,9 +117,9 @@ func _on_game_ended() -> void:
 		Ads.show_interstitial()
 
 
-## A native banner lies on top of everything, so it makes way for sheets.
+## A native banner lies on top of everything, so it makes way for sheets and the splash.
 func _update_banner() -> void:
-	var covered := _overlay.get_children().any(func(node: Node) -> bool: return node is Sheet and not node.is_queued_for_deletion())
+	var covered := is_covered()
 	var bottom := _bar.get_global_rect().position.y * get_window().size.y / get_viewport_rect().size.y
 	var library := AdPolicy.banner_allowed(_settled_tab, Entitlements.shows_ads(), covered)
 	Ads.place_banner(library, bottom)

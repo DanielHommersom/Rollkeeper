@@ -338,7 +338,7 @@ func _tap(at: Vector2) -> void:
 
 func _physics_process(delta: float) -> void:
 	_follow_calm(delta)
-	if not Settings.value("shake") or Ads.asking or main.overlay().get_children().any(func(node: Node) -> bool: return node is Sheet):
+	if not Settings.value("shake") or Ads.asking or main.is_covered():
 		_shake.reset()
 		_table.stir(false)
 		return

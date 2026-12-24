@@ -42,6 +42,9 @@ V1.1, one by one on request: custom text dice, Five Dice score sheet, fairness t
 - Room for the table banner is only made with a new roll or an empty table, so that no die ends up behind the bar.
 - A native banner lies on top of Godot and changes late: `main.gd` hides it before the table is drawn and shows it
   only after the new page is drawn. Keep that order in `show_tab`.
+- `Splash` plays at launch: Digital Diamonds, then Rollkeeper, as in the other Digital Diamonds apps. Launch image, boot
+  screen and first frame share one colour. Nothing gets through it: no shake, banner or question (`main.is_covered`).
+  `tools/build_icon.gd` makes the icon, the dice of the splash and the launch images.
 - `docs/`: release steps, privacy answers, store texts and the TestFlight plan (Dutch; store texts in both languages).
 - `History` stores per die whether it was really thrown (`thrown`), so held dice cannot skew the later fairness test.
 

@@ -1,5 +1,6 @@
 extends SceneTree
-## Renders the app icon and the splash image from real dice: a gold d20 and an ivory d6 on felt.
+## Renders the app icon from real dice, a gold d20 and an ivory d6 on felt, the same two dice for the
+## splash, and the launch images: one plain colour, so that launch, boot and splash follow each other unseen.
 ## Run (needs a screen): $GODOT --path . -s tools/build_icon.gd
 
 const SIZE := 1024
@@ -45,10 +46,16 @@ func _initialize() -> void:
 	icon.convert(Image.FORMAT_RGB8) # The App Store refuses an icon with transparency.
 	print("icon: ", error_string(icon.save_png("res://assets/icon/icon_1024.png")))
 
-	var splash := Image.create_empty(SIZE, SIZE, false, Image.FORMAT_RGBA8)
-	_put(splash, ivory, 528, Vector2i(672, 662), false)
-	_put(splash, gold, 720, Vector2i(446, 454), false)
-	print("splash: ", error_string(splash.save_png("res://assets/icon/splash.png")))
+	DirAccess.make_dir_recursive_absolute("res://assets/splash")
+	for picture: Array in [["d20", gold, 900], ["d6", ivory, 660]]:
+		var side: int = picture[2] + 124
+		var single := Image.create_empty(side, side, false, Image.FORMAT_RGBA8)
+		_put(single, picture[1], picture[2], Vector2i.ONE * (side / 2), true)
+		print(picture[0], ": ", error_string(single.save_png("res://assets/splash/%s.png" % picture[0])))
+	for launch: Array in [["launch@2x", 828, 1792], ["launch@3x", 1290, 2796]]:
+		var plain := Image.create_empty(launch[1], launch[2], false, Image.FORMAT_RGB8)
+		plain.fill(ProjectSettings.get_setting("application/boot_splash/bg_color"))
+		print(launch[0], ": ", error_string(plain.save_png("res://assets/splash/%s.png" % launch[0])))
 	quit()
 
 
