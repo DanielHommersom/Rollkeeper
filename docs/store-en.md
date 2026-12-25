@@ -4,13 +4,13 @@
 Rollkeeper: Dice Roller 3D
 
 **Subtitle**
-D20, board game & RPG dice
+Shake & roll virtual D20, D6
 
 **Promotional text**
 Real 3D dice with real physics. Swipe or shake to throw, hold the dice you want to keep, and let Rollkeeper remember every roll for every player.
 
 **Keywords**
-dice,d20,d6,d100,rpg,tabletop,roller,polyhedral,board game,coin flip,random,shake,physics,party
+rpg,board,game,tabletop,polyhedral,die,random,number,coin,flip,d4,d8,d10,d12,d100,night,rng,tracker
 
 **Description**
 Lost the dice again? Rollkeeper puts a proper set on your table: solid 3D dice that tumble, collide and come to rest on felt, walnut, slate or linen.

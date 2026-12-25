@@ -1,8 +1,9 @@
 # Uitbrengen op iPhone en iPad
 
 ## Eenmalig
-1. **App Store Connect:** maak de app met bundle-ID `nl.digitaldiamonds.rollkeeper` (staat in
-   `rollkeeper/export_presets.cfg`; daarna niet meer te wijzigen).
+1. **App Store Connect:** de app bestaat (Apple ID 6851880552, bundle-ID `nl.digitaldiamonds.rollkeeper`). Gratis in
+   alle landen behalve het vasteland van China. Mac en Apple Vision Pro staan uit, want daar is de app niet getest.
+   Versie 1.0.0 (build 1) is op 25 december 2026 ingediend.
 2. **AdMob:** de iOS-app "Rollkeeper" en de vier advertentieblokken bestaan. Nog te doen:
    - Gedaan: Rollkeeper valt onder het Europese toestemmingsbericht (*Privacy & messaging* > European regulations). Zonder
      dat bericht verschijnen er in de EU geen advertenties, ook geen testadvertenties op je eigen telefoon.
@@ -14,8 +15,10 @@
    `docs/web/Rollkeeper`). Vul dat adres in App Store Connect in, ook als support-URL.
    `app-ads.txt` staat al goed op `https://danielhommersom.github.io/app-ads.txt`. Gebruik in App Store Connect een
    marketing-URL op datzelfde domein, anders vindt Google het bestand niet.
-5. Schermafbeeldingen staan in `docs/screenshots` per taal: `iphone-6.9` (1320 x 2868) en `ipad-13` (2064 x 2752). Upload ze
-   op nummer; App Store Connect verkleint ze zelf voor kleinere schermen.
+5. Schermafbeeldingen staan in `docs/screenshots` per taal: `iphone-6.3` (1206 x 2622, verplicht), `iphone-6.9`
+   (1320 x 2868, optioneel) en `ipad-13` (2064 x 2752). Upload ze op nummer.
+   `header.png` (5244 x 2950) is het beeld voor de productpagina en de zoekresultaten, zonder tekst en dus voor elke taal;
+   gemaakt met `rollkeeper/tools/build_store_art.gd`.
 
 ## Per versie
 1. Verhoog `application/short_version` en `application/version` in de exportinstellingen en `config/version` in het project.

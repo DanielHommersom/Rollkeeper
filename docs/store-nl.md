@@ -4,13 +4,13 @@
 Rollkeeper: Dobbelstenen 3D
 
 **Subtitle**
-D20, bordspel- en RPG-stenen
+Dobbelen met D6, D20 en munt
 
 **Promotional text**
-Echte 3D-dobbelstenen met echte natuurkunde. Veeg of schud om te gooien, houd stenen vast en laat Rollkeeper elke worp per speler onthouden.
+3D-dobbelstenen die rollen, botsen en stuiteren als echte. Veeg of schud om te gooien, houd stenen vast en laat Rollkeeper elke worp per speler onthouden.
 
 **Keywords**
-dobbelen,dobbelsteen,d20,d6,d100,rpg,bordspel,dice,gooien,munt,toeval,schudden,spelavond,worp
+dobbelsteen,dobbelspel,bordspel,rpg,gooien,rollen,worp,dice,roller,d100,kop,willekeurig,getal
 
 **Description**
 Dobbelstenen weer kwijt? Rollkeeper legt een complete set op tafel: massieve 3D-stenen die rollen, botsen en stil komen te liggen op vilt, walnoot, leisteen of linnen.

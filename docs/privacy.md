@@ -18,7 +18,8 @@ blijven op het apparaat.
 
 Overige vragen:
 - **Kids Category / Made for Kids:** nee. De app is niet op kinderen gericht.
-- **Leeftijdsvragenlijst:** advertenties ja; gokken, gesimuleerd gokken, chat en door gebruikers gedeelde inhoud nee.
+- **Leeftijdsvragenlijst:** advertenties ja; gokken, gesimuleerd gokken, chat en door gebruikers gedeelde inhoud nee. Uitkomst: 4+.
+- **Content Rights:** ja, met de benodigde rechten (advertenties van Google; lettertypen, zie `rollkeeper/assets/fonts/LICENSES.txt`).
 - **Encryptie:** alleen vrijgestelde encryptie. Dit staat al in de export (`ITSAppUsesNonExemptEncryption = false`).
 
 ## Privacybeleid
